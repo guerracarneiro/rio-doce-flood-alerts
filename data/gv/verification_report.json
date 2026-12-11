@@ -1,0 +1,5 @@
+{
+  "passed": 62697,
+  "failed": 0,
+  "scope": "Normalization spot checks, complete-window counts, causal policy invariants, all seed aggregations. Not sensor validation or measured delivery reliability."
+}

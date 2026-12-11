@@ -1,0 +1,9 @@
+product,episode,start,end,n_days,max_product_cm,onset_verified,end_verified
+QC_daily_mean_2023,QC_daily_mean_2023-084,2023-01-08,2023-01-14,7,507.0,True,True
+QC_daily_mean_2023,QC_daily_mean_2023-085,2023-01-27,2023-01-29,3,388.0,True,True
+RAW_paired_2024_2026,RAW_paired_2024_2026-099,2025-01-14,2025-01-14,1,376.0,True,True
+RAW_paired_2024_2026,RAW_paired_2024_2026-100,2026-01-25,2026-01-25,1,366.0,True,True
+RAW_paired_2023,RAW_paired_2023-097,2023-01-08,2023-01-14,7,511.0,True,True
+RAW_paired_2023,RAW_paired_2023-098,2023-01-27,2023-01-29,3,390.0,True,True
+RAW_daily_mean_2024_2026,RAW_daily_mean_2024_2026-093,2025-01-14,2025-01-14,1,369.0,True,True
+RAW_daily_mean_2024_2026,RAW_daily_mean_2024_2026-094,2026-01-25,2026-01-25,1,366.0,True,True

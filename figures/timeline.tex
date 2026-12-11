@@ -1,0 +1,65 @@
+% E3 under P1, LSTM C, seed 11.
+\begingroup
+\definecolor{ink}{HTML}{1A1A1A}%
+\definecolor{river}{HTML}{2F5D84}%
+\definecolor{water}{HTML}{E6EDF3}%
+\definecolor{paper}{HTML}{FFFFFF}%
+\definecolor{ridgeU}{HTML}{1F4E79}%
+\definecolor{ridgeP}{HTML}{4F7FB0}%
+\definecolor{lstmC}{HTML}{A86A00}%
+\definecolor{lstmN}{HTML}{C08A2E}%
+\definecolor{tfUni}{HTML}{914646}%
+\definecolor{tfCov}{HTML}{C0716B}%
+\definecolor{persistence}{HTML}{3A3A3A}%
+\definecolor{climatology}{HTML}{8C8C8C}%
+\begin{tikzpicture}[x=6.25mm,y=1mm,>=latex,font=\footnotesize,text=ink,draw=ink]
+\path[use as bounding box](-5.5,-4) rectangle (20.5,48);
+\draw[->](-.5,25)--(19.8,25);
+\foreach \x in {0,...,19}{\draw (\x,24.3)--(\x,25.7);}
+\draw[ink,line width=.55pt] (15,0)--(15,42);
+\draw[ink,densely dashed,thin] (8,0)--(8,34);
+\draw[ink,thin] (4,0)--(4,34);
+\node[fill=paper,inner sep=1pt] at (0,28.4){$ s-H $};
+\node[fill=paper,inner sep=1pt] at (0,32.6){First issue};
+\node[fill=paper,inner sep=1pt] at (4,28.4){$ t $};
+\node[fill=paper,inner sep=1pt] at (4,32.6){Issue};
+\node[fill=paper,inner sep=1pt] at (8,28.4){$ s-k $};
+\node[fill=paper,inner sep=1pt] at (8,32.6){Deadline};
+\node[fill=paper,inner sep=1pt] at (15,28.4){$ s $};
+\node[fill=paper,inner sep=1pt] at (15,32.6){Onset};
+\fill[water,rounded corners=.7mm](4.65,36)rectangle(19.35,42.5);
+\draw[ink,thick,|-|] (5,36)--(19,36);
+\node at (12.0,39.2){Forecast window on day $t$};
+\node at (5,45){$t+1$}; \node at (19,45){$t+H$};
+\foreach \y/\lab in {18/{Days before onset},12.5/{Eligible dates $J_s(7)$},7/{Daily $D_s(7)$},1.5/{CD-7 $D_s(7)$}}{\node[anchor=east] at (-.65,\y){\lab};}
+\foreach \x in {0,...,15}{\node at (\x,18){\pgfmathparse{int(15-\x)}\pgfmathresult};}
+\draw[ink,fill=paper,line width=.55pt](0,12.5)circle[radius=.88mm];
+\draw[ink,fill=paper,line width=.55pt](1,12.5)circle[radius=.88mm];
+\draw[ink,fill=paper,line width=.55pt](2,12.5)circle[radius=.88mm];
+\draw[ink,fill=paper,line width=.55pt](3,12.5)circle[radius=.88mm];
+\draw[ink,fill=paper,line width=.55pt](4,12.5)circle[radius=.88mm];
+\draw[ink,fill=paper,line width=.55pt](5,12.5)circle[radius=.88mm];
+\draw[ink,fill=paper,line width=.55pt](6,12.5)circle[radius=.88mm];
+\draw[ink,fill=paper,line width=.55pt](7,12.5)circle[radius=.88mm];
+\draw[ink,fill=paper,line width=.55pt](8,12.5)circle[radius=.88mm];
+\draw[ink,solid,->] (13.9,7)--(7.36,7);
+\node[anchor=west] at (15.25,7){Four timely sends};
+\begin{scope}[shift={(4,7)},x=1mm,y=1mm]
+\draw[draw=lstmC,fill=lstmC,line width=.62pt,solid] (0.0000,-1.2400)--(1.0739,0.6200)--(-1.0739,0.6200)--cycle;
+\end{scope}
+\begin{scope}[shift={(5,7)},x=1mm,y=1mm]
+\draw[draw=lstmC,fill=lstmC,line width=.62pt,solid] (0.0000,-1.2400)--(1.0739,0.6200)--(-1.0739,0.6200)--cycle;
+\end{scope}
+\begin{scope}[shift={(6,7)},x=1mm,y=1mm]
+\draw[draw=lstmC,fill=lstmC,line width=.62pt,solid] (0.0000,-1.2400)--(1.0739,0.6200)--(-1.0739,0.6200)--cycle;
+\end{scope}
+\begin{scope}[shift={(7,7)},x=1mm,y=1mm]
+\draw[draw=lstmC,fill=lstmC,line width=.62pt,solid] (0.0000,-1.2400)--(1.0739,0.6200)--(-1.0739,0.6200)--cycle;
+\end{scope}
+\draw[ink,dash pattern=on 3.2pt off 2pt,->] (13.9,1.5)--(4.36,1.5);
+\node[anchor=west] at (15.25,1.5){First send kept};
+\begin{scope}[shift={(4,1.5)},x=1mm,y=1mm]
+\draw[draw=lstmC,fill=lstmC,line width=.62pt,solid] (0.0000,-1.2400)--(1.0739,0.6200)--(-1.0739,0.6200)--cycle;
+\end{scope}
+\end{tikzpicture}
+\endgroup

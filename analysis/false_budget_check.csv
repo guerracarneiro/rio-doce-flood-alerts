@@ -1,0 +1,29 @@
+model,seed,limit,used,covered
+LSTM C,11,39,39,6
+LSTM C,11,45,45,6
+LSTM N,11,39,39,5
+LSTM N,11,45,45,5
+LSTM C,22,39,39,3
+LSTM C,22,45,45,5
+LSTM N,22,39,39,4
+LSTM N,22,45,45,6
+LSTM C,33,39,39,6
+LSTM C,33,45,45,6
+LSTM N,33,39,39,7
+LSTM N,33,45,45,7
+Ridge P,-1,39,39,1
+Ridge P,-1,45,45,5
+Ridge U,-1,39,39,4
+Ridge U,-1,45,45,6
+Persistence,-1,39,39,7
+Persistence,-1,45,45,7
+Climatology,-1,39,32,2
+Climatology,-1,45,32,2
+TF2.5 U,-1,39,39,5
+TF2.5 U,-1,45,45,7
+TF2.5 XReg,-1,39,39,3
+TF2.5 XReg,-1,45,45,3
+TF3 U,-1,39,39,6
+TF3 U,-1,45,45,6
+TF3 P,-1,39,39,4
+TF3 P,-1,45,45,6

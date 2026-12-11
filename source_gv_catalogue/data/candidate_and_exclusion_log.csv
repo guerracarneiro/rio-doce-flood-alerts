@@ -1,0 +1,17 @@
+﻿candidate_id,start_date,end_date,classification,source_ids,reason,related_event
+C01,2023-01-10,2023-01-10,RECESSION_NOT_END,S06,Falling level is not a new episode or an observed end of inundation.,GV-F01
+C02,2023-01-23,2023-01-23,WARNING_ONLY,S07,Renewed alert without observed street impacts.,GV-H01
+C03,2024-01-06,2024-01-06,LOCAL_RAIN_PONDING,S32,"Localized ponding and a normality statement, not a confirmed mainstem flood.",
+C04,2024-01-20,2024-01-22,STORM_EMERGENCY_NOT_MAINSTEM,S12,Emergency related to the 20 January storm. Administrative status alone is insufficient.,
+C05,2024-01-25,2024-01-25,TRIBUTARY_FLASH_FLOOD,S10,Onça/Figueirinha stream overflow and runoff. Excluded from strict Rio Doce-mainstem positives.,
+C06,2024-02-24,2024-02-24,REGIONAL_BULLETIN_ONLY,S14,Regional alert bulletin does not by itself establish an urban GV event.,
+C07,2024-12-31,2024-12-31,WARNING_ONLY,S15;S16,"Attention/alert stage, no impact occurrence established.",
+C08,2025-11-26,2025-11-26,OUTLOOK_NOT_DAILY_NEGATIVE,S36,No current risk indication in an outlook is not a negative-label interval.,
+C09,2026-01-06,2026-01-06,LOCAL_RAIN_PONDING,S33,Rain-related urban flooding without established mainstem attribution.,
+C10,2026-01-20,2026-01-20,WARNING_ONLY,S34,"Hydrological-risk warning, not observed inundation.",
+C11,2026-01-24,2026-01-24,AMBIGUOUS_CAUSE,S22,Flooding reported while flood-stage crossing was still forecast.,GV-F03
+C12,2026-01-26,2026-01-26,FOLLOWUP_NOT_NEW_EPISODE,S25;S26,Broadcast follow-up and recession do not create another onset.,GV-F03
+C13,2026-02-28,2026-02-28,SUBTHRESHOLD_POINT_OBSERVATION,S27,GV at 282 cm at 22h. Not a complete daily absence observation.,
+C14,2026-04-06,2026-04-06,SEASON_CLOSURE_NOT_NEGATIVE_INTERVAL,S28,Seasonal operation closure does not label the subsequent dry months.,
+C15,2026-10-26,2026-10-27,OUTSIDE_PERIOD,S35,October rainfall reports occur after 30 September 2026.,
+C16,2013-01-01,2022-12-31,HISTORICAL_OUTSIDE_PERIOD,S37,"Prior documentary study may inform future calibration, not this evaluation catalogue.",

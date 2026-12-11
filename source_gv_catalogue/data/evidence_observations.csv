@@ -1,0 +1,24 @@
+﻿evidence_id,date,layer,status,source_ids,event_id,note,time_local,observed_level_cm,gauge_id
+E01,2023-01-08,urban_impact,CONFIRMED,S01,GV-F01,Explicit waterfront invasion during the afternoon.,,,
+E02,2023-01-09,urban_impact,CONFIRMED,S02;S03;S04,GV-F01,Observed flooded streets; emergency decree.,,,
+E03,2023-01-09,gauge,ABOVE_REFERENCE_REPORTED,S02,GV-F01,CPRM reading quoted by news; not converted from SAAE.,07:15,458,56850000_reported
+E04,2023-01-23,warning,WARNING_ONLY,S07,GV-H01,,,,
+E05,2023-01-27,warning,WARNING_ONLY,S08,GV-H01,"Conditional reflux wording, not impact confirmation.",,,
+E06,2023-01-28,gauge,ABOVE_REFERENCE_REPORTED,S09,GV-H01,387 cm vs 360 cm. Text extracted; visual retrieval unavailable.,15:00,387,56850000
+E07,2024-01-06,other_hazard,LOCAL_RAIN_PONDING,S32,,,,,
+E08,2024-01-20,other_hazard,STORM,S12,,Occurrence date from retrospective reporting.,,,
+E09,2024-01-25,other_hazard,TRIBUTARY_FLASH_FLOOD,S10,,,,,
+E10,2024-01-26,urban_impact,UNRESOLVED_REFLUX,S11;S12;S13,GV-A01,Do not silently classify the discordant gauge and impact descriptions.,,,
+E11,2024-02-24,warning,REGIONAL_BULLETIN,S14,,,,,
+E12,2024-12-31,warning,WARNING_ONLY,S15;S16,,,,,
+E13,2025-01-13,urban_impact,CONFIRMED,S17,GV-F02,Impact reported by evening.,,,
+E14,2025-01-14,urban_impact,CONFIRMED,S18;S19;S39,GV-F02,Streets and yards affected.,,,
+E15,2025-01-13,gauge,ABOVE_REFERENCE_REPORTED,S20,GV-F02,Retrospective annual statement; no point value stored.,,,56850000
+E16,2025-01-14,gauge,ABOVE_REFERENCE_REPORTED,S20;S21,GV-F02,Retrospective annual/seasonal statement.,,,56850000
+E17,2026-01-06,other_hazard,LOCAL_RAIN_PONDING,S33,,,,,
+E18,2026-01-20,warning,WARNING_ONLY,S34,,,,,
+E19,2026-01-24,urban_impact,UNRESOLVED_CAUSE,S22,GV-F03,Preceding-day flooding is not yet assigned to mainstem overflow.,,,
+E20,2026-01-24,gauge,BELOW_REFERENCE_AT_TIME,S22,GV-F03,A subthreshold reading does not exclude earlier or later exceedance.,20:15,354,56850000_reported
+E21,2026-01-25,urban_impact,CONFIRMED,S23,GV-F03,Explicit streets affected; accessible G1-attributed republication.,,,
+E22,2026-01-25,gauge,ABOVE_REFERENCE_REPORTED,S24,GV-F03,Cemaden describes five centimeters above flood stage.,09:00,,56850000_reported
+E23,2026-02-28,gauge,BELOW_REFERENCE_AT_TIME,S27,,Bulletin screenshot verified; only an instantaneous observation.,22:00,282,56850000

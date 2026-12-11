@@ -1,0 +1,8 @@
+{
+  "passed": 6927,
+  "failed": 0,
+  "source_check_count": 2872,
+  "verification": "exhaustive erasure and blackout formula checks, suppression invariants, source reconstruction, and 50,000-trial conditional delivery checks",
+  "simulation_seed": 20261116,
+  "example_notification_count": 30
+}

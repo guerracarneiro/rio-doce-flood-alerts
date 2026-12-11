@@ -1,0 +1,50 @@
+[
+  {
+    "test": "stage station",
+    "passed": true
+  },
+  {
+    "test": "stage consistency values",
+    "passed": true
+  },
+  {
+    "test": "discharge station",
+    "passed": true
+  },
+  {
+    "test": "discharge consistency values",
+    "passed": true
+  },
+  {
+    "test": "unique normalized observation keys",
+    "passed": true
+  },
+  {
+    "test": "no populated impossible dates",
+    "passed": true
+  },
+  {
+    "test": "raw daily mean unique",
+    "passed": true
+  },
+  {
+    "test": "raw 07:00 unique",
+    "passed": true
+  },
+  {
+    "test": "raw 17:00 unique",
+    "passed": true
+  },
+  {
+    "test": "qc daily mean unique",
+    "passed": true
+  },
+  {
+    "test": "qc 07:00 unique",
+    "passed": true
+  },
+  {
+    "test": "qc 17:00 unique",
+    "passed": true
+  }
+]

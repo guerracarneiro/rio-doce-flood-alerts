@@ -1,0 +1,23 @@
+{
+  "checks_passed": 21300,
+  "all_checks_passed": true,
+  "n_summary_rows": 7680,
+  "n_documentary_case_rows": 1440,
+  "thresholds_m": [
+    4.0,
+    4.5,
+    5.0
+  ],
+  "destination_reference_cm": 360,
+  "operator": ">= at GV, > for source predictor",
+  "no_threshold_selection": true,
+  "no_city_labels_in_candidate_generation": true,
+  "no_impact_negative_labels": true,
+  "no_F1_optimization_or_reporting": true,
+  "primary_product": "QC_daily_mean_2023",
+  "secondary_product": "RAW_paired_2024_2026",
+  "primary_gate": "level",
+  "sensitivity_gate": "source_crossing",
+  "documentary_fullH_cases": 2,
+  "left_censored_documentary_cases": 1
+}

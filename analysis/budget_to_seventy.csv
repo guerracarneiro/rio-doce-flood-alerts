@@ -1,0 +1,11 @@
+model,budget,per_100,attained
+Persistence,24,1.875,0.7
+TF2.5 U,44,3.4375,0.7
+Ridge U,53,4.140625,0.7
+Ridge P,54,4.21875,0.7
+TF3 U,57,4.453125,0.7
+TF3 P,62,4.84375,0.7
+LSTM N,72,5.625,0.7
+TF2.5 XReg,86,6.71875,0.7
+LSTM C,116,9.0625,0.7
+Climatology,126,9.84375,0.7

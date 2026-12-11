@@ -1,0 +1,7 @@
+configuration,inputs,target
+Persistence,Most recent available level,Repeat the same level for every horizon.
+Climatology,Past target values grouped by issue month and horizon,Average historical maxima for the corresponding group.
+"Ridge U, Ridge P",U uses 22 level and calendar features. P adds 14 rainfall and network features.,Fit a change from the latest level for each horizon. Restore the level and take cumulative maxima across horizons.
+"LSTM C, LSTM N",Both use 30 days of 18 historical features. Both decoders take 16 daily steps with three channels. C includes a rainfall climatology scenario. N omits it at inference.,Use the same fitted encoder and decoder for both inputs. Positive increments enforce nondecreasing maxima.
+"TF2.5 U, TF2.5 XReg",Both use 730 days of levels. XReg adds rainfall and climatological inputs through an auxiliary regression.,Use the largest daily median in the target window with frozen TimesFM 2.5 weights.
+"TF3 U, TF3 P",Both use 730 days of levels. P adds past rainfall through the multivariate interface.,Use the largest daily median in the target window with frozen TimesFM 3.0 weights.

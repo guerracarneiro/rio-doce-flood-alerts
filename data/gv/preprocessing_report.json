@@ -1,0 +1,17 @@
+{
+  "stage_export_rows": 2865,
+  "discharge_export_rows": 687,
+  "source_zip_sha256": "cef0d9ba80ad61bfb2aefbef761b7626e7b91c094891e660d616af78b979583e",
+  "quality_controlled_mean_first": "1938-01-15",
+  "quality_controlled_mean_last": "2023-12-31",
+  "raw_paired_max_last": "2026-07-31",
+  "conflicting_keys": 0,
+  "duplicate_keys": 93,
+  "impossible_populated_dates": 0,
+  "station": "56850000",
+  "stage_original_unit": "cm",
+  "primary_qc_rule": "NivelConsistencia=2, MediaDiaria=1, CotaDDStatus=1",
+  "raw_rule": "Only secondary. Both 07:00 and 17:00 present. Exclude explicit 0,2,3,4 or conflicts. Preserve blank status as unspecified.",
+  "time_basis": "Local calendar dates and recorded 07:00/17:00. No inferred subdaily sampling.",
+  "checks_passed": 12
+}

@@ -1,0 +1,93 @@
+\documentclass{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\renewcommand{\rmdefault}{ptm}
+\usepackage{tikz}
+\pagestyle{empty}
+\begin{document}
+\setbox0=\hbox{\begingroup%
+\definecolor{ink}{HTML}{1A1A1A}%
+\definecolor{river}{HTML}{2F5D84}%
+\definecolor{water}{HTML}{E6EDF3}%
+\definecolor{paper}{HTML}{FFFFFF}%
+\definecolor{ridgeU}{HTML}{1F4E79}%
+\definecolor{ridgeP}{HTML}{4F7FB0}%
+\definecolor{lstmC}{HTML}{A86A00}%
+\definecolor{lstmN}{HTML}{C08A2E}%
+\definecolor{tfUni}{HTML}{914646}%
+\definecolor{tfCov}{HTML}{C0716B}%
+\definecolor{persistence}{HTML}{3A3A3A}%
+\definecolor{climatology}{HTML}{8C8C8C}%
+\begin{tikzpicture}[x=1mm,y=1mm,text=ink,font=\fontsize{7.3}{8.1}\selectfont,line cap=round,line join=round]
+\draw[ink,line width=.44pt] (0.0000,31.0000)--(0.0000,0.0000)--(62.0000,0.0000);
+\draw[ink,line width=.44pt] (1.4762,0.0000)--(1.4762,-0.8000);
+\node[inner sep=.5pt,] at (1.4762,-2.8000) {1};
+\draw[ink,line width=.44pt] (9.9116,0.0000)--(9.9116,-0.8000);
+\node[inner sep=.5pt,] at (9.9116,-2.8000) {3};
+\draw[ink,line width=.44pt] (26.7823,0.0000)--(26.7823,-0.8000);
+\node[inner sep=.5pt,] at (26.7823,-2.8000) {7};
+\draw[ink,line width=.44pt] (60.5238,0.0000)--(60.5238,-0.8000);
+\node[inner sep=.5pt,] at (60.5238,-2.8000) {15};
+\draw[ink,line width=.44pt] (-0.8000,0.0000)--(0.0000,0.0000);
+\node[inner sep=.5pt,anchor=east] at (-1.5000,0.0000) {0};
+\draw[ink,line width=.44pt] (-0.8000,6.2000)--(0.0000,6.2000);
+\node[inner sep=.5pt,anchor=east] at (-1.5000,6.2000) {20};
+\draw[ink,line width=.44pt] (-0.8000,12.4000)--(0.0000,12.4000);
+\node[inner sep=.5pt,anchor=east] at (-1.5000,12.4000) {40};
+\draw[ink,line width=.44pt] (-0.8000,18.6000)--(0.0000,18.6000);
+\node[inner sep=.5pt,anchor=east] at (-1.5000,18.6000) {60};
+\draw[ink,line width=.44pt] (-0.8000,24.8000)--(0.0000,24.8000);
+\node[inner sep=.5pt,anchor=east] at (-1.5000,24.8000) {80};
+\draw[ink,line width=.44pt] (-0.8000,31.0000)--(0.0000,31.0000);
+\node[inner sep=.5pt,anchor=east] at (-1.5000,31.0000) {100};
+\node[inner sep=.5pt,] at (31.0000,-7.1000) {Required preparation lead (days)};
+\node[inner sep=.5pt,rotate=90] at (-10.4000,15.5000) {Episodes covered (\%)};
+\draw[lstmC,solid,line width=.85pt] (0.0000,40.0000)--(4.8000,40.0000);
+\draw[draw=lstmC,fill=lstmC,line width=.62pt,solid] (2.4000,39.3200)--(2.9889,40.3400)--(1.8111,40.3400)--cycle;
+\node[inner sep=.5pt,anchor=west] at (6.0000,40.0000) {LSTM C};
+\draw[ridgeP,solid,line width=.85pt] (21.0000,40.0000)--(25.8000,40.0000);
+\draw[draw=ridgeP,fill=paper,line width=.62pt,solid] (23.4000,40.6800)--(22.7533,40.2101)--(23.0003,39.4499)--(23.7997,39.4499)--(24.0467,40.2101)--cycle;
+\node[inner sep=.5pt,anchor=west] at (27.0000,40.0000) {Ridge P};
+\draw[tfCov,solid,line width=.85pt] (42.0000,40.0000)--(46.8000,40.0000);
+\draw[draw=tfCov,fill=paper,line width=.62pt,solid] (44.4000,40.0000) circle[radius=0.680mm];
+\node[inner sep=.5pt,anchor=west] at (48.0000,40.0000) {TF2.5 XReg};
+\draw[climatology,solid,line width=.85pt] (0.0000,35.8000)--(4.8000,35.8000);
+\draw[draw=climatology,fill=paper,line width=.62pt,solid] (2.4000,36.4800)--(1.7200,35.8000)--(2.4000,35.1200)--(3.0800,35.8000)--cycle;
+\node[inner sep=.5pt,anchor=west] at (6.0000,35.8000) {Climatology};
+\draw[lstmC,solid,line width=0.82pt] (1.4762,25.8333)--(9.9116,18.6000);
+\draw[lstmC,solid,line width=0.82pt] (9.9116,18.6000)--(26.7823,8.2667);
+\draw[lstmC,solid,line width=0.82pt] (26.7823,8.2667)--(60.5238,1.0333);
+\draw[ridgeP,solid,line width=0.82pt] (1.4762,24.8000)--(9.9116,18.6000);
+\draw[ridgeP,solid,line width=0.82pt] (9.9116,18.6000)--(26.7823,3.1000);
+\draw[ridgeP,solid,line width=1.60pt] (26.7823,3.1000)--(60.5238,0.0000);
+\draw[tfCov,solid,line width=0.82pt] (26.7823,3.1000)--(60.5238,0.0000);
+\draw[tfCov,solid,line width=0.82pt] (1.4762,6.2000)--(9.9116,3.1000);
+\draw[tfCov,solid,line width=0.82pt] (9.9116,3.1000)--(26.7823,3.1000);
+\draw[climatology,solid,line width=0.82pt] (1.4762,24.8000)--(9.9116,24.8000);
+\draw[climatology,solid,line width=0.82pt] (9.9116,24.8000)--(26.7823,24.8000);
+\draw[climatology,solid,line width=0.82pt] (26.7823,24.8000)--(60.5238,15.5000);
+\draw[draw=tfCov,fill=paper,line width=.62pt,solid] (1.4762,6.2000) circle[radius=0.640mm];
+\draw[draw=ridgeP,fill=paper,line width=.62pt,solid] (1.4762,26.6000)--(-0.2357,25.3562)--(0.4182,23.3438)--(2.5342,23.3438)--(3.1881,25.3562)--cycle;
+\draw[draw=climatology,fill=paper,line width=.62pt,solid] (1.4762,26.0200)--(0.2562,24.8000)--(1.4762,23.5800)--(2.6962,24.8000)--cycle;
+\draw[draw=lstmC,fill=lstmC,line width=.62pt,solid] (1.4762,25.1933)--(2.0304,26.1533)--(0.9219,26.1533)--cycle;
+\draw[draw=tfCov,fill=paper,line width=.62pt,solid] (9.9116,3.1000) circle[radius=0.640mm];
+\draw[draw=ridgeP,fill=paper,line width=.62pt,solid] (9.9116,19.8200)--(8.7513,18.9770)--(9.1945,17.6130)--(10.6287,17.6130)--(11.0719,18.9770)--cycle;
+\draw[draw=lstmC,fill=lstmC,line width=.62pt,solid] (9.9116,17.9600)--(10.4658,18.9200)--(9.3573,18.9200)--cycle;
+\draw[draw=climatology,fill=paper,line width=.62pt,solid] (9.9116,25.4400)--(9.2716,24.8000)--(9.9116,24.1600)--(10.5516,24.8000)--cycle;
+\draw[draw=ridgeP,fill=paper,line width=.62pt,solid] (26.7823,4.3200)--(25.6220,3.4770)--(26.0652,2.1130)--(27.4994,2.1130)--(27.9426,3.4770)--cycle;
+\draw[draw=tfCov,fill=paper,line width=.62pt,solid] (26.7823,3.1000) circle[radius=0.640mm];
+\draw[draw=lstmC,fill=lstmC,line width=.62pt,solid] (26.7823,7.6267)--(27.3366,8.5867)--(26.2281,8.5867)--cycle;
+\draw[draw=climatology,fill=paper,line width=.62pt,solid] (26.7823,25.4400)--(26.1423,24.8000)--(26.7823,24.1600)--(27.4223,24.8000)--cycle;
+\draw[draw=ridgeP,fill=paper,line width=.62pt,solid] (60.5238,1.8000)--(58.8119,0.5562)--(59.4658,-1.4562)--(61.5818,-1.4562)--(62.2357,0.5562)--cycle;
+\draw[draw=tfCov,fill=paper,line width=.62pt,solid] (60.5238,0.0000) circle[radius=1.220mm];
+\draw[draw=lstmC,fill=lstmC,line width=.62pt,solid] (60.5238,0.3933)--(61.0781,1.3533)--(59.9696,1.3533)--cycle;
+\draw[draw=climatology,fill=paper,line width=.62pt,solid] (60.5238,16.1400)--(59.8838,15.5000)--(60.5238,14.8600)--(61.1638,15.5000)--cycle;
+\end{tikzpicture}
+\endgroup}
+\setbox0=\hbox{\kern1mm\vbox{\kern1mm\hbox{\box0}\kern1mm}\kern1mm}
+\pdfpagewidth=\wd0
+\pdfpageheight=\dimexpr\ht0+\dp0\relax
+\pdfhorigin=0pt
+\pdfvorigin=0pt
+\shipout\box0
+\end{document}

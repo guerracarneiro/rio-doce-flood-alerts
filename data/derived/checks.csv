@@ -1,0 +1,2873 @@
+check,computed,supplied,pass_check
+baseline P0 LSTM_F4F2_A_CLIM 11 4.0 1 n_opportunities,1280.0,1280.0,True
+baseline P0 LSTM_F4F2_A_CLIM 11 4.0 1 n_episodes,10.0,10.0,True
+baseline P0 LSTM_F4F2_A_CLIM 11 4.0 1 n_detected,3.0,3.0,True
+baseline P0 LSTM_F4F2_A_CLIM 11 4.0 1 n_messages,7.0,7.0,True
+baseline P0 LSTM_F4F2_A_CLIM 11 4.0 1 n_false,4.0,4.0,True
+coverage P0 LSTM_F4F2_A_CLIM 11 4.0 1 1,0.3,0.3,True
+lead P0 LSTM_F4F2_A_CLIM 11 4.0 1,1.0,1.0,True
+baseline P0 LSTM_F4F2_A 11 4.0 1 n_opportunities,1280.0,1280.0,True
+baseline P0 LSTM_F4F2_A 11 4.0 1 n_episodes,10.0,10.0,True
+baseline P0 LSTM_F4F2_A 11 4.0 1 n_detected,4.0,4.0,True
+baseline P0 LSTM_F4F2_A 11 4.0 1 n_messages,8.0,8.0,True
+baseline P0 LSTM_F4F2_A 11 4.0 1 n_false,4.0,4.0,True
+coverage P0 LSTM_F4F2_A 11 4.0 1 1,0.4,0.4,True
+lead P0 LSTM_F4F2_A 11 4.0 1,1.0,1.0,True
+baseline P0 LSTM_F4F2_A_CLIM 22 4.0 1 n_opportunities,1280.0,1280.0,True
+baseline P0 LSTM_F4F2_A_CLIM 22 4.0 1 n_episodes,10.0,10.0,True
+baseline P0 LSTM_F4F2_A_CLIM 22 4.0 1 n_detected,3.0,3.0,True
+baseline P0 LSTM_F4F2_A_CLIM 22 4.0 1 n_messages,7.0,7.0,True
+baseline P0 LSTM_F4F2_A_CLIM 22 4.0 1 n_false,4.0,4.0,True
+coverage P0 LSTM_F4F2_A_CLIM 22 4.0 1 1,0.3,0.3,True
+lead P0 LSTM_F4F2_A_CLIM 22 4.0 1,1.0,1.0,True
+baseline P0 LSTM_F4F2_A 22 4.0 1 n_opportunities,1280.0,1280.0,True
+baseline P0 LSTM_F4F2_A 22 4.0 1 n_episodes,10.0,10.0,True
+baseline P0 LSTM_F4F2_A 22 4.0 1 n_detected,3.0,3.0,True
+baseline P0 LSTM_F4F2_A 22 4.0 1 n_messages,7.0,7.0,True
+baseline P0 LSTM_F4F2_A 22 4.0 1 n_false,4.0,4.0,True
+coverage P0 LSTM_F4F2_A 22 4.0 1 1,0.3,0.3,True
+lead P0 LSTM_F4F2_A 22 4.0 1,1.0,1.0,True
+baseline P0 LSTM_F4F2_A_CLIM 33 4.0 1 n_opportunities,1280.0,1280.0,True
+baseline P0 LSTM_F4F2_A_CLIM 33 4.0 1 n_episodes,10.0,10.0,True
+baseline P0 LSTM_F4F2_A_CLIM 33 4.0 1 n_detected,3.0,3.0,True
+baseline P0 LSTM_F4F2_A_CLIM 33 4.0 1 n_messages,7.0,7.0,True
+baseline P0 LSTM_F4F2_A_CLIM 33 4.0 1 n_false,4.0,4.0,True
+coverage P0 LSTM_F4F2_A_CLIM 33 4.0 1 1,0.3,0.3,True
+lead P0 LSTM_F4F2_A_CLIM 33 4.0 1,1.0,1.0,True
+baseline P0 LSTM_F4F2_A 33 4.0 1 n_opportunities,1280.0,1280.0,True
+baseline P0 LSTM_F4F2_A 33 4.0 1 n_episodes,10.0,10.0,True
+baseline P0 LSTM_F4F2_A 33 4.0 1 n_detected,3.0,3.0,True
+baseline P0 LSTM_F4F2_A 33 4.0 1 n_messages,8.0,8.0,True
+baseline P0 LSTM_F4F2_A 33 4.0 1 n_false,5.0,5.0,True
+coverage P0 LSTM_F4F2_A 33 4.0 1 1,0.3,0.3,True
+lead P0 LSTM_F4F2_A 33 4.0 1,1.0,1.0,True
+baseline P0 RIDGE_R_NP -1 4.0 1 n_opportunities,1280.0,1280.0,True
+baseline P0 RIDGE_R_NP -1 4.0 1 n_episodes,10.0,10.0,True
+baseline P0 RIDGE_R_NP -1 4.0 1 n_detected,1.0,1.0,True
+baseline P0 RIDGE_R_NP -1 4.0 1 n_messages,4.0,4.0,True
+baseline P0 RIDGE_R_NP -1 4.0 1 n_false,3.0,3.0,True
+coverage P0 RIDGE_R_NP -1 4.0 1 1,0.1,0.1,True
+lead P0 RIDGE_R_NP -1 4.0 1,1.0,1.0,True
+baseline P0 RIDGE_R_U -1 4.0 1 n_opportunities,1280.0,1280.0,True
+baseline P0 RIDGE_R_U -1 4.0 1 n_episodes,10.0,10.0,True
+baseline P0 RIDGE_R_U -1 4.0 1 n_detected,0.0,0.0,True
+baseline P0 RIDGE_R_U -1 4.0 1 n_messages,1.0,1.0,True
+baseline P0 RIDGE_R_U -1 4.0 1 n_false,1.0,1.0,True
+coverage P0 RIDGE_R_U -1 4.0 1 1,0.0,0.0,True
+baseline P0 B_MAX_PERS -1 4.0 1 n_opportunities,1280.0,1280.0,True
+baseline P0 B_MAX_PERS -1 4.0 1 n_episodes,10.0,10.0,True
+baseline P0 B_MAX_PERS -1 4.0 1 n_detected,0.0,0.0,True
+baseline P0 B_MAX_PERS -1 4.0 1 n_messages,0.0,0.0,True
+baseline P0 B_MAX_PERS -1 4.0 1 n_false,0.0,0.0,True
+coverage P0 B_MAX_PERS -1 4.0 1 1,0.0,0.0,True
+baseline P0 B_MAX_CLIM -1 4.0 1 n_opportunities,1280.0,1280.0,True
+baseline P0 B_MAX_CLIM -1 4.0 1 n_episodes,10.0,10.0,True
+baseline P0 B_MAX_CLIM -1 4.0 1 n_detected,0.0,0.0,True
+baseline P0 B_MAX_CLIM -1 4.0 1 n_messages,0.0,0.0,True
+baseline P0 B_MAX_CLIM -1 4.0 1 n_false,0.0,0.0,True
+coverage P0 B_MAX_CLIM -1 4.0 1 1,0.0,0.0,True
+baseline P0 TF25_U -1 4.0 1 n_opportunities,1280.0,1280.0,True
+baseline P0 TF25_U -1 4.0 1 n_episodes,10.0,10.0,True
+baseline P0 TF25_U -1 4.0 1 n_detected,1.0,1.0,True
+baseline P0 TF25_U -1 4.0 1 n_messages,1.0,1.0,True
+baseline P0 TF25_U -1 4.0 1 n_false,0.0,0.0,True
+coverage P0 TF25_U -1 4.0 1 1,0.1,0.1,True
+lead P0 TF25_U -1 4.0 1,1.0,1.0,True
+baseline P0 TF25_XREG -1 4.0 1 n_opportunities,1280.0,1280.0,True
+baseline P0 TF25_XREG -1 4.0 1 n_episodes,10.0,10.0,True
+baseline P0 TF25_XREG -1 4.0 1 n_detected,2.0,2.0,True
+baseline P0 TF25_XREG -1 4.0 1 n_messages,5.0,5.0,True
+baseline P0 TF25_XREG -1 4.0 1 n_false,3.0,3.0,True
+coverage P0 TF25_XREG -1 4.0 1 1,0.2,0.2,True
+lead P0 TF25_XREG -1 4.0 1,1.0,1.0,True
+baseline P0 TF30_U -1 4.0 1 n_opportunities,1280.0,1280.0,True
+baseline P0 TF30_U -1 4.0 1 n_episodes,10.0,10.0,True
+baseline P0 TF30_U -1 4.0 1 n_detected,0.0,0.0,True
+baseline P0 TF30_U -1 4.0 1 n_messages,0.0,0.0,True
+baseline P0 TF30_U -1 4.0 1 n_false,0.0,0.0,True
+coverage P0 TF30_U -1 4.0 1 1,0.0,0.0,True
+baseline P0 TF30_P34_PAST -1 4.0 1 n_opportunities,1280.0,1280.0,True
+baseline P0 TF30_P34_PAST -1 4.0 1 n_episodes,10.0,10.0,True
+baseline P0 TF30_P34_PAST -1 4.0 1 n_detected,0.0,0.0,True
+baseline P0 TF30_P34_PAST -1 4.0 1 n_messages,1.0,1.0,True
+baseline P0 TF30_P34_PAST -1 4.0 1 n_false,1.0,1.0,True
+coverage P0 TF30_P34_PAST -1 4.0 1 1,0.0,0.0,True
+baseline P0 LSTM_F4F2_A_CLIM 11 4.0 3 n_opportunities,1280.0,1280.0,True
+baseline P0 LSTM_F4F2_A_CLIM 11 4.0 3 n_episodes,10.0,10.0,True
+baseline P0 LSTM_F4F2_A_CLIM 11 4.0 3 n_detected,8.0,8.0,True
+baseline P0 LSTM_F4F2_A_CLIM 11 4.0 3 n_messages,26.0,26.0,True
+baseline P0 LSTM_F4F2_A_CLIM 11 4.0 3 n_false,10.0,10.0,True
+coverage P0 LSTM_F4F2_A_CLIM 11 4.0 3 1,0.8,0.8,True
+coverage P0 LSTM_F4F2_A_CLIM 11 4.0 3 3,0.3,0.3,True
+lead P0 LSTM_F4F2_A_CLIM 11 4.0 3,2.0,2.0,True
+baseline P0 LSTM_F4F2_A 11 4.0 3 n_opportunities,1280.0,1280.0,True
+baseline P0 LSTM_F4F2_A 11 4.0 3 n_episodes,10.0,10.0,True
+baseline P0 LSTM_F4F2_A 11 4.0 3 n_detected,9.0,9.0,True
+baseline P0 LSTM_F4F2_A 11 4.0 3 n_messages,26.0,26.0,True
+baseline P0 LSTM_F4F2_A 11 4.0 3 n_false,9.0,9.0,True
+coverage P0 LSTM_F4F2_A 11 4.0 3 1,0.9,0.9,True
+coverage P0 LSTM_F4F2_A 11 4.0 3 3,0.3,0.3,True
+lead P0 LSTM_F4F2_A 11 4.0 3,2.0,2.0,True
+baseline P0 LSTM_F4F2_A_CLIM 22 4.0 3 n_opportunities,1280.0,1280.0,True
+baseline P0 LSTM_F4F2_A_CLIM 22 4.0 3 n_episodes,10.0,10.0,True
+baseline P0 LSTM_F4F2_A_CLIM 22 4.0 3 n_detected,7.0,7.0,True
+baseline P0 LSTM_F4F2_A_CLIM 22 4.0 3 n_messages,22.0,22.0,True
+baseline P0 LSTM_F4F2_A_CLIM 22 4.0 3 n_false,9.0,9.0,True
+coverage P0 LSTM_F4F2_A_CLIM 22 4.0 3 1,0.7,0.7,True
+coverage P0 LSTM_F4F2_A_CLIM 22 4.0 3 3,0.2,0.2,True
+lead P0 LSTM_F4F2_A_CLIM 22 4.0 3,2.0,2.0,True
+baseline P0 LSTM_F4F2_A 22 4.0 3 n_opportunities,1280.0,1280.0,True
+baseline P0 LSTM_F4F2_A 22 4.0 3 n_episodes,10.0,10.0,True
+baseline P0 LSTM_F4F2_A 22 4.0 3 n_detected,8.0,8.0,True
+baseline P0 LSTM_F4F2_A 22 4.0 3 n_messages,23.0,23.0,True
+baseline P0 LSTM_F4F2_A 22 4.0 3 n_false,9.0,9.0,True
+coverage P0 LSTM_F4F2_A 22 4.0 3 1,0.8,0.8,True
+coverage P0 LSTM_F4F2_A 22 4.0 3 3,0.2,0.2,True
+lead P0 LSTM_F4F2_A 22 4.0 3,2.0,2.0,True
+baseline P0 LSTM_F4F2_A_CLIM 33 4.0 3 n_opportunities,1280.0,1280.0,True
+baseline P0 LSTM_F4F2_A_CLIM 33 4.0 3 n_episodes,10.0,10.0,True
+baseline P0 LSTM_F4F2_A_CLIM 33 4.0 3 n_detected,9.0,9.0,True
+baseline P0 LSTM_F4F2_A_CLIM 33 4.0 3 n_messages,25.0,25.0,True
+baseline P0 LSTM_F4F2_A_CLIM 33 4.0 3 n_false,9.0,9.0,True
+coverage P0 LSTM_F4F2_A_CLIM 33 4.0 3 1,0.9,0.9,True
+coverage P0 LSTM_F4F2_A_CLIM 33 4.0 3 3,0.2,0.2,True
+lead P0 LSTM_F4F2_A_CLIM 33 4.0 3,2.0,2.0,True
+baseline P0 LSTM_F4F2_A 33 4.0 3 n_opportunities,1280.0,1280.0,True
+baseline P0 LSTM_F4F2_A 33 4.0 3 n_episodes,10.0,10.0,True
+baseline P0 LSTM_F4F2_A 33 4.0 3 n_detected,9.0,9.0,True
+baseline P0 LSTM_F4F2_A 33 4.0 3 n_messages,28.0,28.0,True
+baseline P0 LSTM_F4F2_A 33 4.0 3 n_false,11.0,11.0,True
+coverage P0 LSTM_F4F2_A 33 4.0 3 1,0.9,0.9,True
+coverage P0 LSTM_F4F2_A 33 4.0 3 3,0.2,0.2,True
+lead P0 LSTM_F4F2_A 33 4.0 3,2.0,2.0,True
+baseline P0 RIDGE_R_NP -1 4.0 3 n_opportunities,1280.0,1280.0,True
+baseline P0 RIDGE_R_NP -1 4.0 3 n_episodes,10.0,10.0,True
+baseline P0 RIDGE_R_NP -1 4.0 3 n_detected,5.0,5.0,True
+baseline P0 RIDGE_R_NP -1 4.0 3 n_messages,12.0,12.0,True
+baseline P0 RIDGE_R_NP -1 4.0 3 n_false,5.0,5.0,True
+coverage P0 RIDGE_R_NP -1 4.0 3 1,0.5,0.5,True
+coverage P0 RIDGE_R_NP -1 4.0 3 3,0.1,0.1,True
+lead P0 RIDGE_R_NP -1 4.0 3,1.0,1.0,True
+baseline P0 RIDGE_R_U -1 4.0 3 n_opportunities,1280.0,1280.0,True
+baseline P0 RIDGE_R_U -1 4.0 3 n_episodes,10.0,10.0,True
+baseline P0 RIDGE_R_U -1 4.0 3 n_detected,1.0,1.0,True
+baseline P0 RIDGE_R_U -1 4.0 3 n_messages,5.0,5.0,True
+baseline P0 RIDGE_R_U -1 4.0 3 n_false,4.0,4.0,True
+coverage P0 RIDGE_R_U -1 4.0 3 1,0.1,0.1,True
+coverage P0 RIDGE_R_U -1 4.0 3 3,0.0,0.0,True
+lead P0 RIDGE_R_U -1 4.0 3,1.0,1.0,True
+baseline P0 B_MAX_PERS -1 4.0 3 n_opportunities,1280.0,1280.0,True
+baseline P0 B_MAX_PERS -1 4.0 3 n_episodes,10.0,10.0,True
+baseline P0 B_MAX_PERS -1 4.0 3 n_detected,0.0,0.0,True
+baseline P0 B_MAX_PERS -1 4.0 3 n_messages,0.0,0.0,True
+baseline P0 B_MAX_PERS -1 4.0 3 n_false,0.0,0.0,True
+coverage P0 B_MAX_PERS -1 4.0 3 1,0.0,0.0,True
+coverage P0 B_MAX_PERS -1 4.0 3 3,0.0,0.0,True
+baseline P0 B_MAX_CLIM -1 4.0 3 n_opportunities,1280.0,1280.0,True
+baseline P0 B_MAX_CLIM -1 4.0 3 n_episodes,10.0,10.0,True
+baseline P0 B_MAX_CLIM -1 4.0 3 n_detected,0.0,0.0,True
+baseline P0 B_MAX_CLIM -1 4.0 3 n_messages,0.0,0.0,True
+baseline P0 B_MAX_CLIM -1 4.0 3 n_false,0.0,0.0,True
+coverage P0 B_MAX_CLIM -1 4.0 3 1,0.0,0.0,True
+coverage P0 B_MAX_CLIM -1 4.0 3 3,0.0,0.0,True
+baseline P0 TF25_U -1 4.0 3 n_opportunities,1280.0,1280.0,True
+baseline P0 TF25_U -1 4.0 3 n_episodes,10.0,10.0,True
+baseline P0 TF25_U -1 4.0 3 n_detected,1.0,1.0,True
+baseline P0 TF25_U -1 4.0 3 n_messages,1.0,1.0,True
+baseline P0 TF25_U -1 4.0 3 n_false,0.0,0.0,True
+coverage P0 TF25_U -1 4.0 3 1,0.1,0.1,True
+coverage P0 TF25_U -1 4.0 3 3,0.0,0.0,True
+lead P0 TF25_U -1 4.0 3,1.0,1.0,True
+baseline P0 TF25_XREG -1 4.0 3 n_opportunities,1280.0,1280.0,True
+baseline P0 TF25_XREG -1 4.0 3 n_episodes,10.0,10.0,True
+baseline P0 TF25_XREG -1 4.0 3 n_detected,2.0,2.0,True
+baseline P0 TF25_XREG -1 4.0 3 n_messages,6.0,6.0,True
+baseline P0 TF25_XREG -1 4.0 3 n_false,2.0,2.0,True
+coverage P0 TF25_XREG -1 4.0 3 1,0.2,0.2,True
+coverage P0 TF25_XREG -1 4.0 3 3,0.1,0.1,True
+lead P0 TF25_XREG -1 4.0 3,2.0,2.0,True
+baseline P0 TF30_U -1 4.0 3 n_opportunities,1280.0,1280.0,True
+baseline P0 TF30_U -1 4.0 3 n_episodes,10.0,10.0,True
+baseline P0 TF30_U -1 4.0 3 n_detected,0.0,0.0,True
+baseline P0 TF30_U -1 4.0 3 n_messages,0.0,0.0,True
+baseline P0 TF30_U -1 4.0 3 n_false,0.0,0.0,True
+coverage P0 TF30_U -1 4.0 3 1,0.0,0.0,True
+coverage P0 TF30_U -1 4.0 3 3,0.0,0.0,True
+baseline P0 TF30_P34_PAST -1 4.0 3 n_opportunities,1280.0,1280.0,True
+baseline P0 TF30_P34_PAST -1 4.0 3 n_episodes,10.0,10.0,True
+baseline P0 TF30_P34_PAST -1 4.0 3 n_detected,0.0,0.0,True
+baseline P0 TF30_P34_PAST -1 4.0 3 n_messages,1.0,1.0,True
+baseline P0 TF30_P34_PAST -1 4.0 3 n_false,1.0,1.0,True
+coverage P0 TF30_P34_PAST -1 4.0 3 1,0.0,0.0,True
+coverage P0 TF30_P34_PAST -1 4.0 3 3,0.0,0.0,True
+baseline P0 LSTM_F4F2_A_CLIM 11 4.0 7 n_opportunities,1280.0,1280.0,True
+baseline P0 LSTM_F4F2_A_CLIM 11 4.0 7 n_episodes,10.0,10.0,True
+baseline P0 LSTM_F4F2_A_CLIM 11 4.0 7 n_detected,9.0,9.0,True
+baseline P0 LSTM_F4F2_A_CLIM 11 4.0 7 n_messages,32.0,32.0,True
+baseline P0 LSTM_F4F2_A_CLIM 11 4.0 7 n_false,11.0,11.0,True
+coverage P0 LSTM_F4F2_A_CLIM 11 4.0 7 1,0.9,0.9,True
+coverage P0 LSTM_F4F2_A_CLIM 11 4.0 7 3,0.4,0.4,True
+coverage P0 LSTM_F4F2_A_CLIM 11 4.0 7 7,0.0,0.0,True
+lead P0 LSTM_F4F2_A_CLIM 11 4.0 7,2.0,2.0,True
+baseline P0 LSTM_F4F2_A 11 4.0 7 n_opportunities,1280.0,1280.0,True
+baseline P0 LSTM_F4F2_A 11 4.0 7 n_episodes,10.0,10.0,True
+baseline P0 LSTM_F4F2_A 11 4.0 7 n_detected,10.0,10.0,True
+baseline P0 LSTM_F4F2_A 11 4.0 7 n_messages,37.0,37.0,True
+baseline P0 LSTM_F4F2_A 11 4.0 7 n_false,12.0,12.0,True
+coverage P0 LSTM_F4F2_A 11 4.0 7 1,1.0,1.0,True
+coverage P0 LSTM_F4F2_A 11 4.0 7 3,0.4,0.4,True
+coverage P0 LSTM_F4F2_A 11 4.0 7 7,0.0,0.0,True
+lead P0 LSTM_F4F2_A 11 4.0 7,2.0,2.0,True
+baseline P0 LSTM_F4F2_A_CLIM 22 4.0 7 n_opportunities,1280.0,1280.0,True
+baseline P0 LSTM_F4F2_A_CLIM 22 4.0 7 n_episodes,10.0,10.0,True
+baseline P0 LSTM_F4F2_A_CLIM 22 4.0 7 n_detected,8.0,8.0,True
+baseline P0 LSTM_F4F2_A_CLIM 22 4.0 7 n_messages,28.0,28.0,True
+baseline P0 LSTM_F4F2_A_CLIM 22 4.0 7 n_false,9.0,9.0,True
+coverage P0 LSTM_F4F2_A_CLIM 22 4.0 7 1,0.8,0.8,True
+coverage P0 LSTM_F4F2_A_CLIM 22 4.0 7 3,0.4,0.4,True
+coverage P0 LSTM_F4F2_A_CLIM 22 4.0 7 7,0.0,0.0,True
+lead P0 LSTM_F4F2_A_CLIM 22 4.0 7,2.5,2.5,True
+baseline P0 LSTM_F4F2_A 22 4.0 7 n_opportunities,1280.0,1280.0,True
+baseline P0 LSTM_F4F2_A 22 4.0 7 n_episodes,10.0,10.0,True
+baseline P0 LSTM_F4F2_A 22 4.0 7 n_detected,9.0,9.0,True
+baseline P0 LSTM_F4F2_A 22 4.0 7 n_messages,29.0,29.0,True
+baseline P0 LSTM_F4F2_A 22 4.0 7 n_false,9.0,9.0,True
+coverage P0 LSTM_F4F2_A 22 4.0 7 1,0.9,0.9,True
+coverage P0 LSTM_F4F2_A 22 4.0 7 3,0.4,0.4,True
+coverage P0 LSTM_F4F2_A 22 4.0 7 7,0.0,0.0,True
+lead P0 LSTM_F4F2_A 22 4.0 7,2.0,2.0,True
+baseline P0 LSTM_F4F2_A_CLIM 33 4.0 7 n_opportunities,1280.0,1280.0,True
+baseline P0 LSTM_F4F2_A_CLIM 33 4.0 7 n_episodes,10.0,10.0,True
+baseline P0 LSTM_F4F2_A_CLIM 33 4.0 7 n_detected,9.0,9.0,True
+baseline P0 LSTM_F4F2_A_CLIM 33 4.0 7 n_messages,33.0,33.0,True
+baseline P0 LSTM_F4F2_A_CLIM 33 4.0 7 n_false,11.0,11.0,True
+coverage P0 LSTM_F4F2_A_CLIM 33 4.0 7 1,0.9,0.9,True
+coverage P0 LSTM_F4F2_A_CLIM 33 4.0 7 3,0.4,0.4,True
+coverage P0 LSTM_F4F2_A_CLIM 33 4.0 7 7,0.1,0.1,True
+lead P0 LSTM_F4F2_A_CLIM 33 4.0 7,2.0,2.0,True
+baseline P0 LSTM_F4F2_A 33 4.0 7 n_opportunities,1280.0,1280.0,True
+baseline P0 LSTM_F4F2_A 33 4.0 7 n_episodes,10.0,10.0,True
+baseline P0 LSTM_F4F2_A 33 4.0 7 n_detected,9.0,9.0,True
+baseline P0 LSTM_F4F2_A 33 4.0 7 n_messages,36.0,36.0,True
+baseline P0 LSTM_F4F2_A 33 4.0 7 n_false,13.0,13.0,True
+coverage P0 LSTM_F4F2_A 33 4.0 7 1,0.9,0.9,True
+coverage P0 LSTM_F4F2_A 33 4.0 7 3,0.5,0.5,True
+coverage P0 LSTM_F4F2_A 33 4.0 7 7,0.1,0.1,True
+lead P0 LSTM_F4F2_A 33 4.0 7,3.0,3.0,True
+baseline P0 RIDGE_R_NP -1 4.0 7 n_opportunities,1280.0,1280.0,True
+baseline P0 RIDGE_R_NP -1 4.0 7 n_episodes,10.0,10.0,True
+baseline P0 RIDGE_R_NP -1 4.0 7 n_detected,7.0,7.0,True
+baseline P0 RIDGE_R_NP -1 4.0 7 n_messages,25.0,25.0,True
+baseline P0 RIDGE_R_NP -1 4.0 7 n_false,9.0,9.0,True
+coverage P0 RIDGE_R_NP -1 4.0 7 1,0.7,0.7,True
+coverage P0 RIDGE_R_NP -1 4.0 7 3,0.3,0.3,True
+coverage P0 RIDGE_R_NP -1 4.0 7 7,0.1,0.1,True
+lead P0 RIDGE_R_NP -1 4.0 7,1.0,1.0,True
+baseline P0 RIDGE_R_U -1 4.0 7 n_opportunities,1280.0,1280.0,True
+baseline P0 RIDGE_R_U -1 4.0 7 n_episodes,10.0,10.0,True
+baseline P0 RIDGE_R_U -1 4.0 7 n_detected,3.0,3.0,True
+baseline P0 RIDGE_R_U -1 4.0 7 n_messages,21.0,21.0,True
+baseline P0 RIDGE_R_U -1 4.0 7 n_false,12.0,12.0,True
+coverage P0 RIDGE_R_U -1 4.0 7 1,0.3,0.3,True
+coverage P0 RIDGE_R_U -1 4.0 7 3,0.1,0.1,True
+coverage P0 RIDGE_R_U -1 4.0 7 7,0.1,0.1,True
+lead P0 RIDGE_R_U -1 4.0 7,1.0,1.0,True
+baseline P0 B_MAX_PERS -1 4.0 7 n_opportunities,1280.0,1280.0,True
+baseline P0 B_MAX_PERS -1 4.0 7 n_episodes,10.0,10.0,True
+baseline P0 B_MAX_PERS -1 4.0 7 n_detected,0.0,0.0,True
+baseline P0 B_MAX_PERS -1 4.0 7 n_messages,0.0,0.0,True
+baseline P0 B_MAX_PERS -1 4.0 7 n_false,0.0,0.0,True
+coverage P0 B_MAX_PERS -1 4.0 7 1,0.0,0.0,True
+coverage P0 B_MAX_PERS -1 4.0 7 3,0.0,0.0,True
+coverage P0 B_MAX_PERS -1 4.0 7 7,0.0,0.0,True
+baseline P0 B_MAX_CLIM -1 4.0 7 n_opportunities,1280.0,1280.0,True
+baseline P0 B_MAX_CLIM -1 4.0 7 n_episodes,10.0,10.0,True
+baseline P0 B_MAX_CLIM -1 4.0 7 n_detected,4.0,4.0,True
+baseline P0 B_MAX_CLIM -1 4.0 7 n_messages,151.0,151.0,True
+baseline P0 B_MAX_CLIM -1 4.0 7 n_false,123.0,123.0,True
+coverage P0 B_MAX_CLIM -1 4.0 7 1,0.4,0.4,True
+coverage P0 B_MAX_CLIM -1 4.0 7 3,0.4,0.4,True
+coverage P0 B_MAX_CLIM -1 4.0 7 7,0.4,0.4,True
+lead P0 B_MAX_CLIM -1 4.0 7,7.0,7.0,True
+baseline P0 TF25_U -1 4.0 7 n_opportunities,1280.0,1280.0,True
+baseline P0 TF25_U -1 4.0 7 n_episodes,10.0,10.0,True
+baseline P0 TF25_U -1 4.0 7 n_detected,1.0,1.0,True
+baseline P0 TF25_U -1 4.0 7 n_messages,1.0,1.0,True
+baseline P0 TF25_U -1 4.0 7 n_false,0.0,0.0,True
+coverage P0 TF25_U -1 4.0 7 1,0.1,0.1,True
+coverage P0 TF25_U -1 4.0 7 3,0.0,0.0,True
+coverage P0 TF25_U -1 4.0 7 7,0.0,0.0,True
+lead P0 TF25_U -1 4.0 7,1.0,1.0,True
+baseline P0 TF25_XREG -1 4.0 7 n_opportunities,1280.0,1280.0,True
+baseline P0 TF25_XREG -1 4.0 7 n_episodes,10.0,10.0,True
+baseline P0 TF25_XREG -1 4.0 7 n_detected,2.0,2.0,True
+baseline P0 TF25_XREG -1 4.0 7 n_messages,8.0,8.0,True
+baseline P0 TF25_XREG -1 4.0 7 n_false,3.0,3.0,True
+coverage P0 TF25_XREG -1 4.0 7 1,0.2,0.2,True
+coverage P0 TF25_XREG -1 4.0 7 3,0.1,0.1,True
+coverage P0 TF25_XREG -1 4.0 7 7,0.1,0.1,True
+lead P0 TF25_XREG -1 4.0 7,4.0,4.0,True
+baseline P0 TF30_U -1 4.0 7 n_opportunities,1280.0,1280.0,True
+baseline P0 TF30_U -1 4.0 7 n_episodes,10.0,10.0,True
+baseline P0 TF30_U -1 4.0 7 n_detected,0.0,0.0,True
+baseline P0 TF30_U -1 4.0 7 n_messages,1.0,1.0,True
+baseline P0 TF30_U -1 4.0 7 n_false,1.0,1.0,True
+coverage P0 TF30_U -1 4.0 7 1,0.0,0.0,True
+coverage P0 TF30_U -1 4.0 7 3,0.0,0.0,True
+coverage P0 TF30_U -1 4.0 7 7,0.0,0.0,True
+baseline P0 TF30_P34_PAST -1 4.0 7 n_opportunities,1280.0,1280.0,True
+baseline P0 TF30_P34_PAST -1 4.0 7 n_episodes,10.0,10.0,True
+baseline P0 TF30_P34_PAST -1 4.0 7 n_detected,0.0,0.0,True
+baseline P0 TF30_P34_PAST -1 4.0 7 n_messages,1.0,1.0,True
+baseline P0 TF30_P34_PAST -1 4.0 7 n_false,1.0,1.0,True
+coverage P0 TF30_P34_PAST -1 4.0 7 1,0.0,0.0,True
+coverage P0 TF30_P34_PAST -1 4.0 7 3,0.0,0.0,True
+coverage P0 TF30_P34_PAST -1 4.0 7 7,0.0,0.0,True
+baseline P0 LSTM_F4F2_A_CLIM 11 4.0 15 n_opportunities,1280.0,1280.0,True
+baseline P0 LSTM_F4F2_A_CLIM 11 4.0 15 n_episodes,10.0,10.0,True
+baseline P0 LSTM_F4F2_A_CLIM 11 4.0 15 n_detected,10.0,10.0,True
+baseline P0 LSTM_F4F2_A_CLIM 11 4.0 15 n_messages,129.0,129.0,True
+baseline P0 LSTM_F4F2_A_CLIM 11 4.0 15 n_false,74.0,74.0,True
+coverage P0 LSTM_F4F2_A_CLIM 11 4.0 15 1,1.0,1.0,True
+coverage P0 LSTM_F4F2_A_CLIM 11 4.0 15 3,0.9,0.9,True
+coverage P0 LSTM_F4F2_A_CLIM 11 4.0 15 7,0.6,0.6,True
+coverage P0 LSTM_F4F2_A_CLIM 11 4.0 15 15,0.2,0.2,True
+lead P0 LSTM_F4F2_A_CLIM 11 4.0 15,7.5,7.5,True
+baseline P0 LSTM_F4F2_A 11 4.0 15 n_opportunities,1280.0,1280.0,True
+baseline P0 LSTM_F4F2_A 11 4.0 15 n_episodes,10.0,10.0,True
+baseline P0 LSTM_F4F2_A 11 4.0 15 n_detected,10.0,10.0,True
+baseline P0 LSTM_F4F2_A 11 4.0 15 n_messages,126.0,126.0,True
+baseline P0 LSTM_F4F2_A 11 4.0 15 n_false,60.0,60.0,True
+coverage P0 LSTM_F4F2_A 11 4.0 15 1,1.0,1.0,True
+coverage P0 LSTM_F4F2_A 11 4.0 15 3,1.0,1.0,True
+coverage P0 LSTM_F4F2_A 11 4.0 15 7,0.7,0.7,True
+coverage P0 LSTM_F4F2_A 11 4.0 15 15,0.2,0.2,True
+lead P0 LSTM_F4F2_A 11 4.0 15,12.0,12.0,True
+baseline P0 LSTM_F4F2_A_CLIM 22 4.0 15 n_opportunities,1280.0,1280.0,True
+baseline P0 LSTM_F4F2_A_CLIM 22 4.0 15 n_episodes,10.0,10.0,True
+baseline P0 LSTM_F4F2_A_CLIM 22 4.0 15 n_detected,10.0,10.0,True
+baseline P0 LSTM_F4F2_A_CLIM 22 4.0 15 n_messages,166.0,166.0,True
+baseline P0 LSTM_F4F2_A_CLIM 22 4.0 15 n_false,116.0,116.0,True
+coverage P0 LSTM_F4F2_A_CLIM 22 4.0 15 1,1.0,1.0,True
+coverage P0 LSTM_F4F2_A_CLIM 22 4.0 15 3,0.8,0.8,True
+coverage P0 LSTM_F4F2_A_CLIM 22 4.0 15 7,0.6,0.6,True
+coverage P0 LSTM_F4F2_A_CLIM 22 4.0 15 15,0.2,0.2,True
+lead P0 LSTM_F4F2_A_CLIM 22 4.0 15,7.5,7.5,True
+baseline P0 LSTM_F4F2_A 22 4.0 15 n_opportunities,1280.0,1280.0,True
+baseline P0 LSTM_F4F2_A 22 4.0 15 n_episodes,10.0,10.0,True
+baseline P0 LSTM_F4F2_A 22 4.0 15 n_detected,10.0,10.0,True
+baseline P0 LSTM_F4F2_A 22 4.0 15 n_messages,95.0,95.0,True
+baseline P0 LSTM_F4F2_A 22 4.0 15 n_false,45.0,45.0,True
+coverage P0 LSTM_F4F2_A 22 4.0 15 1,1.0,1.0,True
+coverage P0 LSTM_F4F2_A 22 4.0 15 3,1.0,1.0,True
+coverage P0 LSTM_F4F2_A 22 4.0 15 7,0.6,0.6,True
+coverage P0 LSTM_F4F2_A 22 4.0 15 15,0.2,0.2,True
+lead P0 LSTM_F4F2_A 22 4.0 15,9.0,9.0,True
+baseline P0 LSTM_F4F2_A_CLIM 33 4.0 15 n_opportunities,1280.0,1280.0,True
+baseline P0 LSTM_F4F2_A_CLIM 33 4.0 15 n_episodes,10.0,10.0,True
+baseline P0 LSTM_F4F2_A_CLIM 33 4.0 15 n_detected,10.0,10.0,True
+baseline P0 LSTM_F4F2_A_CLIM 33 4.0 15 n_messages,75.0,75.0,True
+baseline P0 LSTM_F4F2_A_CLIM 33 4.0 15 n_false,27.0,27.0,True
+coverage P0 LSTM_F4F2_A_CLIM 33 4.0 15 1,1.0,1.0,True
+coverage P0 LSTM_F4F2_A_CLIM 33 4.0 15 3,0.9,0.9,True
+coverage P0 LSTM_F4F2_A_CLIM 33 4.0 15 7,0.5,0.5,True
+coverage P0 LSTM_F4F2_A_CLIM 33 4.0 15 15,0.0,0.0,True
+lead P0 LSTM_F4F2_A_CLIM 33 4.0 15,6.5,6.5,True
+baseline P0 LSTM_F4F2_A 33 4.0 15 n_opportunities,1280.0,1280.0,True
+baseline P0 LSTM_F4F2_A 33 4.0 15 n_episodes,10.0,10.0,True
+baseline P0 LSTM_F4F2_A 33 4.0 15 n_detected,10.0,10.0,True
+baseline P0 LSTM_F4F2_A 33 4.0 15 n_messages,86.0,86.0,True
+baseline P0 LSTM_F4F2_A 33 4.0 15 n_false,32.0,32.0,True
+coverage P0 LSTM_F4F2_A 33 4.0 15 1,1.0,1.0,True
+coverage P0 LSTM_F4F2_A 33 4.0 15 3,1.0,1.0,True
+coverage P0 LSTM_F4F2_A 33 4.0 15 7,0.6,0.6,True
+coverage P0 LSTM_F4F2_A 33 4.0 15 15,0.0,0.0,True
+lead P0 LSTM_F4F2_A 33 4.0 15,9.0,9.0,True
+baseline P0 RIDGE_R_NP -1 4.0 15 n_opportunities,1280.0,1280.0,True
+baseline P0 RIDGE_R_NP -1 4.0 15 n_episodes,10.0,10.0,True
+baseline P0 RIDGE_R_NP -1 4.0 15 n_detected,9.0,9.0,True
+baseline P0 RIDGE_R_NP -1 4.0 15 n_messages,63.0,63.0,True
+baseline P0 RIDGE_R_NP -1 4.0 15 n_false,34.0,34.0,True
+coverage P0 RIDGE_R_NP -1 4.0 15 1,0.9,0.9,True
+coverage P0 RIDGE_R_NP -1 4.0 15 3,0.6,0.6,True
+coverage P0 RIDGE_R_NP -1 4.0 15 7,0.2,0.2,True
+coverage P0 RIDGE_R_NP -1 4.0 15 15,0.0,0.0,True
+lead P0 RIDGE_R_NP -1 4.0 15,4.0,4.0,True
+baseline P0 RIDGE_R_U -1 4.0 15 n_opportunities,1280.0,1280.0,True
+baseline P0 RIDGE_R_U -1 4.0 15 n_episodes,10.0,10.0,True
+baseline P0 RIDGE_R_U -1 4.0 15 n_detected,6.0,6.0,True
+baseline P0 RIDGE_R_U -1 4.0 15 n_messages,64.0,64.0,True
+baseline P0 RIDGE_R_U -1 4.0 15 n_false,44.0,44.0,True
+coverage P0 RIDGE_R_U -1 4.0 15 1,0.6,0.6,True
+coverage P0 RIDGE_R_U -1 4.0 15 3,0.5,0.5,True
+coverage P0 RIDGE_R_U -1 4.0 15 7,0.5,0.5,True
+coverage P0 RIDGE_R_U -1 4.0 15 15,0.0,0.0,True
+lead P0 RIDGE_R_U -1 4.0 15,10.0,10.0,True
+baseline P0 B_MAX_PERS -1 4.0 15 n_opportunities,1280.0,1280.0,True
+baseline P0 B_MAX_PERS -1 4.0 15 n_episodes,10.0,10.0,True
+baseline P0 B_MAX_PERS -1 4.0 15 n_detected,0.0,0.0,True
+baseline P0 B_MAX_PERS -1 4.0 15 n_messages,0.0,0.0,True
+baseline P0 B_MAX_PERS -1 4.0 15 n_false,0.0,0.0,True
+coverage P0 B_MAX_PERS -1 4.0 15 1,0.0,0.0,True
+coverage P0 B_MAX_PERS -1 4.0 15 3,0.0,0.0,True
+coverage P0 B_MAX_PERS -1 4.0 15 7,0.0,0.0,True
+coverage P0 B_MAX_PERS -1 4.0 15 15,0.0,0.0,True
+baseline P0 B_MAX_CLIM -1 4.0 15 n_opportunities,1280.0,1280.0,True
+baseline P0 B_MAX_CLIM -1 4.0 15 n_episodes,10.0,10.0,True
+baseline P0 B_MAX_CLIM -1 4.0 15 n_detected,8.0,8.0,True
+baseline P0 B_MAX_CLIM -1 4.0 15 n_messages,251.0,251.0,True
+baseline P0 B_MAX_CLIM -1 4.0 15 n_false,141.0,141.0,True
+coverage P0 B_MAX_CLIM -1 4.0 15 1,0.8,0.8,True
+coverage P0 B_MAX_CLIM -1 4.0 15 3,0.8,0.8,True
+coverage P0 B_MAX_CLIM -1 4.0 15 7,0.8,0.8,True
+coverage P0 B_MAX_CLIM -1 4.0 15 15,0.5,0.5,True
+lead P0 B_MAX_CLIM -1 4.0 15,15.0,15.0,True
+baseline P0 TF25_U -1 4.0 15 n_opportunities,1280.0,1280.0,True
+baseline P0 TF25_U -1 4.0 15 n_episodes,10.0,10.0,True
+baseline P0 TF25_U -1 4.0 15 n_detected,1.0,1.0,True
+baseline P0 TF25_U -1 4.0 15 n_messages,1.0,1.0,True
+baseline P0 TF25_U -1 4.0 15 n_false,0.0,0.0,True
+coverage P0 TF25_U -1 4.0 15 1,0.1,0.1,True
+coverage P0 TF25_U -1 4.0 15 3,0.0,0.0,True
+coverage P0 TF25_U -1 4.0 15 7,0.0,0.0,True
+coverage P0 TF25_U -1 4.0 15 15,0.0,0.0,True
+lead P0 TF25_U -1 4.0 15,1.0,1.0,True
+baseline P0 TF25_XREG -1 4.0 15 n_opportunities,1280.0,1280.0,True
+baseline P0 TF25_XREG -1 4.0 15 n_episodes,10.0,10.0,True
+baseline P0 TF25_XREG -1 4.0 15 n_detected,2.0,2.0,True
+baseline P0 TF25_XREG -1 4.0 15 n_messages,8.0,8.0,True
+baseline P0 TF25_XREG -1 4.0 15 n_false,2.0,2.0,True
+coverage P0 TF25_XREG -1 4.0 15 1,0.2,0.2,True
+coverage P0 TF25_XREG -1 4.0 15 3,0.1,0.1,True
+coverage P0 TF25_XREG -1 4.0 15 7,0.1,0.1,True
+coverage P0 TF25_XREG -1 4.0 15 15,0.0,0.0,True
+lead P0 TF25_XREG -1 4.0 15,4.5,4.5,True
+baseline P0 TF30_U -1 4.0 15 n_opportunities,1280.0,1280.0,True
+baseline P0 TF30_U -1 4.0 15 n_episodes,10.0,10.0,True
+baseline P0 TF30_U -1 4.0 15 n_detected,1.0,1.0,True
+baseline P0 TF30_U -1 4.0 15 n_messages,1.0,1.0,True
+baseline P0 TF30_U -1 4.0 15 n_false,0.0,0.0,True
+coverage P0 TF30_U -1 4.0 15 1,0.1,0.1,True
+coverage P0 TF30_U -1 4.0 15 3,0.1,0.1,True
+coverage P0 TF30_U -1 4.0 15 7,0.1,0.1,True
+coverage P0 TF30_U -1 4.0 15 15,0.0,0.0,True
+lead P0 TF30_U -1 4.0 15,8.0,8.0,True
+baseline P0 TF30_P34_PAST -1 4.0 15 n_opportunities,1280.0,1280.0,True
+baseline P0 TF30_P34_PAST -1 4.0 15 n_episodes,10.0,10.0,True
+baseline P0 TF30_P34_PAST -1 4.0 15 n_detected,1.0,1.0,True
+baseline P0 TF30_P34_PAST -1 4.0 15 n_messages,2.0,2.0,True
+baseline P0 TF30_P34_PAST -1 4.0 15 n_false,1.0,1.0,True
+coverage P0 TF30_P34_PAST -1 4.0 15 1,0.1,0.1,True
+coverage P0 TF30_P34_PAST -1 4.0 15 3,0.1,0.1,True
+coverage P0 TF30_P34_PAST -1 4.0 15 7,0.1,0.1,True
+coverage P0 TF30_P34_PAST -1 4.0 15 15,0.0,0.0,True
+lead P0 TF30_P34_PAST -1 4.0 15,8.0,8.0,True
+baseline P0 LSTM_F4F2_A_CLIM 11 4.5 1 n_opportunities,1338.0,1338.0,True
+baseline P0 LSTM_F4F2_A_CLIM 11 4.5 1 n_episodes,4.0,4.0,True
+baseline P0 LSTM_F4F2_A_CLIM 11 4.5 1 n_detected,1.0,1.0,True
+baseline P0 LSTM_F4F2_A_CLIM 11 4.5 1 n_messages,4.0,4.0,True
+baseline P0 LSTM_F4F2_A_CLIM 11 4.5 1 n_false,3.0,3.0,True
+coverage P0 LSTM_F4F2_A_CLIM 11 4.5 1 1,0.25,0.25,True
+lead P0 LSTM_F4F2_A_CLIM 11 4.5 1,1.0,1.0,True
+baseline P0 LSTM_F4F2_A 11 4.5 1 n_opportunities,1338.0,1338.0,True
+baseline P0 LSTM_F4F2_A 11 4.5 1 n_episodes,4.0,4.0,True
+baseline P0 LSTM_F4F2_A 11 4.5 1 n_detected,1.0,1.0,True
+baseline P0 LSTM_F4F2_A 11 4.5 1 n_messages,4.0,4.0,True
+baseline P0 LSTM_F4F2_A 11 4.5 1 n_false,3.0,3.0,True
+coverage P0 LSTM_F4F2_A 11 4.5 1 1,0.25,0.25,True
+lead P0 LSTM_F4F2_A 11 4.5 1,1.0,1.0,True
+baseline P0 LSTM_F4F2_A_CLIM 22 4.5 1 n_opportunities,1338.0,1338.0,True
+baseline P0 LSTM_F4F2_A_CLIM 22 4.5 1 n_episodes,4.0,4.0,True
+baseline P0 LSTM_F4F2_A_CLIM 22 4.5 1 n_detected,1.0,1.0,True
+baseline P0 LSTM_F4F2_A_CLIM 22 4.5 1 n_messages,5.0,5.0,True
+baseline P0 LSTM_F4F2_A_CLIM 22 4.5 1 n_false,4.0,4.0,True
+coverage P0 LSTM_F4F2_A_CLIM 22 4.5 1 1,0.25,0.25,True
+lead P0 LSTM_F4F2_A_CLIM 22 4.5 1,1.0,1.0,True
+baseline P0 LSTM_F4F2_A 22 4.5 1 n_opportunities,1338.0,1338.0,True
+baseline P0 LSTM_F4F2_A 22 4.5 1 n_episodes,4.0,4.0,True
+baseline P0 LSTM_F4F2_A 22 4.5 1 n_detected,1.0,1.0,True
+baseline P0 LSTM_F4F2_A 22 4.5 1 n_messages,5.0,5.0,True
+baseline P0 LSTM_F4F2_A 22 4.5 1 n_false,4.0,4.0,True
+coverage P0 LSTM_F4F2_A 22 4.5 1 1,0.25,0.25,True
+lead P0 LSTM_F4F2_A 22 4.5 1,1.0,1.0,True
+baseline P0 LSTM_F4F2_A_CLIM 33 4.5 1 n_opportunities,1338.0,1338.0,True
+baseline P0 LSTM_F4F2_A_CLIM 33 4.5 1 n_episodes,4.0,4.0,True
+baseline P0 LSTM_F4F2_A_CLIM 33 4.5 1 n_detected,1.0,1.0,True
+baseline P0 LSTM_F4F2_A_CLIM 33 4.5 1 n_messages,5.0,5.0,True
+baseline P0 LSTM_F4F2_A_CLIM 33 4.5 1 n_false,4.0,4.0,True
+coverage P0 LSTM_F4F2_A_CLIM 33 4.5 1 1,0.25,0.25,True
+lead P0 LSTM_F4F2_A_CLIM 33 4.5 1,1.0,1.0,True
+baseline P0 LSTM_F4F2_A 33 4.5 1 n_opportunities,1338.0,1338.0,True
+baseline P0 LSTM_F4F2_A 33 4.5 1 n_episodes,4.0,4.0,True
+baseline P0 LSTM_F4F2_A 33 4.5 1 n_detected,1.0,1.0,True
+baseline P0 LSTM_F4F2_A 33 4.5 1 n_messages,5.0,5.0,True
+baseline P0 LSTM_F4F2_A 33 4.5 1 n_false,4.0,4.0,True
+coverage P0 LSTM_F4F2_A 33 4.5 1 1,0.25,0.25,True
+lead P0 LSTM_F4F2_A 33 4.5 1,1.0,1.0,True
+baseline P0 RIDGE_R_NP -1 4.5 1 n_opportunities,1338.0,1338.0,True
+baseline P0 RIDGE_R_NP -1 4.5 1 n_episodes,4.0,4.0,True
+baseline P0 RIDGE_R_NP -1 4.5 1 n_detected,1.0,1.0,True
+baseline P0 RIDGE_R_NP -1 4.5 1 n_messages,2.0,2.0,True
+baseline P0 RIDGE_R_NP -1 4.5 1 n_false,1.0,1.0,True
+coverage P0 RIDGE_R_NP -1 4.5 1 1,0.25,0.25,True
+lead P0 RIDGE_R_NP -1 4.5 1,1.0,1.0,True
+baseline P0 RIDGE_R_U -1 4.5 1 n_opportunities,1338.0,1338.0,True
+baseline P0 RIDGE_R_U -1 4.5 1 n_episodes,4.0,4.0,True
+baseline P0 RIDGE_R_U -1 4.5 1 n_detected,0.0,0.0,True
+baseline P0 RIDGE_R_U -1 4.5 1 n_messages,0.0,0.0,True
+baseline P0 RIDGE_R_U -1 4.5 1 n_false,0.0,0.0,True
+coverage P0 RIDGE_R_U -1 4.5 1 1,0.0,0.0,True
+baseline P0 B_MAX_PERS -1 4.5 1 n_opportunities,1338.0,1338.0,True
+baseline P0 B_MAX_PERS -1 4.5 1 n_episodes,4.0,4.0,True
+baseline P0 B_MAX_PERS -1 4.5 1 n_detected,0.0,0.0,True
+baseline P0 B_MAX_PERS -1 4.5 1 n_messages,0.0,0.0,True
+baseline P0 B_MAX_PERS -1 4.5 1 n_false,0.0,0.0,True
+coverage P0 B_MAX_PERS -1 4.5 1 1,0.0,0.0,True
+baseline P0 B_MAX_CLIM -1 4.5 1 n_opportunities,1338.0,1338.0,True
+baseline P0 B_MAX_CLIM -1 4.5 1 n_episodes,4.0,4.0,True
+baseline P0 B_MAX_CLIM -1 4.5 1 n_detected,0.0,0.0,True
+baseline P0 B_MAX_CLIM -1 4.5 1 n_messages,0.0,0.0,True
+baseline P0 B_MAX_CLIM -1 4.5 1 n_false,0.0,0.0,True
+coverage P0 B_MAX_CLIM -1 4.5 1 1,0.0,0.0,True
+baseline P0 TF25_U -1 4.5 1 n_opportunities,1338.0,1338.0,True
+baseline P0 TF25_U -1 4.5 1 n_episodes,4.0,4.0,True
+baseline P0 TF25_U -1 4.5 1 n_detected,0.0,0.0,True
+baseline P0 TF25_U -1 4.5 1 n_messages,2.0,2.0,True
+baseline P0 TF25_U -1 4.5 1 n_false,2.0,2.0,True
+coverage P0 TF25_U -1 4.5 1 1,0.0,0.0,True
+baseline P0 TF25_XREG -1 4.5 1 n_opportunities,1338.0,1338.0,True
+baseline P0 TF25_XREG -1 4.5 1 n_episodes,4.0,4.0,True
+baseline P0 TF25_XREG -1 4.5 1 n_detected,1.0,1.0,True
+baseline P0 TF25_XREG -1 4.5 1 n_messages,2.0,2.0,True
+baseline P0 TF25_XREG -1 4.5 1 n_false,1.0,1.0,True
+coverage P0 TF25_XREG -1 4.5 1 1,0.25,0.25,True
+lead P0 TF25_XREG -1 4.5 1,1.0,1.0,True
+baseline P0 TF30_U -1 4.5 1 n_opportunities,1338.0,1338.0,True
+baseline P0 TF30_U -1 4.5 1 n_episodes,4.0,4.0,True
+baseline P0 TF30_U -1 4.5 1 n_detected,0.0,0.0,True
+baseline P0 TF30_U -1 4.5 1 n_messages,3.0,3.0,True
+baseline P0 TF30_U -1 4.5 1 n_false,3.0,3.0,True
+coverage P0 TF30_U -1 4.5 1 1,0.0,0.0,True
+baseline P0 TF30_P34_PAST -1 4.5 1 n_opportunities,1338.0,1338.0,True
+baseline P0 TF30_P34_PAST -1 4.5 1 n_episodes,4.0,4.0,True
+baseline P0 TF30_P34_PAST -1 4.5 1 n_detected,0.0,0.0,True
+baseline P0 TF30_P34_PAST -1 4.5 1 n_messages,2.0,2.0,True
+baseline P0 TF30_P34_PAST -1 4.5 1 n_false,2.0,2.0,True
+coverage P0 TF30_P34_PAST -1 4.5 1 1,0.0,0.0,True
+baseline P0 LSTM_F4F2_A_CLIM 11 4.5 3 n_opportunities,1338.0,1338.0,True
+baseline P0 LSTM_F4F2_A_CLIM 11 4.5 3 n_episodes,4.0,4.0,True
+baseline P0 LSTM_F4F2_A_CLIM 11 4.5 3 n_detected,3.0,3.0,True
+baseline P0 LSTM_F4F2_A_CLIM 11 4.5 3 n_messages,21.0,21.0,True
+baseline P0 LSTM_F4F2_A_CLIM 11 4.5 3 n_false,16.0,16.0,True
+coverage P0 LSTM_F4F2_A_CLIM 11 4.5 3 1,0.75,0.75,True
+coverage P0 LSTM_F4F2_A_CLIM 11 4.5 3 3,0.25,0.25,True
+lead P0 LSTM_F4F2_A_CLIM 11 4.5 3,2.0,2.0,True
+baseline P0 LSTM_F4F2_A 11 4.5 3 n_opportunities,1338.0,1338.0,True
+baseline P0 LSTM_F4F2_A 11 4.5 3 n_episodes,4.0,4.0,True
+baseline P0 LSTM_F4F2_A 11 4.5 3 n_detected,3.0,3.0,True
+baseline P0 LSTM_F4F2_A 11 4.5 3 n_messages,24.0,24.0,True
+baseline P0 LSTM_F4F2_A 11 4.5 3 n_false,18.0,18.0,True
+coverage P0 LSTM_F4F2_A 11 4.5 3 1,0.75,0.75,True
+coverage P0 LSTM_F4F2_A 11 4.5 3 3,0.25,0.25,True
+lead P0 LSTM_F4F2_A 11 4.5 3,2.0,2.0,True
+baseline P0 LSTM_F4F2_A_CLIM 22 4.5 3 n_opportunities,1338.0,1338.0,True
+baseline P0 LSTM_F4F2_A_CLIM 22 4.5 3 n_episodes,4.0,4.0,True
+baseline P0 LSTM_F4F2_A_CLIM 22 4.5 3 n_detected,1.0,1.0,True
+baseline P0 LSTM_F4F2_A_CLIM 22 4.5 3 n_messages,19.0,19.0,True
+baseline P0 LSTM_F4F2_A_CLIM 22 4.5 3 n_false,16.0,16.0,True
+coverage P0 LSTM_F4F2_A_CLIM 22 4.5 3 1,0.25,0.25,True
+coverage P0 LSTM_F4F2_A_CLIM 22 4.5 3 3,0.25,0.25,True
+lead P0 LSTM_F4F2_A_CLIM 22 4.5 3,3.0,3.0,True
+baseline P0 LSTM_F4F2_A 22 4.5 3 n_opportunities,1338.0,1338.0,True
+baseline P0 LSTM_F4F2_A 22 4.5 3 n_episodes,4.0,4.0,True
+baseline P0 LSTM_F4F2_A 22 4.5 3 n_detected,3.0,3.0,True
+baseline P0 LSTM_F4F2_A 22 4.5 3 n_messages,21.0,21.0,True
+baseline P0 LSTM_F4F2_A 22 4.5 3 n_false,16.0,16.0,True
+coverage P0 LSTM_F4F2_A 22 4.5 3 1,0.75,0.75,True
+coverage P0 LSTM_F4F2_A 22 4.5 3 3,0.25,0.25,True
+lead P0 LSTM_F4F2_A 22 4.5 3,2.0,2.0,True
+baseline P0 LSTM_F4F2_A_CLIM 33 4.5 3 n_opportunities,1338.0,1338.0,True
+baseline P0 LSTM_F4F2_A_CLIM 33 4.5 3 n_episodes,4.0,4.0,True
+baseline P0 LSTM_F4F2_A_CLIM 33 4.5 3 n_detected,3.0,3.0,True
+baseline P0 LSTM_F4F2_A_CLIM 33 4.5 3 n_messages,20.0,20.0,True
+baseline P0 LSTM_F4F2_A_CLIM 33 4.5 3 n_false,13.0,13.0,True
+coverage P0 LSTM_F4F2_A_CLIM 33 4.5 3 1,0.75,0.75,True
+coverage P0 LSTM_F4F2_A_CLIM 33 4.5 3 3,0.25,0.25,True
+lead P0 LSTM_F4F2_A_CLIM 33 4.5 3,2.0,2.0,True
+baseline P0 LSTM_F4F2_A 33 4.5 3 n_opportunities,1338.0,1338.0,True
+baseline P0 LSTM_F4F2_A 33 4.5 3 n_episodes,4.0,4.0,True
+baseline P0 LSTM_F4F2_A 33 4.5 3 n_detected,3.0,3.0,True
+baseline P0 LSTM_F4F2_A 33 4.5 3 n_messages,23.0,23.0,True
+baseline P0 LSTM_F4F2_A 33 4.5 3 n_false,16.0,16.0,True
+coverage P0 LSTM_F4F2_A 33 4.5 3 1,0.75,0.75,True
+coverage P0 LSTM_F4F2_A 33 4.5 3 3,0.5,0.5,True
+lead P0 LSTM_F4F2_A 33 4.5 3,3.0,3.0,True
+baseline P0 RIDGE_R_NP -1 4.5 3 n_opportunities,1338.0,1338.0,True
+baseline P0 RIDGE_R_NP -1 4.5 3 n_episodes,4.0,4.0,True
+baseline P0 RIDGE_R_NP -1 4.5 3 n_detected,1.0,1.0,True
+baseline P0 RIDGE_R_NP -1 4.5 3 n_messages,3.0,3.0,True
+baseline P0 RIDGE_R_NP -1 4.5 3 n_false,0.0,0.0,True
+coverage P0 RIDGE_R_NP -1 4.5 3 1,0.25,0.25,True
+coverage P0 RIDGE_R_NP -1 4.5 3 3,0.25,0.25,True
+lead P0 RIDGE_R_NP -1 4.5 3,3.0,3.0,True
+baseline P0 RIDGE_R_U -1 4.5 3 n_opportunities,1338.0,1338.0,True
+baseline P0 RIDGE_R_U -1 4.5 3 n_episodes,4.0,4.0,True
+baseline P0 RIDGE_R_U -1 4.5 3 n_detected,1.0,1.0,True
+baseline P0 RIDGE_R_U -1 4.5 3 n_messages,4.0,4.0,True
+baseline P0 RIDGE_R_U -1 4.5 3 n_false,2.0,2.0,True
+coverage P0 RIDGE_R_U -1 4.5 3 1,0.25,0.25,True
+coverage P0 RIDGE_R_U -1 4.5 3 3,0.25,0.25,True
+lead P0 RIDGE_R_U -1 4.5 3,3.0,3.0,True
+baseline P0 B_MAX_PERS -1 4.5 3 n_opportunities,1338.0,1338.0,True
+baseline P0 B_MAX_PERS -1 4.5 3 n_episodes,4.0,4.0,True
+baseline P0 B_MAX_PERS -1 4.5 3 n_detected,0.0,0.0,True
+baseline P0 B_MAX_PERS -1 4.5 3 n_messages,0.0,0.0,True
+baseline P0 B_MAX_PERS -1 4.5 3 n_false,0.0,0.0,True
+coverage P0 B_MAX_PERS -1 4.5 3 1,0.0,0.0,True
+coverage P0 B_MAX_PERS -1 4.5 3 3,0.0,0.0,True
+baseline P0 B_MAX_CLIM -1 4.5 3 n_opportunities,1338.0,1338.0,True
+baseline P0 B_MAX_CLIM -1 4.5 3 n_episodes,4.0,4.0,True
+baseline P0 B_MAX_CLIM -1 4.5 3 n_detected,0.0,0.0,True
+baseline P0 B_MAX_CLIM -1 4.5 3 n_messages,0.0,0.0,True
+baseline P0 B_MAX_CLIM -1 4.5 3 n_false,0.0,0.0,True
+coverage P0 B_MAX_CLIM -1 4.5 3 1,0.0,0.0,True
+coverage P0 B_MAX_CLIM -1 4.5 3 3,0.0,0.0,True
+baseline P0 TF25_U -1 4.5 3 n_opportunities,1338.0,1338.0,True
+baseline P0 TF25_U -1 4.5 3 n_episodes,4.0,4.0,True
+baseline P0 TF25_U -1 4.5 3 n_detected,0.0,0.0,True
+baseline P0 TF25_U -1 4.5 3 n_messages,2.0,2.0,True
+baseline P0 TF25_U -1 4.5 3 n_false,2.0,2.0,True
+coverage P0 TF25_U -1 4.5 3 1,0.0,0.0,True
+coverage P0 TF25_U -1 4.5 3 3,0.0,0.0,True
+baseline P0 TF25_XREG -1 4.5 3 n_opportunities,1338.0,1338.0,True
+baseline P0 TF25_XREG -1 4.5 3 n_episodes,4.0,4.0,True
+baseline P0 TF25_XREG -1 4.5 3 n_detected,1.0,1.0,True
+baseline P0 TF25_XREG -1 4.5 3 n_messages,2.0,2.0,True
+baseline P0 TF25_XREG -1 4.5 3 n_false,0.0,0.0,True
+coverage P0 TF25_XREG -1 4.5 3 1,0.25,0.25,True
+coverage P0 TF25_XREG -1 4.5 3 3,0.0,0.0,True
+lead P0 TF25_XREG -1 4.5 3,2.0,2.0,True
+baseline P0 TF30_U -1 4.5 3 n_opportunities,1338.0,1338.0,True
+baseline P0 TF30_U -1 4.5 3 n_episodes,4.0,4.0,True
+baseline P0 TF30_U -1 4.5 3 n_detected,1.0,1.0,True
+baseline P0 TF30_U -1 4.5 3 n_messages,3.0,3.0,True
+baseline P0 TF30_U -1 4.5 3 n_false,2.0,2.0,True
+coverage P0 TF30_U -1 4.5 3 1,0.25,0.25,True
+coverage P0 TF30_U -1 4.5 3 3,0.25,0.25,True
+lead P0 TF30_U -1 4.5 3,3.0,3.0,True
+baseline P0 TF30_P34_PAST -1 4.5 3 n_opportunities,1338.0,1338.0,True
+baseline P0 TF30_P34_PAST -1 4.5 3 n_episodes,4.0,4.0,True
+baseline P0 TF30_P34_PAST -1 4.5 3 n_detected,1.0,1.0,True
+baseline P0 TF30_P34_PAST -1 4.5 3 n_messages,2.0,2.0,True
+baseline P0 TF30_P34_PAST -1 4.5 3 n_false,1.0,1.0,True
+coverage P0 TF30_P34_PAST -1 4.5 3 1,0.25,0.25,True
+coverage P0 TF30_P34_PAST -1 4.5 3 3,0.25,0.25,True
+lead P0 TF30_P34_PAST -1 4.5 3,3.0,3.0,True
+baseline P0 LSTM_F4F2_A_CLIM 11 4.5 7 n_opportunities,1338.0,1338.0,True
+baseline P0 LSTM_F4F2_A_CLIM 11 4.5 7 n_episodes,4.0,4.0,True
+baseline P0 LSTM_F4F2_A_CLIM 11 4.5 7 n_detected,4.0,4.0,True
+baseline P0 LSTM_F4F2_A_CLIM 11 4.5 7 n_messages,30.0,30.0,True
+baseline P0 LSTM_F4F2_A_CLIM 11 4.5 7 n_false,16.0,16.0,True
+coverage P0 LSTM_F4F2_A_CLIM 11 4.5 7 1,1.0,1.0,True
+coverage P0 LSTM_F4F2_A_CLIM 11 4.5 7 3,0.75,0.75,True
+coverage P0 LSTM_F4F2_A_CLIM 11 4.5 7 7,0.25,0.25,True
+lead P0 LSTM_F4F2_A_CLIM 11 4.5 7,4.5,4.5,True
+baseline P0 LSTM_F4F2_A 11 4.5 7 n_opportunities,1338.0,1338.0,True
+baseline P0 LSTM_F4F2_A 11 4.5 7 n_episodes,4.0,4.0,True
+baseline P0 LSTM_F4F2_A 11 4.5 7 n_detected,4.0,4.0,True
+baseline P0 LSTM_F4F2_A 11 4.5 7 n_messages,35.0,35.0,True
+baseline P0 LSTM_F4F2_A 11 4.5 7 n_false,18.0,18.0,True
+coverage P0 LSTM_F4F2_A 11 4.5 7 1,1.0,1.0,True
+coverage P0 LSTM_F4F2_A 11 4.5 7 3,0.75,0.75,True
+coverage P0 LSTM_F4F2_A 11 4.5 7 7,0.5,0.5,True
+lead P0 LSTM_F4F2_A 11 4.5 7,6.0,6.0,True
+baseline P0 LSTM_F4F2_A_CLIM 22 4.5 7 n_opportunities,1338.0,1338.0,True
+baseline P0 LSTM_F4F2_A_CLIM 22 4.5 7 n_episodes,4.0,4.0,True
+baseline P0 LSTM_F4F2_A_CLIM 22 4.5 7 n_detected,4.0,4.0,True
+baseline P0 LSTM_F4F2_A_CLIM 22 4.5 7 n_messages,25.0,25.0,True
+baseline P0 LSTM_F4F2_A_CLIM 22 4.5 7 n_false,13.0,13.0,True
+coverage P0 LSTM_F4F2_A_CLIM 22 4.5 7 1,1.0,1.0,True
+coverage P0 LSTM_F4F2_A_CLIM 22 4.5 7 3,0.75,0.75,True
+coverage P0 LSTM_F4F2_A_CLIM 22 4.5 7 7,0.0,0.0,True
+lead P0 LSTM_F4F2_A_CLIM 22 4.5 7,5.5,5.5,True
+baseline P0 LSTM_F4F2_A 22 4.5 7 n_opportunities,1338.0,1338.0,True
+baseline P0 LSTM_F4F2_A 22 4.5 7 n_episodes,4.0,4.0,True
+baseline P0 LSTM_F4F2_A 22 4.5 7 n_detected,4.0,4.0,True
+baseline P0 LSTM_F4F2_A 22 4.5 7 n_messages,29.0,29.0,True
+baseline P0 LSTM_F4F2_A 22 4.5 7 n_false,16.0,16.0,True
+coverage P0 LSTM_F4F2_A 22 4.5 7 1,1.0,1.0,True
+coverage P0 LSTM_F4F2_A 22 4.5 7 3,0.75,0.75,True
+coverage P0 LSTM_F4F2_A 22 4.5 7 7,0.0,0.0,True
+lead P0 LSTM_F4F2_A 22 4.5 7,5.5,5.5,True
+baseline P0 LSTM_F4F2_A_CLIM 33 4.5 7 n_opportunities,1338.0,1338.0,True
+baseline P0 LSTM_F4F2_A_CLIM 33 4.5 7 n_episodes,4.0,4.0,True
+baseline P0 LSTM_F4F2_A_CLIM 33 4.5 7 n_detected,4.0,4.0,True
+baseline P0 LSTM_F4F2_A_CLIM 33 4.5 7 n_messages,35.0,35.0,True
+baseline P0 LSTM_F4F2_A_CLIM 33 4.5 7 n_false,20.0,20.0,True
+coverage P0 LSTM_F4F2_A_CLIM 33 4.5 7 1,1.0,1.0,True
+coverage P0 LSTM_F4F2_A_CLIM 33 4.5 7 3,0.75,0.75,True
+coverage P0 LSTM_F4F2_A_CLIM 33 4.5 7 7,0.25,0.25,True
+lead P0 LSTM_F4F2_A_CLIM 33 4.5 7,5.0,5.0,True
+baseline P0 LSTM_F4F2_A 33 4.5 7 n_opportunities,1338.0,1338.0,True
+baseline P0 LSTM_F4F2_A 33 4.5 7 n_episodes,4.0,4.0,True
+baseline P0 LSTM_F4F2_A 33 4.5 7 n_detected,4.0,4.0,True
+baseline P0 LSTM_F4F2_A 33 4.5 7 n_messages,34.0,34.0,True
+baseline P0 LSTM_F4F2_A 33 4.5 7 n_false,19.0,19.0,True
+coverage P0 LSTM_F4F2_A 33 4.5 7 1,1.0,1.0,True
+coverage P0 LSTM_F4F2_A 33 4.5 7 3,0.75,0.75,True
+coverage P0 LSTM_F4F2_A 33 4.5 7 7,0.25,0.25,True
+lead P0 LSTM_F4F2_A 33 4.5 7,5.0,5.0,True
+baseline P0 RIDGE_R_NP -1 4.5 7 n_opportunities,1338.0,1338.0,True
+baseline P0 RIDGE_R_NP -1 4.5 7 n_episodes,4.0,4.0,True
+baseline P0 RIDGE_R_NP -1 4.5 7 n_detected,2.0,2.0,True
+baseline P0 RIDGE_R_NP -1 4.5 7 n_messages,17.0,17.0,True
+baseline P0 RIDGE_R_NP -1 4.5 7 n_false,10.0,10.0,True
+coverage P0 RIDGE_R_NP -1 4.5 7 1,0.5,0.5,True
+coverage P0 RIDGE_R_NP -1 4.5 7 3,0.5,0.5,True
+coverage P0 RIDGE_R_NP -1 4.5 7 7,0.0,0.0,True
+lead P0 RIDGE_R_NP -1 4.5 7,5.0,5.0,True
+baseline P0 RIDGE_R_U -1 4.5 7 n_opportunities,1338.0,1338.0,True
+baseline P0 RIDGE_R_U -1 4.5 7 n_episodes,4.0,4.0,True
+baseline P0 RIDGE_R_U -1 4.5 7 n_detected,2.0,2.0,True
+baseline P0 RIDGE_R_U -1 4.5 7 n_messages,16.0,16.0,True
+baseline P0 RIDGE_R_U -1 4.5 7 n_false,10.0,10.0,True
+coverage P0 RIDGE_R_U -1 4.5 7 1,0.5,0.5,True
+coverage P0 RIDGE_R_U -1 4.5 7 3,0.5,0.5,True
+coverage P0 RIDGE_R_U -1 4.5 7 7,0.0,0.0,True
+lead P0 RIDGE_R_U -1 4.5 7,3.0,3.0,True
+baseline P0 B_MAX_PERS -1 4.5 7 n_opportunities,1338.0,1338.0,True
+baseline P0 B_MAX_PERS -1 4.5 7 n_episodes,4.0,4.0,True
+baseline P0 B_MAX_PERS -1 4.5 7 n_detected,0.0,0.0,True
+baseline P0 B_MAX_PERS -1 4.5 7 n_messages,0.0,0.0,True
+baseline P0 B_MAX_PERS -1 4.5 7 n_false,0.0,0.0,True
+coverage P0 B_MAX_PERS -1 4.5 7 1,0.0,0.0,True
+coverage P0 B_MAX_PERS -1 4.5 7 3,0.0,0.0,True
+coverage P0 B_MAX_PERS -1 4.5 7 7,0.0,0.0,True
+baseline P0 B_MAX_CLIM -1 4.5 7 n_opportunities,1338.0,1338.0,True
+baseline P0 B_MAX_CLIM -1 4.5 7 n_episodes,4.0,4.0,True
+baseline P0 B_MAX_CLIM -1 4.5 7 n_detected,0.0,0.0,True
+baseline P0 B_MAX_CLIM -1 4.5 7 n_messages,0.0,0.0,True
+baseline P0 B_MAX_CLIM -1 4.5 7 n_false,0.0,0.0,True
+coverage P0 B_MAX_CLIM -1 4.5 7 1,0.0,0.0,True
+coverage P0 B_MAX_CLIM -1 4.5 7 3,0.0,0.0,True
+coverage P0 B_MAX_CLIM -1 4.5 7 7,0.0,0.0,True
+baseline P0 TF25_U -1 4.5 7 n_opportunities,1338.0,1338.0,True
+baseline P0 TF25_U -1 4.5 7 n_episodes,4.0,4.0,True
+baseline P0 TF25_U -1 4.5 7 n_detected,0.0,0.0,True
+baseline P0 TF25_U -1 4.5 7 n_messages,2.0,2.0,True
+baseline P0 TF25_U -1 4.5 7 n_false,2.0,2.0,True
+coverage P0 TF25_U -1 4.5 7 1,0.0,0.0,True
+coverage P0 TF25_U -1 4.5 7 3,0.0,0.0,True
+coverage P0 TF25_U -1 4.5 7 7,0.0,0.0,True
+baseline P0 TF25_XREG -1 4.5 7 n_opportunities,1338.0,1338.0,True
+baseline P0 TF25_XREG -1 4.5 7 n_episodes,4.0,4.0,True
+baseline P0 TF25_XREG -1 4.5 7 n_detected,1.0,1.0,True
+baseline P0 TF25_XREG -1 4.5 7 n_messages,2.0,2.0,True
+baseline P0 TF25_XREG -1 4.5 7 n_false,0.0,0.0,True
+coverage P0 TF25_XREG -1 4.5 7 1,0.25,0.25,True
+coverage P0 TF25_XREG -1 4.5 7 3,0.0,0.0,True
+coverage P0 TF25_XREG -1 4.5 7 7,0.0,0.0,True
+lead P0 TF25_XREG -1 4.5 7,2.0,2.0,True
+baseline P0 TF30_U -1 4.5 7 n_opportunities,1338.0,1338.0,True
+baseline P0 TF30_U -1 4.5 7 n_episodes,4.0,4.0,True
+baseline P0 TF30_U -1 4.5 7 n_detected,1.0,1.0,True
+baseline P0 TF30_U -1 4.5 7 n_messages,3.0,3.0,True
+baseline P0 TF30_U -1 4.5 7 n_false,2.0,2.0,True
+coverage P0 TF30_U -1 4.5 7 1,0.25,0.25,True
+coverage P0 TF30_U -1 4.5 7 3,0.25,0.25,True
+coverage P0 TF30_U -1 4.5 7 7,0.0,0.0,True
+lead P0 TF30_U -1 4.5 7,3.0,3.0,True
+baseline P0 TF30_P34_PAST -1 4.5 7 n_opportunities,1338.0,1338.0,True
+baseline P0 TF30_P34_PAST -1 4.5 7 n_episodes,4.0,4.0,True
+baseline P0 TF30_P34_PAST -1 4.5 7 n_detected,1.0,1.0,True
+baseline P0 TF30_P34_PAST -1 4.5 7 n_messages,2.0,2.0,True
+baseline P0 TF30_P34_PAST -1 4.5 7 n_false,1.0,1.0,True
+coverage P0 TF30_P34_PAST -1 4.5 7 1,0.25,0.25,True
+coverage P0 TF30_P34_PAST -1 4.5 7 3,0.25,0.25,True
+coverage P0 TF30_P34_PAST -1 4.5 7 7,0.0,0.0,True
+lead P0 TF30_P34_PAST -1 4.5 7,3.0,3.0,True
+baseline P0 LSTM_F4F2_A_CLIM 11 4.5 15 n_opportunities,1338.0,1338.0,True
+baseline P0 LSTM_F4F2_A_CLIM 11 4.5 15 n_episodes,3.0,3.0,True
+baseline P0 LSTM_F4F2_A_CLIM 11 4.5 15 n_detected,3.0,3.0,True
+baseline P0 LSTM_F4F2_A_CLIM 11 4.5 15 n_messages,48.0,48.0,True
+baseline P0 LSTM_F4F2_A_CLIM 11 4.5 15 n_false,25.0,25.0,True
+coverage P0 LSTM_F4F2_A_CLIM 11 4.5 15 1,1.0,1.0,True
+coverage P0 LSTM_F4F2_A_CLIM 11 4.5 15 3,0.6666666666666666,0.6666666666666666,True
+coverage P0 LSTM_F4F2_A_CLIM 11 4.5 15 7,0.6666666666666666,0.6666666666666666,True
+coverage P0 LSTM_F4F2_A_CLIM 11 4.5 15 15,0.0,0.0,True
+lead P0 LSTM_F4F2_A_CLIM 11 4.5 15,10.0,10.0,True
+baseline P0 LSTM_F4F2_A 11 4.5 15 n_opportunities,1338.0,1338.0,True
+baseline P0 LSTM_F4F2_A 11 4.5 15 n_episodes,3.0,3.0,True
+baseline P0 LSTM_F4F2_A 11 4.5 15 n_detected,3.0,3.0,True
+baseline P0 LSTM_F4F2_A 11 4.5 15 n_messages,54.0,54.0,True
+baseline P0 LSTM_F4F2_A 11 4.5 15 n_false,30.0,30.0,True
+coverage P0 LSTM_F4F2_A 11 4.5 15 1,1.0,1.0,True
+coverage P0 LSTM_F4F2_A 11 4.5 15 3,0.6666666666666666,0.6666666666666666,True
+coverage P0 LSTM_F4F2_A 11 4.5 15 7,0.6666666666666666,0.6666666666666666,True
+coverage P0 LSTM_F4F2_A 11 4.5 15 15,0.0,0.0,True
+lead P0 LSTM_F4F2_A 11 4.5 15,10.0,10.0,True
+baseline P0 LSTM_F4F2_A_CLIM 22 4.5 15 n_opportunities,1338.0,1338.0,True
+baseline P0 LSTM_F4F2_A_CLIM 22 4.5 15 n_episodes,3.0,3.0,True
+baseline P0 LSTM_F4F2_A_CLIM 22 4.5 15 n_detected,3.0,3.0,True
+baseline P0 LSTM_F4F2_A_CLIM 22 4.5 15 n_messages,59.0,59.0,True
+baseline P0 LSTM_F4F2_A_CLIM 22 4.5 15 n_false,31.0,31.0,True
+coverage P0 LSTM_F4F2_A_CLIM 22 4.5 15 1,1.0,1.0,True
+coverage P0 LSTM_F4F2_A_CLIM 22 4.5 15 3,0.6666666666666666,0.6666666666666666,True
+coverage P0 LSTM_F4F2_A_CLIM 22 4.5 15 7,0.6666666666666666,0.6666666666666666,True
+coverage P0 LSTM_F4F2_A_CLIM 22 4.5 15 15,0.0,0.0,True
+lead P0 LSTM_F4F2_A_CLIM 22 4.5 15,12.0,12.0,True
+baseline P0 LSTM_F4F2_A 22 4.5 15 n_opportunities,1338.0,1338.0,True
+baseline P0 LSTM_F4F2_A 22 4.5 15 n_episodes,3.0,3.0,True
+baseline P0 LSTM_F4F2_A 22 4.5 15 n_detected,3.0,3.0,True
+baseline P0 LSTM_F4F2_A 22 4.5 15 n_messages,52.0,52.0,True
+baseline P0 LSTM_F4F2_A 22 4.5 15 n_false,27.0,27.0,True
+coverage P0 LSTM_F4F2_A 22 4.5 15 1,1.0,1.0,True
+coverage P0 LSTM_F4F2_A 22 4.5 15 3,0.6666666666666666,0.6666666666666666,True
+coverage P0 LSTM_F4F2_A 22 4.5 15 7,0.6666666666666666,0.6666666666666666,True
+coverage P0 LSTM_F4F2_A 22 4.5 15 15,0.0,0.0,True
+lead P0 LSTM_F4F2_A 22 4.5 15,9.0,9.0,True
+baseline P0 LSTM_F4F2_A_CLIM 33 4.5 15 n_opportunities,1338.0,1338.0,True
+baseline P0 LSTM_F4F2_A_CLIM 33 4.5 15 n_episodes,3.0,3.0,True
+baseline P0 LSTM_F4F2_A_CLIM 33 4.5 15 n_detected,3.0,3.0,True
+baseline P0 LSTM_F4F2_A_CLIM 33 4.5 15 n_messages,51.0,51.0,True
+baseline P0 LSTM_F4F2_A_CLIM 33 4.5 15 n_false,29.0,29.0,True
+coverage P0 LSTM_F4F2_A_CLIM 33 4.5 15 1,1.0,1.0,True
+coverage P0 LSTM_F4F2_A_CLIM 33 4.5 15 3,1.0,1.0,True
+coverage P0 LSTM_F4F2_A_CLIM 33 4.5 15 7,0.6666666666666666,0.6666666666666666,True
+coverage P0 LSTM_F4F2_A_CLIM 33 4.5 15 15,0.0,0.0,True
+lead P0 LSTM_F4F2_A_CLIM 33 4.5 15,10.0,10.0,True
+baseline P0 LSTM_F4F2_A 33 4.5 15 n_opportunities,1338.0,1338.0,True
+baseline P0 LSTM_F4F2_A 33 4.5 15 n_episodes,3.0,3.0,True
+baseline P0 LSTM_F4F2_A 33 4.5 15 n_detected,3.0,3.0,True
+baseline P0 LSTM_F4F2_A 33 4.5 15 n_messages,58.0,58.0,True
+baseline P0 LSTM_F4F2_A 33 4.5 15 n_false,36.0,36.0,True
+coverage P0 LSTM_F4F2_A 33 4.5 15 1,1.0,1.0,True
+coverage P0 LSTM_F4F2_A 33 4.5 15 3,0.6666666666666666,0.6666666666666666,True
+coverage P0 LSTM_F4F2_A 33 4.5 15 7,0.6666666666666666,0.6666666666666666,True
+coverage P0 LSTM_F4F2_A 33 4.5 15 15,0.0,0.0,True
+lead P0 LSTM_F4F2_A 33 4.5 15,10.0,10.0,True
+baseline P0 RIDGE_R_NP -1 4.5 15 n_opportunities,1338.0,1338.0,True
+baseline P0 RIDGE_R_NP -1 4.5 15 n_episodes,3.0,3.0,True
+baseline P0 RIDGE_R_NP -1 4.5 15 n_detected,2.0,2.0,True
+baseline P0 RIDGE_R_NP -1 4.5 15 n_messages,52.0,52.0,True
+baseline P0 RIDGE_R_NP -1 4.5 15 n_false,31.0,31.0,True
+coverage P0 RIDGE_R_NP -1 4.5 15 1,0.6666666666666666,0.6666666666666666,True
+coverage P0 RIDGE_R_NP -1 4.5 15 3,0.6666666666666666,0.6666666666666666,True
+coverage P0 RIDGE_R_NP -1 4.5 15 7,0.3333333333333333,0.3333333333333333,True
+coverage P0 RIDGE_R_NP -1 4.5 15 15,0.0,0.0,True
+lead P0 RIDGE_R_NP -1 4.5 15,9.5,9.5,True
+baseline P0 RIDGE_R_U -1 4.5 15 n_opportunities,1338.0,1338.0,True
+baseline P0 RIDGE_R_U -1 4.5 15 n_episodes,3.0,3.0,True
+baseline P0 RIDGE_R_U -1 4.5 15 n_detected,2.0,2.0,True
+baseline P0 RIDGE_R_U -1 4.5 15 n_messages,52.0,52.0,True
+baseline P0 RIDGE_R_U -1 4.5 15 n_false,32.0,32.0,True
+coverage P0 RIDGE_R_U -1 4.5 15 1,0.6666666666666666,0.6666666666666666,True
+coverage P0 RIDGE_R_U -1 4.5 15 3,0.6666666666666666,0.6666666666666666,True
+coverage P0 RIDGE_R_U -1 4.5 15 7,0.3333333333333333,0.3333333333333333,True
+coverage P0 RIDGE_R_U -1 4.5 15 15,0.0,0.0,True
+lead P0 RIDGE_R_U -1 4.5 15,9.0,9.0,True
+baseline P0 B_MAX_PERS -1 4.5 15 n_opportunities,1338.0,1338.0,True
+baseline P0 B_MAX_PERS -1 4.5 15 n_episodes,3.0,3.0,True
+baseline P0 B_MAX_PERS -1 4.5 15 n_detected,0.0,0.0,True
+baseline P0 B_MAX_PERS -1 4.5 15 n_messages,0.0,0.0,True
+baseline P0 B_MAX_PERS -1 4.5 15 n_false,0.0,0.0,True
+coverage P0 B_MAX_PERS -1 4.5 15 1,0.0,0.0,True
+coverage P0 B_MAX_PERS -1 4.5 15 3,0.0,0.0,True
+coverage P0 B_MAX_PERS -1 4.5 15 7,0.0,0.0,True
+coverage P0 B_MAX_PERS -1 4.5 15 15,0.0,0.0,True
+baseline P0 B_MAX_CLIM -1 4.5 15 n_opportunities,1338.0,1338.0,True
+baseline P0 B_MAX_CLIM -1 4.5 15 n_episodes,3.0,3.0,True
+baseline P0 B_MAX_CLIM -1 4.5 15 n_detected,3.0,3.0,True
+baseline P0 B_MAX_CLIM -1 4.5 15 n_messages,186.0,186.0,True
+baseline P0 B_MAX_CLIM -1 4.5 15 n_false,139.0,139.0,True
+coverage P0 B_MAX_CLIM -1 4.5 15 1,1.0,1.0,True
+coverage P0 B_MAX_CLIM -1 4.5 15 3,1.0,1.0,True
+coverage P0 B_MAX_CLIM -1 4.5 15 7,1.0,1.0,True
+coverage P0 B_MAX_CLIM -1 4.5 15 15,1.0,1.0,True
+lead P0 B_MAX_CLIM -1 4.5 15,15.0,15.0,True
+baseline P0 TF25_U -1 4.5 15 n_opportunities,1338.0,1338.0,True
+baseline P0 TF25_U -1 4.5 15 n_episodes,3.0,3.0,True
+baseline P0 TF25_U -1 4.5 15 n_detected,0.0,0.0,True
+baseline P0 TF25_U -1 4.5 15 n_messages,2.0,2.0,True
+baseline P0 TF25_U -1 4.5 15 n_false,2.0,2.0,True
+coverage P0 TF25_U -1 4.5 15 1,0.0,0.0,True
+coverage P0 TF25_U -1 4.5 15 3,0.0,0.0,True
+coverage P0 TF25_U -1 4.5 15 7,0.0,0.0,True
+coverage P0 TF25_U -1 4.5 15 15,0.0,0.0,True
+baseline P0 TF25_XREG -1 4.5 15 n_opportunities,1338.0,1338.0,True
+baseline P0 TF25_XREG -1 4.5 15 n_episodes,3.0,3.0,True
+baseline P0 TF25_XREG -1 4.5 15 n_detected,0.0,0.0,True
+baseline P0 TF25_XREG -1 4.5 15 n_messages,2.0,2.0,True
+baseline P0 TF25_XREG -1 4.5 15 n_false,0.0,0.0,True
+coverage P0 TF25_XREG -1 4.5 15 1,0.0,0.0,True
+coverage P0 TF25_XREG -1 4.5 15 3,0.0,0.0,True
+coverage P0 TF25_XREG -1 4.5 15 7,0.0,0.0,True
+coverage P0 TF25_XREG -1 4.5 15 15,0.0,0.0,True
+baseline P0 TF30_U -1 4.5 15 n_opportunities,1338.0,1338.0,True
+baseline P0 TF30_U -1 4.5 15 n_episodes,3.0,3.0,True
+baseline P0 TF30_U -1 4.5 15 n_detected,0.0,0.0,True
+baseline P0 TF30_U -1 4.5 15 n_messages,3.0,3.0,True
+baseline P0 TF30_U -1 4.5 15 n_false,2.0,2.0,True
+coverage P0 TF30_U -1 4.5 15 1,0.0,0.0,True
+coverage P0 TF30_U -1 4.5 15 3,0.0,0.0,True
+coverage P0 TF30_U -1 4.5 15 7,0.0,0.0,True
+coverage P0 TF30_U -1 4.5 15 15,0.0,0.0,True
+baseline P0 TF30_P34_PAST -1 4.5 15 n_opportunities,1338.0,1338.0,True
+baseline P0 TF30_P34_PAST -1 4.5 15 n_episodes,3.0,3.0,True
+baseline P0 TF30_P34_PAST -1 4.5 15 n_detected,0.0,0.0,True
+baseline P0 TF30_P34_PAST -1 4.5 15 n_messages,2.0,2.0,True
+baseline P0 TF30_P34_PAST -1 4.5 15 n_false,1.0,1.0,True
+coverage P0 TF30_P34_PAST -1 4.5 15 1,0.0,0.0,True
+coverage P0 TF30_P34_PAST -1 4.5 15 3,0.0,0.0,True
+coverage P0 TF30_P34_PAST -1 4.5 15 7,0.0,0.0,True
+coverage P0 TF30_P34_PAST -1 4.5 15 15,0.0,0.0,True
+baseline P0 LSTM_F4F2_A_CLIM 11 5.0 1 n_opportunities,1357.0,1357.0,True
+baseline P0 LSTM_F4F2_A_CLIM 11 5.0 1 n_episodes,2.0,2.0,True
+baseline P0 LSTM_F4F2_A_CLIM 11 5.0 1 n_detected,2.0,2.0,True
+baseline P0 LSTM_F4F2_A_CLIM 11 5.0 1 n_messages,6.0,6.0,True
+baseline P0 LSTM_F4F2_A_CLIM 11 5.0 1 n_false,4.0,4.0,True
+coverage P0 LSTM_F4F2_A_CLIM 11 5.0 1 1,1.0,1.0,True
+lead P0 LSTM_F4F2_A_CLIM 11 5.0 1,1.0,1.0,True
+baseline P0 LSTM_F4F2_A 11 5.0 1 n_opportunities,1357.0,1357.0,True
+baseline P0 LSTM_F4F2_A 11 5.0 1 n_episodes,2.0,2.0,True
+baseline P0 LSTM_F4F2_A 11 5.0 1 n_detected,2.0,2.0,True
+baseline P0 LSTM_F4F2_A 11 5.0 1 n_messages,7.0,7.0,True
+baseline P0 LSTM_F4F2_A 11 5.0 1 n_false,5.0,5.0,True
+coverage P0 LSTM_F4F2_A 11 5.0 1 1,1.0,1.0,True
+lead P0 LSTM_F4F2_A 11 5.0 1,1.0,1.0,True
+baseline P0 LSTM_F4F2_A_CLIM 22 5.0 1 n_opportunities,1357.0,1357.0,True
+baseline P0 LSTM_F4F2_A_CLIM 22 5.0 1 n_episodes,2.0,2.0,True
+baseline P0 LSTM_F4F2_A_CLIM 22 5.0 1 n_detected,2.0,2.0,True
+baseline P0 LSTM_F4F2_A_CLIM 22 5.0 1 n_messages,8.0,8.0,True
+baseline P0 LSTM_F4F2_A_CLIM 22 5.0 1 n_false,6.0,6.0,True
+coverage P0 LSTM_F4F2_A_CLIM 22 5.0 1 1,1.0,1.0,True
+lead P0 LSTM_F4F2_A_CLIM 22 5.0 1,1.0,1.0,True
+baseline P0 LSTM_F4F2_A 22 5.0 1 n_opportunities,1357.0,1357.0,True
+baseline P0 LSTM_F4F2_A 22 5.0 1 n_episodes,2.0,2.0,True
+baseline P0 LSTM_F4F2_A 22 5.0 1 n_detected,2.0,2.0,True
+baseline P0 LSTM_F4F2_A 22 5.0 1 n_messages,8.0,8.0,True
+baseline P0 LSTM_F4F2_A 22 5.0 1 n_false,6.0,6.0,True
+coverage P0 LSTM_F4F2_A 22 5.0 1 1,1.0,1.0,True
+lead P0 LSTM_F4F2_A 22 5.0 1,1.0,1.0,True
+baseline P0 LSTM_F4F2_A_CLIM 33 5.0 1 n_opportunities,1357.0,1357.0,True
+baseline P0 LSTM_F4F2_A_CLIM 33 5.0 1 n_episodes,2.0,2.0,True
+baseline P0 LSTM_F4F2_A_CLIM 33 5.0 1 n_detected,2.0,2.0,True
+baseline P0 LSTM_F4F2_A_CLIM 33 5.0 1 n_messages,7.0,7.0,True
+baseline P0 LSTM_F4F2_A_CLIM 33 5.0 1 n_false,5.0,5.0,True
+coverage P0 LSTM_F4F2_A_CLIM 33 5.0 1 1,1.0,1.0,True
+lead P0 LSTM_F4F2_A_CLIM 33 5.0 1,1.0,1.0,True
+baseline P0 LSTM_F4F2_A 33 5.0 1 n_opportunities,1357.0,1357.0,True
+baseline P0 LSTM_F4F2_A 33 5.0 1 n_episodes,2.0,2.0,True
+baseline P0 LSTM_F4F2_A 33 5.0 1 n_detected,2.0,2.0,True
+baseline P0 LSTM_F4F2_A 33 5.0 1 n_messages,7.0,7.0,True
+baseline P0 LSTM_F4F2_A 33 5.0 1 n_false,5.0,5.0,True
+coverage P0 LSTM_F4F2_A 33 5.0 1 1,1.0,1.0,True
+lead P0 LSTM_F4F2_A 33 5.0 1,1.0,1.0,True
+baseline P0 RIDGE_R_NP -1 5.0 1 n_opportunities,1357.0,1357.0,True
+baseline P0 RIDGE_R_NP -1 5.0 1 n_episodes,2.0,2.0,True
+baseline P0 RIDGE_R_NP -1 5.0 1 n_detected,1.0,1.0,True
+baseline P0 RIDGE_R_NP -1 5.0 1 n_messages,1.0,1.0,True
+baseline P0 RIDGE_R_NP -1 5.0 1 n_false,0.0,0.0,True
+coverage P0 RIDGE_R_NP -1 5.0 1 1,0.5,0.5,True
+lead P0 RIDGE_R_NP -1 5.0 1,1.0,1.0,True
+baseline P0 RIDGE_R_U -1 5.0 1 n_opportunities,1357.0,1357.0,True
+baseline P0 RIDGE_R_U -1 5.0 1 n_episodes,2.0,2.0,True
+baseline P0 RIDGE_R_U -1 5.0 1 n_detected,0.0,0.0,True
+baseline P0 RIDGE_R_U -1 5.0 1 n_messages,0.0,0.0,True
+baseline P0 RIDGE_R_U -1 5.0 1 n_false,0.0,0.0,True
+coverage P0 RIDGE_R_U -1 5.0 1 1,0.0,0.0,True
+baseline P0 B_MAX_PERS -1 5.0 1 n_opportunities,1357.0,1357.0,True
+baseline P0 B_MAX_PERS -1 5.0 1 n_episodes,2.0,2.0,True
+baseline P0 B_MAX_PERS -1 5.0 1 n_detected,0.0,0.0,True
+baseline P0 B_MAX_PERS -1 5.0 1 n_messages,0.0,0.0,True
+baseline P0 B_MAX_PERS -1 5.0 1 n_false,0.0,0.0,True
+coverage P0 B_MAX_PERS -1 5.0 1 1,0.0,0.0,True
+baseline P0 B_MAX_CLIM -1 5.0 1 n_opportunities,1357.0,1357.0,True
+baseline P0 B_MAX_CLIM -1 5.0 1 n_episodes,2.0,2.0,True
+baseline P0 B_MAX_CLIM -1 5.0 1 n_detected,0.0,0.0,True
+baseline P0 B_MAX_CLIM -1 5.0 1 n_messages,0.0,0.0,True
+baseline P0 B_MAX_CLIM -1 5.0 1 n_false,0.0,0.0,True
+coverage P0 B_MAX_CLIM -1 5.0 1 1,0.0,0.0,True
+baseline P0 TF25_U -1 5.0 1 n_opportunities,1357.0,1357.0,True
+baseline P0 TF25_U -1 5.0 1 n_episodes,2.0,2.0,True
+baseline P0 TF25_U -1 5.0 1 n_detected,0.0,0.0,True
+baseline P0 TF25_U -1 5.0 1 n_messages,0.0,0.0,True
+baseline P0 TF25_U -1 5.0 1 n_false,0.0,0.0,True
+coverage P0 TF25_U -1 5.0 1 1,0.0,0.0,True
+baseline P0 TF25_XREG -1 5.0 1 n_opportunities,1357.0,1357.0,True
+baseline P0 TF25_XREG -1 5.0 1 n_episodes,2.0,2.0,True
+baseline P0 TF25_XREG -1 5.0 1 n_detected,1.0,1.0,True
+baseline P0 TF25_XREG -1 5.0 1 n_messages,2.0,2.0,True
+baseline P0 TF25_XREG -1 5.0 1 n_false,1.0,1.0,True
+coverage P0 TF25_XREG -1 5.0 1 1,0.5,0.5,True
+lead P0 TF25_XREG -1 5.0 1,1.0,1.0,True
+baseline P0 TF30_U -1 5.0 1 n_opportunities,1357.0,1357.0,True
+baseline P0 TF30_U -1 5.0 1 n_episodes,2.0,2.0,True
+baseline P0 TF30_U -1 5.0 1 n_detected,0.0,0.0,True
+baseline P0 TF30_U -1 5.0 1 n_messages,0.0,0.0,True
+baseline P0 TF30_U -1 5.0 1 n_false,0.0,0.0,True
+coverage P0 TF30_U -1 5.0 1 1,0.0,0.0,True
+baseline P0 TF30_P34_PAST -1 5.0 1 n_opportunities,1357.0,1357.0,True
+baseline P0 TF30_P34_PAST -1 5.0 1 n_episodes,2.0,2.0,True
+baseline P0 TF30_P34_PAST -1 5.0 1 n_detected,0.0,0.0,True
+baseline P0 TF30_P34_PAST -1 5.0 1 n_messages,0.0,0.0,True
+baseline P0 TF30_P34_PAST -1 5.0 1 n_false,0.0,0.0,True
+coverage P0 TF30_P34_PAST -1 5.0 1 1,0.0,0.0,True
+baseline P0 LSTM_F4F2_A_CLIM 11 5.0 3 n_opportunities,1357.0,1357.0,True
+baseline P0 LSTM_F4F2_A_CLIM 11 5.0 3 n_episodes,2.0,2.0,True
+baseline P0 LSTM_F4F2_A_CLIM 11 5.0 3 n_detected,2.0,2.0,True
+baseline P0 LSTM_F4F2_A_CLIM 11 5.0 3 n_messages,12.0,12.0,True
+baseline P0 LSTM_F4F2_A_CLIM 11 5.0 3 n_false,6.0,6.0,True
+coverage P0 LSTM_F4F2_A_CLIM 11 5.0 3 1,1.0,1.0,True
+coverage P0 LSTM_F4F2_A_CLIM 11 5.0 3 3,1.0,1.0,True
+lead P0 LSTM_F4F2_A_CLIM 11 5.0 3,3.0,3.0,True
+baseline P0 LSTM_F4F2_A 11 5.0 3 n_opportunities,1357.0,1357.0,True
+baseline P0 LSTM_F4F2_A 11 5.0 3 n_episodes,2.0,2.0,True
+baseline P0 LSTM_F4F2_A 11 5.0 3 n_detected,2.0,2.0,True
+baseline P0 LSTM_F4F2_A 11 5.0 3 n_messages,13.0,13.0,True
+baseline P0 LSTM_F4F2_A 11 5.0 3 n_false,7.0,7.0,True
+coverage P0 LSTM_F4F2_A 11 5.0 3 1,1.0,1.0,True
+coverage P0 LSTM_F4F2_A 11 5.0 3 3,1.0,1.0,True
+lead P0 LSTM_F4F2_A 11 5.0 3,3.0,3.0,True
+baseline P0 LSTM_F4F2_A_CLIM 22 5.0 3 n_opportunities,1357.0,1357.0,True
+baseline P0 LSTM_F4F2_A_CLIM 22 5.0 3 n_episodes,2.0,2.0,True
+baseline P0 LSTM_F4F2_A_CLIM 22 5.0 3 n_detected,2.0,2.0,True
+baseline P0 LSTM_F4F2_A_CLIM 22 5.0 3 n_messages,11.0,11.0,True
+baseline P0 LSTM_F4F2_A_CLIM 22 5.0 3 n_false,5.0,5.0,True
+coverage P0 LSTM_F4F2_A_CLIM 22 5.0 3 1,1.0,1.0,True
+coverage P0 LSTM_F4F2_A_CLIM 22 5.0 3 3,1.0,1.0,True
+lead P0 LSTM_F4F2_A_CLIM 22 5.0 3,3.0,3.0,True
+baseline P0 LSTM_F4F2_A 22 5.0 3 n_opportunities,1357.0,1357.0,True
+baseline P0 LSTM_F4F2_A 22 5.0 3 n_episodes,2.0,2.0,True
+baseline P0 LSTM_F4F2_A 22 5.0 3 n_detected,2.0,2.0,True
+baseline P0 LSTM_F4F2_A 22 5.0 3 n_messages,12.0,12.0,True
+baseline P0 LSTM_F4F2_A 22 5.0 3 n_false,6.0,6.0,True
+coverage P0 LSTM_F4F2_A 22 5.0 3 1,1.0,1.0,True
+coverage P0 LSTM_F4F2_A 22 5.0 3 3,1.0,1.0,True
+lead P0 LSTM_F4F2_A 22 5.0 3,3.0,3.0,True
+baseline P0 LSTM_F4F2_A_CLIM 33 5.0 3 n_opportunities,1357.0,1357.0,True
+baseline P0 LSTM_F4F2_A_CLIM 33 5.0 3 n_episodes,2.0,2.0,True
+baseline P0 LSTM_F4F2_A_CLIM 33 5.0 3 n_detected,2.0,2.0,True
+baseline P0 LSTM_F4F2_A_CLIM 33 5.0 3 n_messages,11.0,11.0,True
+baseline P0 LSTM_F4F2_A_CLIM 33 5.0 3 n_false,5.0,5.0,True
+coverage P0 LSTM_F4F2_A_CLIM 33 5.0 3 1,1.0,1.0,True
+coverage P0 LSTM_F4F2_A_CLIM 33 5.0 3 3,1.0,1.0,True
+lead P0 LSTM_F4F2_A_CLIM 33 5.0 3,3.0,3.0,True
+baseline P0 LSTM_F4F2_A 33 5.0 3 n_opportunities,1357.0,1357.0,True
+baseline P0 LSTM_F4F2_A 33 5.0 3 n_episodes,2.0,2.0,True
+baseline P0 LSTM_F4F2_A 33 5.0 3 n_detected,2.0,2.0,True
+baseline P0 LSTM_F4F2_A 33 5.0 3 n_messages,13.0,13.0,True
+baseline P0 LSTM_F4F2_A 33 5.0 3 n_false,7.0,7.0,True
+coverage P0 LSTM_F4F2_A 33 5.0 3 1,1.0,1.0,True
+coverage P0 LSTM_F4F2_A 33 5.0 3 3,1.0,1.0,True
+lead P0 LSTM_F4F2_A 33 5.0 3,3.0,3.0,True
+baseline P0 RIDGE_R_NP -1 5.0 3 n_opportunities,1357.0,1357.0,True
+baseline P0 RIDGE_R_NP -1 5.0 3 n_episodes,2.0,2.0,True
+baseline P0 RIDGE_R_NP -1 5.0 3 n_detected,2.0,2.0,True
+baseline P0 RIDGE_R_NP -1 5.0 3 n_messages,7.0,7.0,True
+baseline P0 RIDGE_R_NP -1 5.0 3 n_false,2.0,2.0,True
+coverage P0 RIDGE_R_NP -1 5.0 3 1,1.0,1.0,True
+coverage P0 RIDGE_R_NP -1 5.0 3 3,0.5,0.5,True
+lead P0 RIDGE_R_NP -1 5.0 3,2.5,2.5,True
+baseline P0 RIDGE_R_U -1 5.0 3 n_opportunities,1357.0,1357.0,True
+baseline P0 RIDGE_R_U -1 5.0 3 n_episodes,2.0,2.0,True
+baseline P0 RIDGE_R_U -1 5.0 3 n_detected,0.0,0.0,True
+baseline P0 RIDGE_R_U -1 5.0 3 n_messages,0.0,0.0,True
+baseline P0 RIDGE_R_U -1 5.0 3 n_false,0.0,0.0,True
+coverage P0 RIDGE_R_U -1 5.0 3 1,0.0,0.0,True
+coverage P0 RIDGE_R_U -1 5.0 3 3,0.0,0.0,True
+baseline P0 B_MAX_PERS -1 5.0 3 n_opportunities,1357.0,1357.0,True
+baseline P0 B_MAX_PERS -1 5.0 3 n_episodes,2.0,2.0,True
+baseline P0 B_MAX_PERS -1 5.0 3 n_detected,0.0,0.0,True
+baseline P0 B_MAX_PERS -1 5.0 3 n_messages,0.0,0.0,True
+baseline P0 B_MAX_PERS -1 5.0 3 n_false,0.0,0.0,True
+coverage P0 B_MAX_PERS -1 5.0 3 1,0.0,0.0,True
+coverage P0 B_MAX_PERS -1 5.0 3 3,0.0,0.0,True
+baseline P0 B_MAX_CLIM -1 5.0 3 n_opportunities,1357.0,1357.0,True
+baseline P0 B_MAX_CLIM -1 5.0 3 n_episodes,2.0,2.0,True
+baseline P0 B_MAX_CLIM -1 5.0 3 n_detected,0.0,0.0,True
+baseline P0 B_MAX_CLIM -1 5.0 3 n_messages,0.0,0.0,True
+baseline P0 B_MAX_CLIM -1 5.0 3 n_false,0.0,0.0,True
+coverage P0 B_MAX_CLIM -1 5.0 3 1,0.0,0.0,True
+coverage P0 B_MAX_CLIM -1 5.0 3 3,0.0,0.0,True
+baseline P0 TF25_U -1 5.0 3 n_opportunities,1357.0,1357.0,True
+baseline P0 TF25_U -1 5.0 3 n_episodes,2.0,2.0,True
+baseline P0 TF25_U -1 5.0 3 n_detected,0.0,0.0,True
+baseline P0 TF25_U -1 5.0 3 n_messages,0.0,0.0,True
+baseline P0 TF25_U -1 5.0 3 n_false,0.0,0.0,True
+coverage P0 TF25_U -1 5.0 3 1,0.0,0.0,True
+coverage P0 TF25_U -1 5.0 3 3,0.0,0.0,True
+baseline P0 TF25_XREG -1 5.0 3 n_opportunities,1357.0,1357.0,True
+baseline P0 TF25_XREG -1 5.0 3 n_episodes,2.0,2.0,True
+baseline P0 TF25_XREG -1 5.0 3 n_detected,1.0,1.0,True
+baseline P0 TF25_XREG -1 5.0 3 n_messages,2.0,2.0,True
+baseline P0 TF25_XREG -1 5.0 3 n_false,0.0,0.0,True
+coverage P0 TF25_XREG -1 5.0 3 1,0.5,0.5,True
+coverage P0 TF25_XREG -1 5.0 3 3,0.0,0.0,True
+lead P0 TF25_XREG -1 5.0 3,2.0,2.0,True
+baseline P0 TF30_U -1 5.0 3 n_opportunities,1357.0,1357.0,True
+baseline P0 TF30_U -1 5.0 3 n_episodes,2.0,2.0,True
+baseline P0 TF30_U -1 5.0 3 n_detected,0.0,0.0,True
+baseline P0 TF30_U -1 5.0 3 n_messages,0.0,0.0,True
+baseline P0 TF30_U -1 5.0 3 n_false,0.0,0.0,True
+coverage P0 TF30_U -1 5.0 3 1,0.0,0.0,True
+coverage P0 TF30_U -1 5.0 3 3,0.0,0.0,True
+baseline P0 TF30_P34_PAST -1 5.0 3 n_opportunities,1357.0,1357.0,True
+baseline P0 TF30_P34_PAST -1 5.0 3 n_episodes,2.0,2.0,True
+baseline P0 TF30_P34_PAST -1 5.0 3 n_detected,0.0,0.0,True
+baseline P0 TF30_P34_PAST -1 5.0 3 n_messages,0.0,0.0,True
+baseline P0 TF30_P34_PAST -1 5.0 3 n_false,0.0,0.0,True
+coverage P0 TF30_P34_PAST -1 5.0 3 1,0.0,0.0,True
+coverage P0 TF30_P34_PAST -1 5.0 3 3,0.0,0.0,True
+baseline P0 LSTM_F4F2_A_CLIM 11 5.0 7 n_opportunities,1357.0,1357.0,True
+baseline P0 LSTM_F4F2_A_CLIM 11 5.0 7 n_episodes,2.0,2.0,True
+baseline P0 LSTM_F4F2_A_CLIM 11 5.0 7 n_detected,2.0,2.0,True
+baseline P0 LSTM_F4F2_A_CLIM 11 5.0 7 n_messages,15.0,15.0,True
+baseline P0 LSTM_F4F2_A_CLIM 11 5.0 7 n_false,7.0,7.0,True
+coverage P0 LSTM_F4F2_A_CLIM 11 5.0 7 1,1.0,1.0,True
+coverage P0 LSTM_F4F2_A_CLIM 11 5.0 7 3,1.0,1.0,True
+coverage P0 LSTM_F4F2_A_CLIM 11 5.0 7 7,0.0,0.0,True
+lead P0 LSTM_F4F2_A_CLIM 11 5.0 7,4.0,4.0,True
+baseline P0 LSTM_F4F2_A 11 5.0 7 n_opportunities,1357.0,1357.0,True
+baseline P0 LSTM_F4F2_A 11 5.0 7 n_episodes,2.0,2.0,True
+baseline P0 LSTM_F4F2_A 11 5.0 7 n_detected,2.0,2.0,True
+baseline P0 LSTM_F4F2_A 11 5.0 7 n_messages,15.0,15.0,True
+baseline P0 LSTM_F4F2_A 11 5.0 7 n_false,7.0,7.0,True
+coverage P0 LSTM_F4F2_A 11 5.0 7 1,1.0,1.0,True
+coverage P0 LSTM_F4F2_A 11 5.0 7 3,1.0,1.0,True
+coverage P0 LSTM_F4F2_A 11 5.0 7 7,0.0,0.0,True
+lead P0 LSTM_F4F2_A 11 5.0 7,4.0,4.0,True
+baseline P0 LSTM_F4F2_A_CLIM 22 5.0 7 n_opportunities,1357.0,1357.0,True
+baseline P0 LSTM_F4F2_A_CLIM 22 5.0 7 n_episodes,2.0,2.0,True
+baseline P0 LSTM_F4F2_A_CLIM 22 5.0 7 n_detected,2.0,2.0,True
+baseline P0 LSTM_F4F2_A_CLIM 22 5.0 7 n_messages,14.0,14.0,True
+baseline P0 LSTM_F4F2_A_CLIM 22 5.0 7 n_false,5.0,5.0,True
+coverage P0 LSTM_F4F2_A_CLIM 22 5.0 7 1,1.0,1.0,True
+coverage P0 LSTM_F4F2_A_CLIM 22 5.0 7 3,1.0,1.0,True
+coverage P0 LSTM_F4F2_A_CLIM 22 5.0 7 7,0.0,0.0,True
+lead P0 LSTM_F4F2_A_CLIM 22 5.0 7,4.5,4.5,True
+baseline P0 LSTM_F4F2_A 22 5.0 7 n_opportunities,1357.0,1357.0,True
+baseline P0 LSTM_F4F2_A 22 5.0 7 n_episodes,2.0,2.0,True
+baseline P0 LSTM_F4F2_A 22 5.0 7 n_detected,2.0,2.0,True
+baseline P0 LSTM_F4F2_A 22 5.0 7 n_messages,14.0,14.0,True
+baseline P0 LSTM_F4F2_A 22 5.0 7 n_false,5.0,5.0,True
+coverage P0 LSTM_F4F2_A 22 5.0 7 1,1.0,1.0,True
+coverage P0 LSTM_F4F2_A 22 5.0 7 3,1.0,1.0,True
+coverage P0 LSTM_F4F2_A 22 5.0 7 7,0.0,0.0,True
+lead P0 LSTM_F4F2_A 22 5.0 7,4.5,4.5,True
+baseline P0 LSTM_F4F2_A_CLIM 33 5.0 7 n_opportunities,1357.0,1357.0,True
+baseline P0 LSTM_F4F2_A_CLIM 33 5.0 7 n_episodes,2.0,2.0,True
+baseline P0 LSTM_F4F2_A_CLIM 33 5.0 7 n_detected,2.0,2.0,True
+baseline P0 LSTM_F4F2_A_CLIM 33 5.0 7 n_messages,15.0,15.0,True
+baseline P0 LSTM_F4F2_A_CLIM 33 5.0 7 n_false,8.0,8.0,True
+coverage P0 LSTM_F4F2_A_CLIM 33 5.0 7 1,1.0,1.0,True
+coverage P0 LSTM_F4F2_A_CLIM 33 5.0 7 3,1.0,1.0,True
+coverage P0 LSTM_F4F2_A_CLIM 33 5.0 7 7,0.0,0.0,True
+lead P0 LSTM_F4F2_A_CLIM 33 5.0 7,3.5,3.5,True
+baseline P0 LSTM_F4F2_A 33 5.0 7 n_opportunities,1357.0,1357.0,True
+baseline P0 LSTM_F4F2_A 33 5.0 7 n_episodes,2.0,2.0,True
+baseline P0 LSTM_F4F2_A 33 5.0 7 n_detected,2.0,2.0,True
+baseline P0 LSTM_F4F2_A 33 5.0 7 n_messages,18.0,18.0,True
+baseline P0 LSTM_F4F2_A 33 5.0 7 n_false,11.0,11.0,True
+coverage P0 LSTM_F4F2_A 33 5.0 7 1,1.0,1.0,True
+coverage P0 LSTM_F4F2_A 33 5.0 7 3,1.0,1.0,True
+coverage P0 LSTM_F4F2_A 33 5.0 7 7,0.0,0.0,True
+lead P0 LSTM_F4F2_A 33 5.0 7,3.5,3.5,True
+baseline P0 RIDGE_R_NP -1 5.0 7 n_opportunities,1357.0,1357.0,True
+baseline P0 RIDGE_R_NP -1 5.0 7 n_episodes,2.0,2.0,True
+baseline P0 RIDGE_R_NP -1 5.0 7 n_detected,2.0,2.0,True
+baseline P0 RIDGE_R_NP -1 5.0 7 n_messages,12.0,12.0,True
+baseline P0 RIDGE_R_NP -1 5.0 7 n_false,4.0,4.0,True
+coverage P0 RIDGE_R_NP -1 5.0 7 1,1.0,1.0,True
+coverage P0 RIDGE_R_NP -1 5.0 7 3,1.0,1.0,True
+coverage P0 RIDGE_R_NP -1 5.0 7 7,0.0,0.0,True
+lead P0 RIDGE_R_NP -1 5.0 7,4.0,4.0,True
+baseline P0 RIDGE_R_U -1 5.0 7 n_opportunities,1357.0,1357.0,True
+baseline P0 RIDGE_R_U -1 5.0 7 n_episodes,2.0,2.0,True
+baseline P0 RIDGE_R_U -1 5.0 7 n_detected,1.0,1.0,True
+baseline P0 RIDGE_R_U -1 5.0 7 n_messages,9.0,9.0,True
+baseline P0 RIDGE_R_U -1 5.0 7 n_false,5.0,5.0,True
+coverage P0 RIDGE_R_U -1 5.0 7 1,0.5,0.5,True
+coverage P0 RIDGE_R_U -1 5.0 7 3,0.5,0.5,True
+coverage P0 RIDGE_R_U -1 5.0 7 7,0.0,0.0,True
+lead P0 RIDGE_R_U -1 5.0 7,4.0,4.0,True
+baseline P0 B_MAX_PERS -1 5.0 7 n_opportunities,1357.0,1357.0,True
+baseline P0 B_MAX_PERS -1 5.0 7 n_episodes,2.0,2.0,True
+baseline P0 B_MAX_PERS -1 5.0 7 n_detected,0.0,0.0,True
+baseline P0 B_MAX_PERS -1 5.0 7 n_messages,0.0,0.0,True
+baseline P0 B_MAX_PERS -1 5.0 7 n_false,0.0,0.0,True
+coverage P0 B_MAX_PERS -1 5.0 7 1,0.0,0.0,True
+coverage P0 B_MAX_PERS -1 5.0 7 3,0.0,0.0,True
+coverage P0 B_MAX_PERS -1 5.0 7 7,0.0,0.0,True
+baseline P0 B_MAX_CLIM -1 5.0 7 n_opportunities,1357.0,1357.0,True
+baseline P0 B_MAX_CLIM -1 5.0 7 n_episodes,2.0,2.0,True
+baseline P0 B_MAX_CLIM -1 5.0 7 n_detected,0.0,0.0,True
+baseline P0 B_MAX_CLIM -1 5.0 7 n_messages,0.0,0.0,True
+baseline P0 B_MAX_CLIM -1 5.0 7 n_false,0.0,0.0,True
+coverage P0 B_MAX_CLIM -1 5.0 7 1,0.0,0.0,True
+coverage P0 B_MAX_CLIM -1 5.0 7 3,0.0,0.0,True
+coverage P0 B_MAX_CLIM -1 5.0 7 7,0.0,0.0,True
+baseline P0 TF25_U -1 5.0 7 n_opportunities,1357.0,1357.0,True
+baseline P0 TF25_U -1 5.0 7 n_episodes,2.0,2.0,True
+baseline P0 TF25_U -1 5.0 7 n_detected,0.0,0.0,True
+baseline P0 TF25_U -1 5.0 7 n_messages,0.0,0.0,True
+baseline P0 TF25_U -1 5.0 7 n_false,0.0,0.0,True
+coverage P0 TF25_U -1 5.0 7 1,0.0,0.0,True
+coverage P0 TF25_U -1 5.0 7 3,0.0,0.0,True
+coverage P0 TF25_U -1 5.0 7 7,0.0,0.0,True
+baseline P0 TF25_XREG -1 5.0 7 n_opportunities,1357.0,1357.0,True
+baseline P0 TF25_XREG -1 5.0 7 n_episodes,2.0,2.0,True
+baseline P0 TF25_XREG -1 5.0 7 n_detected,1.0,1.0,True
+baseline P0 TF25_XREG -1 5.0 7 n_messages,2.0,2.0,True
+baseline P0 TF25_XREG -1 5.0 7 n_false,0.0,0.0,True
+coverage P0 TF25_XREG -1 5.0 7 1,0.5,0.5,True
+coverage P0 TF25_XREG -1 5.0 7 3,0.0,0.0,True
+coverage P0 TF25_XREG -1 5.0 7 7,0.0,0.0,True
+lead P0 TF25_XREG -1 5.0 7,2.0,2.0,True
+baseline P0 TF30_U -1 5.0 7 n_opportunities,1357.0,1357.0,True
+baseline P0 TF30_U -1 5.0 7 n_episodes,2.0,2.0,True
+baseline P0 TF30_U -1 5.0 7 n_detected,0.0,0.0,True
+baseline P0 TF30_U -1 5.0 7 n_messages,0.0,0.0,True
+baseline P0 TF30_U -1 5.0 7 n_false,0.0,0.0,True
+coverage P0 TF30_U -1 5.0 7 1,0.0,0.0,True
+coverage P0 TF30_U -1 5.0 7 3,0.0,0.0,True
+coverage P0 TF30_U -1 5.0 7 7,0.0,0.0,True
+baseline P0 TF30_P34_PAST -1 5.0 7 n_opportunities,1357.0,1357.0,True
+baseline P0 TF30_P34_PAST -1 5.0 7 n_episodes,2.0,2.0,True
+baseline P0 TF30_P34_PAST -1 5.0 7 n_detected,0.0,0.0,True
+baseline P0 TF30_P34_PAST -1 5.0 7 n_messages,0.0,0.0,True
+baseline P0 TF30_P34_PAST -1 5.0 7 n_false,0.0,0.0,True
+coverage P0 TF30_P34_PAST -1 5.0 7 1,0.0,0.0,True
+coverage P0 TF30_P34_PAST -1 5.0 7 3,0.0,0.0,True
+coverage P0 TF30_P34_PAST -1 5.0 7 7,0.0,0.0,True
+baseline P0 LSTM_F4F2_A_CLIM 11 5.0 15 n_opportunities,1357.0,1357.0,True
+baseline P0 LSTM_F4F2_A_CLIM 11 5.0 15 n_episodes,1.0,1.0,True
+baseline P0 LSTM_F4F2_A_CLIM 11 5.0 15 n_detected,1.0,1.0,True
+baseline P0 LSTM_F4F2_A_CLIM 11 5.0 15 n_messages,27.0,27.0,True
+baseline P0 LSTM_F4F2_A_CLIM 11 5.0 15 n_false,18.0,18.0,True
+coverage P0 LSTM_F4F2_A_CLIM 11 5.0 15 1,1.0,1.0,True
+coverage P0 LSTM_F4F2_A_CLIM 11 5.0 15 3,1.0,1.0,True
+coverage P0 LSTM_F4F2_A_CLIM 11 5.0 15 7,0.0,0.0,True
+coverage P0 LSTM_F4F2_A_CLIM 11 5.0 15 15,0.0,0.0,True
+lead P0 LSTM_F4F2_A_CLIM 11 5.0 15,6.0,6.0,True
+baseline P0 LSTM_F4F2_A 11 5.0 15 n_opportunities,1357.0,1357.0,True
+baseline P0 LSTM_F4F2_A 11 5.0 15 n_episodes,1.0,1.0,True
+baseline P0 LSTM_F4F2_A 11 5.0 15 n_detected,1.0,1.0,True
+baseline P0 LSTM_F4F2_A 11 5.0 15 n_messages,36.0,36.0,True
+baseline P0 LSTM_F4F2_A 11 5.0 15 n_false,25.0,25.0,True
+coverage P0 LSTM_F4F2_A 11 5.0 15 1,1.0,1.0,True
+coverage P0 LSTM_F4F2_A 11 5.0 15 3,1.0,1.0,True
+coverage P0 LSTM_F4F2_A 11 5.0 15 7,0.0,0.0,True
+coverage P0 LSTM_F4F2_A 11 5.0 15 15,0.0,0.0,True
+lead P0 LSTM_F4F2_A 11 5.0 15,6.0,6.0,True
+baseline P0 LSTM_F4F2_A_CLIM 22 5.0 15 n_opportunities,1357.0,1357.0,True
+baseline P0 LSTM_F4F2_A_CLIM 22 5.0 15 n_episodes,1.0,1.0,True
+baseline P0 LSTM_F4F2_A_CLIM 22 5.0 15 n_detected,1.0,1.0,True
+baseline P0 LSTM_F4F2_A_CLIM 22 5.0 15 n_messages,26.0,26.0,True
+baseline P0 LSTM_F4F2_A_CLIM 22 5.0 15 n_false,14.0,14.0,True
+coverage P0 LSTM_F4F2_A_CLIM 22 5.0 15 1,1.0,1.0,True
+coverage P0 LSTM_F4F2_A_CLIM 22 5.0 15 3,1.0,1.0,True
+coverage P0 LSTM_F4F2_A_CLIM 22 5.0 15 7,0.0,0.0,True
+coverage P0 LSTM_F4F2_A_CLIM 22 5.0 15 15,0.0,0.0,True
+lead P0 LSTM_F4F2_A_CLIM 22 5.0 15,6.0,6.0,True
+baseline P0 LSTM_F4F2_A 22 5.0 15 n_opportunities,1357.0,1357.0,True
+baseline P0 LSTM_F4F2_A 22 5.0 15 n_episodes,1.0,1.0,True
+baseline P0 LSTM_F4F2_A 22 5.0 15 n_detected,1.0,1.0,True
+baseline P0 LSTM_F4F2_A 22 5.0 15 n_messages,29.0,29.0,True
+baseline P0 LSTM_F4F2_A 22 5.0 15 n_false,17.0,17.0,True
+coverage P0 LSTM_F4F2_A 22 5.0 15 1,1.0,1.0,True
+coverage P0 LSTM_F4F2_A 22 5.0 15 3,1.0,1.0,True
+coverage P0 LSTM_F4F2_A 22 5.0 15 7,0.0,0.0,True
+coverage P0 LSTM_F4F2_A 22 5.0 15 15,0.0,0.0,True
+lead P0 LSTM_F4F2_A 22 5.0 15,6.0,6.0,True
+baseline P0 LSTM_F4F2_A_CLIM 33 5.0 15 n_opportunities,1357.0,1357.0,True
+baseline P0 LSTM_F4F2_A_CLIM 33 5.0 15 n_episodes,1.0,1.0,True
+baseline P0 LSTM_F4F2_A_CLIM 33 5.0 15 n_detected,1.0,1.0,True
+baseline P0 LSTM_F4F2_A_CLIM 33 5.0 15 n_messages,31.0,31.0,True
+baseline P0 LSTM_F4F2_A_CLIM 33 5.0 15 n_false,21.0,21.0,True
+coverage P0 LSTM_F4F2_A_CLIM 33 5.0 15 1,1.0,1.0,True
+coverage P0 LSTM_F4F2_A_CLIM 33 5.0 15 3,1.0,1.0,True
+coverage P0 LSTM_F4F2_A_CLIM 33 5.0 15 7,0.0,0.0,True
+coverage P0 LSTM_F4F2_A_CLIM 33 5.0 15 15,0.0,0.0,True
+lead P0 LSTM_F4F2_A_CLIM 33 5.0 15,5.0,5.0,True
+baseline P0 LSTM_F4F2_A 33 5.0 15 n_opportunities,1357.0,1357.0,True
+baseline P0 LSTM_F4F2_A 33 5.0 15 n_episodes,1.0,1.0,True
+baseline P0 LSTM_F4F2_A 33 5.0 15 n_detected,1.0,1.0,True
+baseline P0 LSTM_F4F2_A 33 5.0 15 n_messages,37.0,37.0,True
+baseline P0 LSTM_F4F2_A 33 5.0 15 n_false,27.0,27.0,True
+coverage P0 LSTM_F4F2_A 33 5.0 15 1,1.0,1.0,True
+coverage P0 LSTM_F4F2_A 33 5.0 15 3,1.0,1.0,True
+coverage P0 LSTM_F4F2_A 33 5.0 15 7,0.0,0.0,True
+coverage P0 LSTM_F4F2_A 33 5.0 15 15,0.0,0.0,True
+lead P0 LSTM_F4F2_A 33 5.0 15,5.0,5.0,True
+baseline P0 RIDGE_R_NP -1 5.0 15 n_opportunities,1357.0,1357.0,True
+baseline P0 RIDGE_R_NP -1 5.0 15 n_episodes,1.0,1.0,True
+baseline P0 RIDGE_R_NP -1 5.0 15 n_detected,1.0,1.0,True
+baseline P0 RIDGE_R_NP -1 5.0 15 n_messages,21.0,21.0,True
+baseline P0 RIDGE_R_NP -1 5.0 15 n_false,8.0,8.0,True
+coverage P0 RIDGE_R_NP -1 5.0 15 1,1.0,1.0,True
+coverage P0 RIDGE_R_NP -1 5.0 15 3,1.0,1.0,True
+coverage P0 RIDGE_R_NP -1 5.0 15 7,1.0,1.0,True
+coverage P0 RIDGE_R_NP -1 5.0 15 15,0.0,0.0,True
+lead P0 RIDGE_R_NP -1 5.0 15,10.0,10.0,True
+baseline P0 RIDGE_R_U -1 5.0 15 n_opportunities,1357.0,1357.0,True
+baseline P0 RIDGE_R_U -1 5.0 15 n_episodes,1.0,1.0,True
+baseline P0 RIDGE_R_U -1 5.0 15 n_detected,1.0,1.0,True
+baseline P0 RIDGE_R_U -1 5.0 15 n_messages,25.0,25.0,True
+baseline P0 RIDGE_R_U -1 5.0 15 n_false,12.0,12.0,True
+coverage P0 RIDGE_R_U -1 5.0 15 1,1.0,1.0,True
+coverage P0 RIDGE_R_U -1 5.0 15 3,1.0,1.0,True
+coverage P0 RIDGE_R_U -1 5.0 15 7,1.0,1.0,True
+coverage P0 RIDGE_R_U -1 5.0 15 15,0.0,0.0,True
+lead P0 RIDGE_R_U -1 5.0 15,10.0,10.0,True
+baseline P0 B_MAX_PERS -1 5.0 15 n_opportunities,1357.0,1357.0,True
+baseline P0 B_MAX_PERS -1 5.0 15 n_episodes,1.0,1.0,True
+baseline P0 B_MAX_PERS -1 5.0 15 n_detected,0.0,0.0,True
+baseline P0 B_MAX_PERS -1 5.0 15 n_messages,0.0,0.0,True
+baseline P0 B_MAX_PERS -1 5.0 15 n_false,0.0,0.0,True
+coverage P0 B_MAX_PERS -1 5.0 15 1,0.0,0.0,True
+coverage P0 B_MAX_PERS -1 5.0 15 3,0.0,0.0,True
+coverage P0 B_MAX_PERS -1 5.0 15 7,0.0,0.0,True
+coverage P0 B_MAX_PERS -1 5.0 15 15,0.0,0.0,True
+baseline P0 B_MAX_CLIM -1 5.0 15 n_opportunities,1357.0,1357.0,True
+baseline P0 B_MAX_CLIM -1 5.0 15 n_episodes,1.0,1.0,True
+baseline P0 B_MAX_CLIM -1 5.0 15 n_detected,0.0,0.0,True
+baseline P0 B_MAX_CLIM -1 5.0 15 n_messages,0.0,0.0,True
+baseline P0 B_MAX_CLIM -1 5.0 15 n_false,0.0,0.0,True
+coverage P0 B_MAX_CLIM -1 5.0 15 1,0.0,0.0,True
+coverage P0 B_MAX_CLIM -1 5.0 15 3,0.0,0.0,True
+coverage P0 B_MAX_CLIM -1 5.0 15 7,0.0,0.0,True
+coverage P0 B_MAX_CLIM -1 5.0 15 15,0.0,0.0,True
+baseline P0 TF25_U -1 5.0 15 n_opportunities,1357.0,1357.0,True
+baseline P0 TF25_U -1 5.0 15 n_episodes,1.0,1.0,True
+baseline P0 TF25_U -1 5.0 15 n_detected,0.0,0.0,True
+baseline P0 TF25_U -1 5.0 15 n_messages,0.0,0.0,True
+baseline P0 TF25_U -1 5.0 15 n_false,0.0,0.0,True
+coverage P0 TF25_U -1 5.0 15 1,0.0,0.0,True
+coverage P0 TF25_U -1 5.0 15 3,0.0,0.0,True
+coverage P0 TF25_U -1 5.0 15 7,0.0,0.0,True
+coverage P0 TF25_U -1 5.0 15 15,0.0,0.0,True
+baseline P0 TF25_XREG -1 5.0 15 n_opportunities,1357.0,1357.0,True
+baseline P0 TF25_XREG -1 5.0 15 n_episodes,1.0,1.0,True
+baseline P0 TF25_XREG -1 5.0 15 n_detected,1.0,1.0,True
+baseline P0 TF25_XREG -1 5.0 15 n_messages,2.0,2.0,True
+baseline P0 TF25_XREG -1 5.0 15 n_false,0.0,0.0,True
+coverage P0 TF25_XREG -1 5.0 15 1,1.0,1.0,True
+coverage P0 TF25_XREG -1 5.0 15 3,0.0,0.0,True
+coverage P0 TF25_XREG -1 5.0 15 7,0.0,0.0,True
+coverage P0 TF25_XREG -1 5.0 15 15,0.0,0.0,True
+lead P0 TF25_XREG -1 5.0 15,2.0,2.0,True
+baseline P0 TF30_U -1 5.0 15 n_opportunities,1357.0,1357.0,True
+baseline P0 TF30_U -1 5.0 15 n_episodes,1.0,1.0,True
+baseline P0 TF30_U -1 5.0 15 n_detected,0.0,0.0,True
+baseline P0 TF30_U -1 5.0 15 n_messages,0.0,0.0,True
+baseline P0 TF30_U -1 5.0 15 n_false,0.0,0.0,True
+coverage P0 TF30_U -1 5.0 15 1,0.0,0.0,True
+coverage P0 TF30_U -1 5.0 15 3,0.0,0.0,True
+coverage P0 TF30_U -1 5.0 15 7,0.0,0.0,True
+coverage P0 TF30_U -1 5.0 15 15,0.0,0.0,True
+baseline P0 TF30_P34_PAST -1 5.0 15 n_opportunities,1357.0,1357.0,True
+baseline P0 TF30_P34_PAST -1 5.0 15 n_episodes,1.0,1.0,True
+baseline P0 TF30_P34_PAST -1 5.0 15 n_detected,0.0,0.0,True
+baseline P0 TF30_P34_PAST -1 5.0 15 n_messages,0.0,0.0,True
+baseline P0 TF30_P34_PAST -1 5.0 15 n_false,0.0,0.0,True
+coverage P0 TF30_P34_PAST -1 5.0 15 1,0.0,0.0,True
+coverage P0 TF30_P34_PAST -1 5.0 15 3,0.0,0.0,True
+coverage P0 TF30_P34_PAST -1 5.0 15 7,0.0,0.0,True
+coverage P0 TF30_P34_PAST -1 5.0 15 15,0.0,0.0,True
+baseline P1 LSTM_F4F2_A_CLIM 11 4.0 1 n_opportunities,1280.0,1280.0,True
+baseline P1 LSTM_F4F2_A_CLIM 11 4.0 1 n_episodes,10.0,10.0,True
+baseline P1 LSTM_F4F2_A_CLIM 11 4.0 1 n_detected,2.0,2.0,True
+baseline P1 LSTM_F4F2_A_CLIM 11 4.0 1 n_messages,6.0,6.0,True
+baseline P1 LSTM_F4F2_A_CLIM 11 4.0 1 n_false,4.0,4.0,True
+coverage P1 LSTM_F4F2_A_CLIM 11 4.0 1 1,0.2,0.2,True
+lead P1 LSTM_F4F2_A_CLIM 11 4.0 1,1.0,1.0,True
+baseline P1 LSTM_F4F2_A 11 4.0 1 n_opportunities,1280.0,1280.0,True
+baseline P1 LSTM_F4F2_A 11 4.0 1 n_episodes,10.0,10.0,True
+baseline P1 LSTM_F4F2_A 11 4.0 1 n_detected,2.0,2.0,True
+baseline P1 LSTM_F4F2_A 11 4.0 1 n_messages,6.0,6.0,True
+baseline P1 LSTM_F4F2_A 11 4.0 1 n_false,4.0,4.0,True
+coverage P1 LSTM_F4F2_A 11 4.0 1 1,0.2,0.2,True
+lead P1 LSTM_F4F2_A 11 4.0 1,1.0,1.0,True
+baseline P1 LSTM_F4F2_A_CLIM 22 4.0 1 n_opportunities,1280.0,1280.0,True
+baseline P1 LSTM_F4F2_A_CLIM 22 4.0 1 n_episodes,10.0,10.0,True
+baseline P1 LSTM_F4F2_A_CLIM 22 4.0 1 n_detected,2.0,2.0,True
+baseline P1 LSTM_F4F2_A_CLIM 22 4.0 1 n_messages,6.0,6.0,True
+baseline P1 LSTM_F4F2_A_CLIM 22 4.0 1 n_false,4.0,4.0,True
+coverage P1 LSTM_F4F2_A_CLIM 22 4.0 1 1,0.2,0.2,True
+lead P1 LSTM_F4F2_A_CLIM 22 4.0 1,1.0,1.0,True
+baseline P1 LSTM_F4F2_A 22 4.0 1 n_opportunities,1280.0,1280.0,True
+baseline P1 LSTM_F4F2_A 22 4.0 1 n_episodes,10.0,10.0,True
+baseline P1 LSTM_F4F2_A 22 4.0 1 n_detected,2.0,2.0,True
+baseline P1 LSTM_F4F2_A 22 4.0 1 n_messages,6.0,6.0,True
+baseline P1 LSTM_F4F2_A 22 4.0 1 n_false,4.0,4.0,True
+coverage P1 LSTM_F4F2_A 22 4.0 1 1,0.2,0.2,True
+lead P1 LSTM_F4F2_A 22 4.0 1,1.0,1.0,True
+baseline P1 LSTM_F4F2_A_CLIM 33 4.0 1 n_opportunities,1280.0,1280.0,True
+baseline P1 LSTM_F4F2_A_CLIM 33 4.0 1 n_episodes,10.0,10.0,True
+baseline P1 LSTM_F4F2_A_CLIM 33 4.0 1 n_detected,1.0,1.0,True
+baseline P1 LSTM_F4F2_A_CLIM 33 4.0 1 n_messages,6.0,6.0,True
+baseline P1 LSTM_F4F2_A_CLIM 33 4.0 1 n_false,5.0,5.0,True
+coverage P1 LSTM_F4F2_A_CLIM 33 4.0 1 1,0.1,0.1,True
+lead P1 LSTM_F4F2_A_CLIM 33 4.0 1,1.0,1.0,True
+baseline P1 LSTM_F4F2_A 33 4.0 1 n_opportunities,1280.0,1280.0,True
+baseline P1 LSTM_F4F2_A 33 4.0 1 n_episodes,10.0,10.0,True
+baseline P1 LSTM_F4F2_A 33 4.0 1 n_detected,1.0,1.0,True
+baseline P1 LSTM_F4F2_A 33 4.0 1 n_messages,6.0,6.0,True
+baseline P1 LSTM_F4F2_A 33 4.0 1 n_false,5.0,5.0,True
+coverage P1 LSTM_F4F2_A 33 4.0 1 1,0.1,0.1,True
+lead P1 LSTM_F4F2_A 33 4.0 1,1.0,1.0,True
+baseline P1 RIDGE_R_NP -1 4.0 1 n_opportunities,1280.0,1280.0,True
+baseline P1 RIDGE_R_NP -1 4.0 1 n_episodes,10.0,10.0,True
+baseline P1 RIDGE_R_NP -1 4.0 1 n_detected,1.0,1.0,True
+baseline P1 RIDGE_R_NP -1 4.0 1 n_messages,4.0,4.0,True
+baseline P1 RIDGE_R_NP -1 4.0 1 n_false,3.0,3.0,True
+coverage P1 RIDGE_R_NP -1 4.0 1 1,0.1,0.1,True
+lead P1 RIDGE_R_NP -1 4.0 1,1.0,1.0,True
+baseline P1 RIDGE_R_U -1 4.0 1 n_opportunities,1280.0,1280.0,True
+baseline P1 RIDGE_R_U -1 4.0 1 n_episodes,10.0,10.0,True
+baseline P1 RIDGE_R_U -1 4.0 1 n_detected,0.0,0.0,True
+baseline P1 RIDGE_R_U -1 4.0 1 n_messages,1.0,1.0,True
+baseline P1 RIDGE_R_U -1 4.0 1 n_false,1.0,1.0,True
+coverage P1 RIDGE_R_U -1 4.0 1 1,0.0,0.0,True
+baseline P1 B_MAX_PERS -1 4.0 1 n_opportunities,1280.0,1280.0,True
+baseline P1 B_MAX_PERS -1 4.0 1 n_episodes,10.0,10.0,True
+baseline P1 B_MAX_PERS -1 4.0 1 n_detected,0.0,0.0,True
+baseline P1 B_MAX_PERS -1 4.0 1 n_messages,0.0,0.0,True
+baseline P1 B_MAX_PERS -1 4.0 1 n_false,0.0,0.0,True
+coverage P1 B_MAX_PERS -1 4.0 1 1,0.0,0.0,True
+baseline P1 B_MAX_CLIM -1 4.0 1 n_opportunities,1280.0,1280.0,True
+baseline P1 B_MAX_CLIM -1 4.0 1 n_episodes,10.0,10.0,True
+baseline P1 B_MAX_CLIM -1 4.0 1 n_detected,0.0,0.0,True
+baseline P1 B_MAX_CLIM -1 4.0 1 n_messages,0.0,0.0,True
+baseline P1 B_MAX_CLIM -1 4.0 1 n_false,0.0,0.0,True
+coverage P1 B_MAX_CLIM -1 4.0 1 1,0.0,0.0,True
+baseline P1 TF25_U -1 4.0 1 n_opportunities,1280.0,1280.0,True
+baseline P1 TF25_U -1 4.0 1 n_episodes,10.0,10.0,True
+baseline P1 TF25_U -1 4.0 1 n_detected,1.0,1.0,True
+baseline P1 TF25_U -1 4.0 1 n_messages,1.0,1.0,True
+baseline P1 TF25_U -1 4.0 1 n_false,0.0,0.0,True
+coverage P1 TF25_U -1 4.0 1 1,0.1,0.1,True
+lead P1 TF25_U -1 4.0 1,1.0,1.0,True
+baseline P1 TF25_XREG -1 4.0 1 n_opportunities,1280.0,1280.0,True
+baseline P1 TF25_XREG -1 4.0 1 n_episodes,10.0,10.0,True
+baseline P1 TF25_XREG -1 4.0 1 n_detected,2.0,2.0,True
+baseline P1 TF25_XREG -1 4.0 1 n_messages,5.0,5.0,True
+baseline P1 TF25_XREG -1 4.0 1 n_false,3.0,3.0,True
+coverage P1 TF25_XREG -1 4.0 1 1,0.2,0.2,True
+lead P1 TF25_XREG -1 4.0 1,1.0,1.0,True
+baseline P1 TF30_U -1 4.0 1 n_opportunities,1280.0,1280.0,True
+baseline P1 TF30_U -1 4.0 1 n_episodes,10.0,10.0,True
+baseline P1 TF30_U -1 4.0 1 n_detected,0.0,0.0,True
+baseline P1 TF30_U -1 4.0 1 n_messages,0.0,0.0,True
+baseline P1 TF30_U -1 4.0 1 n_false,0.0,0.0,True
+coverage P1 TF30_U -1 4.0 1 1,0.0,0.0,True
+baseline P1 TF30_P34_PAST -1 4.0 1 n_opportunities,1280.0,1280.0,True
+baseline P1 TF30_P34_PAST -1 4.0 1 n_episodes,10.0,10.0,True
+baseline P1 TF30_P34_PAST -1 4.0 1 n_detected,0.0,0.0,True
+baseline P1 TF30_P34_PAST -1 4.0 1 n_messages,1.0,1.0,True
+baseline P1 TF30_P34_PAST -1 4.0 1 n_false,1.0,1.0,True
+coverage P1 TF30_P34_PAST -1 4.0 1 1,0.0,0.0,True
+baseline P1 LSTM_F4F2_A_CLIM 11 4.0 3 n_opportunities,1280.0,1280.0,True
+baseline P1 LSTM_F4F2_A_CLIM 11 4.0 3 n_episodes,10.0,10.0,True
+baseline P1 LSTM_F4F2_A_CLIM 11 4.0 3 n_detected,7.0,7.0,True
+baseline P1 LSTM_F4F2_A_CLIM 11 4.0 3 n_messages,18.0,18.0,True
+baseline P1 LSTM_F4F2_A_CLIM 11 4.0 3 n_false,7.0,7.0,True
+coverage P1 LSTM_F4F2_A_CLIM 11 4.0 3 1,0.7,0.7,True
+coverage P1 LSTM_F4F2_A_CLIM 11 4.0 3 3,0.1,0.1,True
+lead P1 LSTM_F4F2_A_CLIM 11 4.0 3,1.0,1.0,True
+baseline P1 LSTM_F4F2_A 11 4.0 3 n_opportunities,1280.0,1280.0,True
+baseline P1 LSTM_F4F2_A 11 4.0 3 n_episodes,10.0,10.0,True
+baseline P1 LSTM_F4F2_A 11 4.0 3 n_detected,7.0,7.0,True
+baseline P1 LSTM_F4F2_A 11 4.0 3 n_messages,19.0,19.0,True
+baseline P1 LSTM_F4F2_A 11 4.0 3 n_false,8.0,8.0,True
+coverage P1 LSTM_F4F2_A 11 4.0 3 1,0.7,0.7,True
+coverage P1 LSTM_F4F2_A 11 4.0 3 3,0.1,0.1,True
+lead P1 LSTM_F4F2_A 11 4.0 3,1.0,1.0,True
+baseline P1 LSTM_F4F2_A_CLIM 22 4.0 3 n_opportunities,1280.0,1280.0,True
+baseline P1 LSTM_F4F2_A_CLIM 22 4.0 3 n_episodes,10.0,10.0,True
+baseline P1 LSTM_F4F2_A_CLIM 22 4.0 3 n_detected,7.0,7.0,True
+baseline P1 LSTM_F4F2_A_CLIM 22 4.0 3 n_messages,18.0,18.0,True
+baseline P1 LSTM_F4F2_A_CLIM 22 4.0 3 n_false,7.0,7.0,True
+coverage P1 LSTM_F4F2_A_CLIM 22 4.0 3 1,0.7,0.7,True
+coverage P1 LSTM_F4F2_A_CLIM 22 4.0 3 3,0.1,0.1,True
+lead P1 LSTM_F4F2_A_CLIM 22 4.0 3,1.0,1.0,True
+baseline P1 LSTM_F4F2_A 22 4.0 3 n_opportunities,1280.0,1280.0,True
+baseline P1 LSTM_F4F2_A 22 4.0 3 n_episodes,10.0,10.0,True
+baseline P1 LSTM_F4F2_A 22 4.0 3 n_detected,7.0,7.0,True
+baseline P1 LSTM_F4F2_A 22 4.0 3 n_messages,19.0,19.0,True
+baseline P1 LSTM_F4F2_A 22 4.0 3 n_false,8.0,8.0,True
+coverage P1 LSTM_F4F2_A 22 4.0 3 1,0.7,0.7,True
+coverage P1 LSTM_F4F2_A 22 4.0 3 3,0.1,0.1,True
+lead P1 LSTM_F4F2_A 22 4.0 3,1.0,1.0,True
+baseline P1 LSTM_F4F2_A_CLIM 33 4.0 3 n_opportunities,1280.0,1280.0,True
+baseline P1 LSTM_F4F2_A_CLIM 33 4.0 3 n_episodes,10.0,10.0,True
+baseline P1 LSTM_F4F2_A_CLIM 33 4.0 3 n_detected,6.0,6.0,True
+baseline P1 LSTM_F4F2_A_CLIM 33 4.0 3 n_messages,14.0,14.0,True
+baseline P1 LSTM_F4F2_A_CLIM 33 4.0 3 n_false,5.0,5.0,True
+coverage P1 LSTM_F4F2_A_CLIM 33 4.0 3 1,0.6,0.6,True
+coverage P1 LSTM_F4F2_A_CLIM 33 4.0 3 3,0.1,0.1,True
+lead P1 LSTM_F4F2_A_CLIM 33 4.0 3,1.0,1.0,True
+baseline P1 LSTM_F4F2_A 33 4.0 3 n_opportunities,1280.0,1280.0,True
+baseline P1 LSTM_F4F2_A 33 4.0 3 n_episodes,10.0,10.0,True
+baseline P1 LSTM_F4F2_A 33 4.0 3 n_detected,7.0,7.0,True
+baseline P1 LSTM_F4F2_A 33 4.0 3 n_messages,15.0,15.0,True
+baseline P1 LSTM_F4F2_A 33 4.0 3 n_false,5.0,5.0,True
+coverage P1 LSTM_F4F2_A 33 4.0 3 1,0.7,0.7,True
+coverage P1 LSTM_F4F2_A 33 4.0 3 3,0.1,0.1,True
+lead P1 LSTM_F4F2_A 33 4.0 3,1.0,1.0,True
+baseline P1 RIDGE_R_NP -1 4.0 3 n_opportunities,1280.0,1280.0,True
+baseline P1 RIDGE_R_NP -1 4.0 3 n_episodes,10.0,10.0,True
+baseline P1 RIDGE_R_NP -1 4.0 3 n_detected,5.0,5.0,True
+baseline P1 RIDGE_R_NP -1 4.0 3 n_messages,12.0,12.0,True
+baseline P1 RIDGE_R_NP -1 4.0 3 n_false,5.0,5.0,True
+coverage P1 RIDGE_R_NP -1 4.0 3 1,0.5,0.5,True
+coverage P1 RIDGE_R_NP -1 4.0 3 3,0.1,0.1,True
+lead P1 RIDGE_R_NP -1 4.0 3,1.0,1.0,True
+baseline P1 RIDGE_R_U -1 4.0 3 n_opportunities,1280.0,1280.0,True
+baseline P1 RIDGE_R_U -1 4.0 3 n_episodes,10.0,10.0,True
+baseline P1 RIDGE_R_U -1 4.0 3 n_detected,1.0,1.0,True
+baseline P1 RIDGE_R_U -1 4.0 3 n_messages,5.0,5.0,True
+baseline P1 RIDGE_R_U -1 4.0 3 n_false,4.0,4.0,True
+coverage P1 RIDGE_R_U -1 4.0 3 1,0.1,0.1,True
+coverage P1 RIDGE_R_U -1 4.0 3 3,0.0,0.0,True
+lead P1 RIDGE_R_U -1 4.0 3,1.0,1.0,True
+baseline P1 B_MAX_PERS -1 4.0 3 n_opportunities,1280.0,1280.0,True
+baseline P1 B_MAX_PERS -1 4.0 3 n_episodes,10.0,10.0,True
+baseline P1 B_MAX_PERS -1 4.0 3 n_detected,0.0,0.0,True
+baseline P1 B_MAX_PERS -1 4.0 3 n_messages,0.0,0.0,True
+baseline P1 B_MAX_PERS -1 4.0 3 n_false,0.0,0.0,True
+coverage P1 B_MAX_PERS -1 4.0 3 1,0.0,0.0,True
+coverage P1 B_MAX_PERS -1 4.0 3 3,0.0,0.0,True
+baseline P1 B_MAX_CLIM -1 4.0 3 n_opportunities,1280.0,1280.0,True
+baseline P1 B_MAX_CLIM -1 4.0 3 n_episodes,10.0,10.0,True
+baseline P1 B_MAX_CLIM -1 4.0 3 n_detected,0.0,0.0,True
+baseline P1 B_MAX_CLIM -1 4.0 3 n_messages,0.0,0.0,True
+baseline P1 B_MAX_CLIM -1 4.0 3 n_false,0.0,0.0,True
+coverage P1 B_MAX_CLIM -1 4.0 3 1,0.0,0.0,True
+coverage P1 B_MAX_CLIM -1 4.0 3 3,0.0,0.0,True
+baseline P1 TF25_U -1 4.0 3 n_opportunities,1280.0,1280.0,True
+baseline P1 TF25_U -1 4.0 3 n_episodes,10.0,10.0,True
+baseline P1 TF25_U -1 4.0 3 n_detected,1.0,1.0,True
+baseline P1 TF25_U -1 4.0 3 n_messages,1.0,1.0,True
+baseline P1 TF25_U -1 4.0 3 n_false,0.0,0.0,True
+coverage P1 TF25_U -1 4.0 3 1,0.1,0.1,True
+coverage P1 TF25_U -1 4.0 3 3,0.0,0.0,True
+lead P1 TF25_U -1 4.0 3,1.0,1.0,True
+baseline P1 TF25_XREG -1 4.0 3 n_opportunities,1280.0,1280.0,True
+baseline P1 TF25_XREG -1 4.0 3 n_episodes,10.0,10.0,True
+baseline P1 TF25_XREG -1 4.0 3 n_detected,2.0,2.0,True
+baseline P1 TF25_XREG -1 4.0 3 n_messages,6.0,6.0,True
+baseline P1 TF25_XREG -1 4.0 3 n_false,2.0,2.0,True
+coverage P1 TF25_XREG -1 4.0 3 1,0.2,0.2,True
+coverage P1 TF25_XREG -1 4.0 3 3,0.1,0.1,True
+lead P1 TF25_XREG -1 4.0 3,2.0,2.0,True
+baseline P1 TF30_U -1 4.0 3 n_opportunities,1280.0,1280.0,True
+baseline P1 TF30_U -1 4.0 3 n_episodes,10.0,10.0,True
+baseline P1 TF30_U -1 4.0 3 n_detected,0.0,0.0,True
+baseline P1 TF30_U -1 4.0 3 n_messages,0.0,0.0,True
+baseline P1 TF30_U -1 4.0 3 n_false,0.0,0.0,True
+coverage P1 TF30_U -1 4.0 3 1,0.0,0.0,True
+coverage P1 TF30_U -1 4.0 3 3,0.0,0.0,True
+baseline P1 TF30_P34_PAST -1 4.0 3 n_opportunities,1280.0,1280.0,True
+baseline P1 TF30_P34_PAST -1 4.0 3 n_episodes,10.0,10.0,True
+baseline P1 TF30_P34_PAST -1 4.0 3 n_detected,0.0,0.0,True
+baseline P1 TF30_P34_PAST -1 4.0 3 n_messages,1.0,1.0,True
+baseline P1 TF30_P34_PAST -1 4.0 3 n_false,1.0,1.0,True
+coverage P1 TF30_P34_PAST -1 4.0 3 1,0.0,0.0,True
+coverage P1 TF30_P34_PAST -1 4.0 3 3,0.0,0.0,True
+baseline P1 LSTM_F4F2_A_CLIM 11 4.0 7 n_opportunities,1280.0,1280.0,True
+baseline P1 LSTM_F4F2_A_CLIM 11 4.0 7 n_episodes,10.0,10.0,True
+baseline P1 LSTM_F4F2_A_CLIM 11 4.0 7 n_detected,8.0,8.0,True
+baseline P1 LSTM_F4F2_A_CLIM 11 4.0 7 n_messages,27.0,27.0,True
+baseline P1 LSTM_F4F2_A_CLIM 11 4.0 7 n_false,10.0,10.0,True
+coverage P1 LSTM_F4F2_A_CLIM 11 4.0 7 1,0.8,0.8,True
+coverage P1 LSTM_F4F2_A_CLIM 11 4.0 7 3,0.4,0.4,True
+coverage P1 LSTM_F4F2_A_CLIM 11 4.0 7 7,0.0,0.0,True
+lead P1 LSTM_F4F2_A_CLIM 11 4.0 7,2.5,2.5,True
+baseline P1 LSTM_F4F2_A 11 4.0 7 n_opportunities,1280.0,1280.0,True
+baseline P1 LSTM_F4F2_A 11 4.0 7 n_episodes,10.0,10.0,True
+baseline P1 LSTM_F4F2_A 11 4.0 7 n_detected,8.0,8.0,True
+baseline P1 LSTM_F4F2_A 11 4.0 7 n_messages,27.0,27.0,True
+baseline P1 LSTM_F4F2_A 11 4.0 7 n_false,9.0,9.0,True
+coverage P1 LSTM_F4F2_A 11 4.0 7 1,0.8,0.8,True
+coverage P1 LSTM_F4F2_A 11 4.0 7 3,0.4,0.4,True
+coverage P1 LSTM_F4F2_A 11 4.0 7 7,0.0,0.0,True
+lead P1 LSTM_F4F2_A 11 4.0 7,2.5,2.5,True
+baseline P1 LSTM_F4F2_A_CLIM 22 4.0 7 n_opportunities,1280.0,1280.0,True
+baseline P1 LSTM_F4F2_A_CLIM 22 4.0 7 n_episodes,10.0,10.0,True
+baseline P1 LSTM_F4F2_A_CLIM 22 4.0 7 n_detected,7.0,7.0,True
+baseline P1 LSTM_F4F2_A_CLIM 22 4.0 7 n_messages,22.0,22.0,True
+baseline P1 LSTM_F4F2_A_CLIM 22 4.0 7 n_false,8.0,8.0,True
+coverage P1 LSTM_F4F2_A_CLIM 22 4.0 7 1,0.7,0.7,True
+coverage P1 LSTM_F4F2_A_CLIM 22 4.0 7 3,0.3,0.3,True
+coverage P1 LSTM_F4F2_A_CLIM 22 4.0 7 7,0.0,0.0,True
+lead P1 LSTM_F4F2_A_CLIM 22 4.0 7,2.0,2.0,True
+baseline P1 LSTM_F4F2_A 22 4.0 7 n_opportunities,1280.0,1280.0,True
+baseline P1 LSTM_F4F2_A 22 4.0 7 n_episodes,10.0,10.0,True
+baseline P1 LSTM_F4F2_A 22 4.0 7 n_detected,7.0,7.0,True
+baseline P1 LSTM_F4F2_A 22 4.0 7 n_messages,22.0,22.0,True
+baseline P1 LSTM_F4F2_A 22 4.0 7 n_false,8.0,8.0,True
+coverage P1 LSTM_F4F2_A 22 4.0 7 1,0.7,0.7,True
+coverage P1 LSTM_F4F2_A 22 4.0 7 3,0.3,0.3,True
+coverage P1 LSTM_F4F2_A 22 4.0 7 7,0.0,0.0,True
+lead P1 LSTM_F4F2_A 22 4.0 7,2.0,2.0,True
+baseline P1 LSTM_F4F2_A_CLIM 33 4.0 7 n_opportunities,1280.0,1280.0,True
+baseline P1 LSTM_F4F2_A_CLIM 33 4.0 7 n_episodes,10.0,10.0,True
+baseline P1 LSTM_F4F2_A_CLIM 33 4.0 7 n_detected,8.0,8.0,True
+baseline P1 LSTM_F4F2_A_CLIM 33 4.0 7 n_messages,23.0,23.0,True
+baseline P1 LSTM_F4F2_A_CLIM 33 4.0 7 n_false,8.0,8.0,True
+coverage P1 LSTM_F4F2_A_CLIM 33 4.0 7 1,0.8,0.8,True
+coverage P1 LSTM_F4F2_A_CLIM 33 4.0 7 3,0.3,0.3,True
+coverage P1 LSTM_F4F2_A_CLIM 33 4.0 7 7,0.0,0.0,True
+lead P1 LSTM_F4F2_A_CLIM 33 4.0 7,1.5,1.5,True
+baseline P1 LSTM_F4F2_A 33 4.0 7 n_opportunities,1280.0,1280.0,True
+baseline P1 LSTM_F4F2_A 33 4.0 7 n_episodes,10.0,10.0,True
+baseline P1 LSTM_F4F2_A 33 4.0 7 n_detected,8.0,8.0,True
+baseline P1 LSTM_F4F2_A 33 4.0 7 n_messages,25.0,25.0,True
+baseline P1 LSTM_F4F2_A 33 4.0 7 n_false,8.0,8.0,True
+coverage P1 LSTM_F4F2_A 33 4.0 7 1,0.8,0.8,True
+coverage P1 LSTM_F4F2_A 33 4.0 7 3,0.3,0.3,True
+coverage P1 LSTM_F4F2_A 33 4.0 7 7,0.0,0.0,True
+lead P1 LSTM_F4F2_A 33 4.0 7,2.0,2.0,True
+baseline P1 RIDGE_R_NP -1 4.0 7 n_opportunities,1280.0,1280.0,True
+baseline P1 RIDGE_R_NP -1 4.0 7 n_episodes,10.0,10.0,True
+baseline P1 RIDGE_R_NP -1 4.0 7 n_detected,7.0,7.0,True
+baseline P1 RIDGE_R_NP -1 4.0 7 n_messages,26.0,26.0,True
+baseline P1 RIDGE_R_NP -1 4.0 7 n_false,9.0,9.0,True
+coverage P1 RIDGE_R_NP -1 4.0 7 1,0.7,0.7,True
+coverage P1 RIDGE_R_NP -1 4.0 7 3,0.3,0.3,True
+coverage P1 RIDGE_R_NP -1 4.0 7 7,0.1,0.1,True
+lead P1 RIDGE_R_NP -1 4.0 7,2.0,2.0,True
+baseline P1 RIDGE_R_U -1 4.0 7 n_opportunities,1280.0,1280.0,True
+baseline P1 RIDGE_R_U -1 4.0 7 n_episodes,10.0,10.0,True
+baseline P1 RIDGE_R_U -1 4.0 7 n_detected,3.0,3.0,True
+baseline P1 RIDGE_R_U -1 4.0 7 n_messages,21.0,21.0,True
+baseline P1 RIDGE_R_U -1 4.0 7 n_false,12.0,12.0,True
+coverage P1 RIDGE_R_U -1 4.0 7 1,0.3,0.3,True
+coverage P1 RIDGE_R_U -1 4.0 7 3,0.1,0.1,True
+coverage P1 RIDGE_R_U -1 4.0 7 7,0.1,0.1,True
+lead P1 RIDGE_R_U -1 4.0 7,1.0,1.0,True
+baseline P1 B_MAX_PERS -1 4.0 7 n_opportunities,1280.0,1280.0,True
+baseline P1 B_MAX_PERS -1 4.0 7 n_episodes,10.0,10.0,True
+baseline P1 B_MAX_PERS -1 4.0 7 n_detected,0.0,0.0,True
+baseline P1 B_MAX_PERS -1 4.0 7 n_messages,0.0,0.0,True
+baseline P1 B_MAX_PERS -1 4.0 7 n_false,0.0,0.0,True
+coverage P1 B_MAX_PERS -1 4.0 7 1,0.0,0.0,True
+coverage P1 B_MAX_PERS -1 4.0 7 3,0.0,0.0,True
+coverage P1 B_MAX_PERS -1 4.0 7 7,0.0,0.0,True
+baseline P1 B_MAX_CLIM -1 4.0 7 n_opportunities,1280.0,1280.0,True
+baseline P1 B_MAX_CLIM -1 4.0 7 n_episodes,10.0,10.0,True
+baseline P1 B_MAX_CLIM -1 4.0 7 n_detected,4.0,4.0,True
+baseline P1 B_MAX_CLIM -1 4.0 7 n_messages,151.0,151.0,True
+baseline P1 B_MAX_CLIM -1 4.0 7 n_false,123.0,123.0,True
+coverage P1 B_MAX_CLIM -1 4.0 7 1,0.4,0.4,True
+coverage P1 B_MAX_CLIM -1 4.0 7 3,0.4,0.4,True
+coverage P1 B_MAX_CLIM -1 4.0 7 7,0.4,0.4,True
+lead P1 B_MAX_CLIM -1 4.0 7,7.0,7.0,True
+baseline P1 TF25_U -1 4.0 7 n_opportunities,1280.0,1280.0,True
+baseline P1 TF25_U -1 4.0 7 n_episodes,10.0,10.0,True
+baseline P1 TF25_U -1 4.0 7 n_detected,1.0,1.0,True
+baseline P1 TF25_U -1 4.0 7 n_messages,1.0,1.0,True
+baseline P1 TF25_U -1 4.0 7 n_false,0.0,0.0,True
+coverage P1 TF25_U -1 4.0 7 1,0.1,0.1,True
+coverage P1 TF25_U -1 4.0 7 3,0.0,0.0,True
+coverage P1 TF25_U -1 4.0 7 7,0.0,0.0,True
+lead P1 TF25_U -1 4.0 7,1.0,1.0,True
+baseline P1 TF25_XREG -1 4.0 7 n_opportunities,1280.0,1280.0,True
+baseline P1 TF25_XREG -1 4.0 7 n_episodes,10.0,10.0,True
+baseline P1 TF25_XREG -1 4.0 7 n_detected,2.0,2.0,True
+baseline P1 TF25_XREG -1 4.0 7 n_messages,8.0,8.0,True
+baseline P1 TF25_XREG -1 4.0 7 n_false,3.0,3.0,True
+coverage P1 TF25_XREG -1 4.0 7 1,0.2,0.2,True
+coverage P1 TF25_XREG -1 4.0 7 3,0.1,0.1,True
+coverage P1 TF25_XREG -1 4.0 7 7,0.1,0.1,True
+lead P1 TF25_XREG -1 4.0 7,4.0,4.0,True
+baseline P1 TF30_U -1 4.0 7 n_opportunities,1280.0,1280.0,True
+baseline P1 TF30_U -1 4.0 7 n_episodes,10.0,10.0,True
+baseline P1 TF30_U -1 4.0 7 n_detected,0.0,0.0,True
+baseline P1 TF30_U -1 4.0 7 n_messages,1.0,1.0,True
+baseline P1 TF30_U -1 4.0 7 n_false,1.0,1.0,True
+coverage P1 TF30_U -1 4.0 7 1,0.0,0.0,True
+coverage P1 TF30_U -1 4.0 7 3,0.0,0.0,True
+coverage P1 TF30_U -1 4.0 7 7,0.0,0.0,True
+baseline P1 TF30_P34_PAST -1 4.0 7 n_opportunities,1280.0,1280.0,True
+baseline P1 TF30_P34_PAST -1 4.0 7 n_episodes,10.0,10.0,True
+baseline P1 TF30_P34_PAST -1 4.0 7 n_detected,0.0,0.0,True
+baseline P1 TF30_P34_PAST -1 4.0 7 n_messages,1.0,1.0,True
+baseline P1 TF30_P34_PAST -1 4.0 7 n_false,1.0,1.0,True
+coverage P1 TF30_P34_PAST -1 4.0 7 1,0.0,0.0,True
+coverage P1 TF30_P34_PAST -1 4.0 7 3,0.0,0.0,True
+coverage P1 TF30_P34_PAST -1 4.0 7 7,0.0,0.0,True
+baseline P1 LSTM_F4F2_A_CLIM 11 4.0 15 n_opportunities,1280.0,1280.0,True
+baseline P1 LSTM_F4F2_A_CLIM 11 4.0 15 n_episodes,10.0,10.0,True
+baseline P1 LSTM_F4F2_A_CLIM 11 4.0 15 n_detected,9.0,9.0,True
+baseline P1 LSTM_F4F2_A_CLIM 11 4.0 15 n_messages,71.0,71.0,True
+baseline P1 LSTM_F4F2_A_CLIM 11 4.0 15 n_false,33.0,33.0,True
+coverage P1 LSTM_F4F2_A_CLIM 11 4.0 15 1,0.9,0.9,True
+coverage P1 LSTM_F4F2_A_CLIM 11 4.0 15 3,0.7,0.7,True
+coverage P1 LSTM_F4F2_A_CLIM 11 4.0 15 7,0.5,0.5,True
+coverage P1 LSTM_F4F2_A_CLIM 11 4.0 15 15,0.0,0.0,True
+lead P1 LSTM_F4F2_A_CLIM 11 4.0 15,7.0,7.0,True
+baseline P1 LSTM_F4F2_A 11 4.0 15 n_opportunities,1280.0,1280.0,True
+baseline P1 LSTM_F4F2_A 11 4.0 15 n_episodes,10.0,10.0,True
+baseline P1 LSTM_F4F2_A 11 4.0 15 n_detected,9.0,9.0,True
+baseline P1 LSTM_F4F2_A 11 4.0 15 n_messages,84.0,84.0,True
+baseline P1 LSTM_F4F2_A 11 4.0 15 n_false,39.0,39.0,True
+coverage P1 LSTM_F4F2_A 11 4.0 15 1,0.9,0.9,True
+coverage P1 LSTM_F4F2_A 11 4.0 15 3,0.7,0.7,True
+coverage P1 LSTM_F4F2_A 11 4.0 15 7,0.5,0.5,True
+coverage P1 LSTM_F4F2_A 11 4.0 15 15,0.0,0.0,True
+lead P1 LSTM_F4F2_A 11 4.0 15,8.0,8.0,True
+baseline P1 LSTM_F4F2_A_CLIM 22 4.0 15 n_opportunities,1280.0,1280.0,True
+baseline P1 LSTM_F4F2_A_CLIM 22 4.0 15 n_episodes,10.0,10.0,True
+baseline P1 LSTM_F4F2_A_CLIM 22 4.0 15 n_detected,8.0,8.0,True
+baseline P1 LSTM_F4F2_A_CLIM 22 4.0 15 n_messages,50.0,50.0,True
+baseline P1 LSTM_F4F2_A_CLIM 22 4.0 15 n_false,24.0,24.0,True
+coverage P1 LSTM_F4F2_A_CLIM 22 4.0 15 1,0.8,0.8,True
+coverage P1 LSTM_F4F2_A_CLIM 22 4.0 15 3,0.5,0.5,True
+coverage P1 LSTM_F4F2_A_CLIM 22 4.0 15 7,0.2,0.2,True
+coverage P1 LSTM_F4F2_A_CLIM 22 4.0 15 15,0.0,0.0,True
+lead P1 LSTM_F4F2_A_CLIM 22 4.0 15,4.0,4.0,True
+baseline P1 LSTM_F4F2_A 22 4.0 15 n_opportunities,1280.0,1280.0,True
+baseline P1 LSTM_F4F2_A 22 4.0 15 n_episodes,10.0,10.0,True
+baseline P1 LSTM_F4F2_A 22 4.0 15 n_detected,8.0,8.0,True
+baseline P1 LSTM_F4F2_A 22 4.0 15 n_messages,53.0,53.0,True
+baseline P1 LSTM_F4F2_A 22 4.0 15 n_false,24.0,24.0,True
+coverage P1 LSTM_F4F2_A 22 4.0 15 1,0.8,0.8,True
+coverage P1 LSTM_F4F2_A 22 4.0 15 3,0.5,0.5,True
+coverage P1 LSTM_F4F2_A 22 4.0 15 7,0.2,0.2,True
+coverage P1 LSTM_F4F2_A 22 4.0 15 15,0.0,0.0,True
+lead P1 LSTM_F4F2_A 22 4.0 15,6.0,6.0,True
+baseline P1 LSTM_F4F2_A_CLIM 33 4.0 15 n_opportunities,1280.0,1280.0,True
+baseline P1 LSTM_F4F2_A_CLIM 33 4.0 15 n_episodes,10.0,10.0,True
+baseline P1 LSTM_F4F2_A_CLIM 33 4.0 15 n_detected,8.0,8.0,True
+baseline P1 LSTM_F4F2_A_CLIM 33 4.0 15 n_messages,55.0,55.0,True
+baseline P1 LSTM_F4F2_A_CLIM 33 4.0 15 n_false,24.0,24.0,True
+coverage P1 LSTM_F4F2_A_CLIM 33 4.0 15 1,0.8,0.8,True
+coverage P1 LSTM_F4F2_A_CLIM 33 4.0 15 3,0.6,0.6,True
+coverage P1 LSTM_F4F2_A_CLIM 33 4.0 15 7,0.1,0.1,True
+coverage P1 LSTM_F4F2_A_CLIM 33 4.0 15 15,0.1,0.1,True
+lead P1 LSTM_F4F2_A_CLIM 33 4.0 15,3.0,3.0,True
+baseline P1 LSTM_F4F2_A 33 4.0 15 n_opportunities,1280.0,1280.0,True
+baseline P1 LSTM_F4F2_A 33 4.0 15 n_episodes,10.0,10.0,True
+baseline P1 LSTM_F4F2_A 33 4.0 15 n_detected,8.0,8.0,True
+baseline P1 LSTM_F4F2_A 33 4.0 15 n_messages,59.0,59.0,True
+baseline P1 LSTM_F4F2_A 33 4.0 15 n_false,21.0,21.0,True
+coverage P1 LSTM_F4F2_A 33 4.0 15 1,0.8,0.8,True
+coverage P1 LSTM_F4F2_A 33 4.0 15 3,0.7,0.7,True
+coverage P1 LSTM_F4F2_A 33 4.0 15 7,0.4,0.4,True
+coverage P1 LSTM_F4F2_A 33 4.0 15 15,0.1,0.1,True
+lead P1 LSTM_F4F2_A 33 4.0 15,6.5,6.5,True
+baseline P1 RIDGE_R_NP -1 4.0 15 n_opportunities,1280.0,1280.0,True
+baseline P1 RIDGE_R_NP -1 4.0 15 n_episodes,10.0,10.0,True
+baseline P1 RIDGE_R_NP -1 4.0 15 n_detected,8.0,8.0,True
+baseline P1 RIDGE_R_NP -1 4.0 15 n_messages,66.0,66.0,True
+baseline P1 RIDGE_R_NP -1 4.0 15 n_false,39.0,39.0,True
+coverage P1 RIDGE_R_NP -1 4.0 15 1,0.8,0.8,True
+coverage P1 RIDGE_R_NP -1 4.0 15 3,0.6,0.6,True
+coverage P1 RIDGE_R_NP -1 4.0 15 7,0.1,0.1,True
+coverage P1 RIDGE_R_NP -1 4.0 15 15,0.0,0.0,True
+lead P1 RIDGE_R_NP -1 4.0 15,4.0,4.0,True
+baseline P1 RIDGE_R_U -1 4.0 15 n_opportunities,1280.0,1280.0,True
+baseline P1 RIDGE_R_U -1 4.0 15 n_episodes,10.0,10.0,True
+baseline P1 RIDGE_R_U -1 4.0 15 n_detected,6.0,6.0,True
+baseline P1 RIDGE_R_U -1 4.0 15 n_messages,62.0,62.0,True
+baseline P1 RIDGE_R_U -1 4.0 15 n_false,45.0,45.0,True
+coverage P1 RIDGE_R_U -1 4.0 15 1,0.6,0.6,True
+coverage P1 RIDGE_R_U -1 4.0 15 3,0.5,0.5,True
+coverage P1 RIDGE_R_U -1 4.0 15 7,0.4,0.4,True
+coverage P1 RIDGE_R_U -1 4.0 15 15,0.0,0.0,True
+lead P1 RIDGE_R_U -1 4.0 15,8.5,8.5,True
+baseline P1 B_MAX_PERS -1 4.0 15 n_opportunities,1280.0,1280.0,True
+baseline P1 B_MAX_PERS -1 4.0 15 n_episodes,10.0,10.0,True
+baseline P1 B_MAX_PERS -1 4.0 15 n_detected,0.0,0.0,True
+baseline P1 B_MAX_PERS -1 4.0 15 n_messages,0.0,0.0,True
+baseline P1 B_MAX_PERS -1 4.0 15 n_false,0.0,0.0,True
+coverage P1 B_MAX_PERS -1 4.0 15 1,0.0,0.0,True
+coverage P1 B_MAX_PERS -1 4.0 15 3,0.0,0.0,True
+coverage P1 B_MAX_PERS -1 4.0 15 7,0.0,0.0,True
+coverage P1 B_MAX_PERS -1 4.0 15 15,0.0,0.0,True
+baseline P1 B_MAX_CLIM -1 4.0 15 n_opportunities,1280.0,1280.0,True
+baseline P1 B_MAX_CLIM -1 4.0 15 n_episodes,10.0,10.0,True
+baseline P1 B_MAX_CLIM -1 4.0 15 n_detected,8.0,8.0,True
+baseline P1 B_MAX_CLIM -1 4.0 15 n_messages,251.0,251.0,True
+baseline P1 B_MAX_CLIM -1 4.0 15 n_false,141.0,141.0,True
+coverage P1 B_MAX_CLIM -1 4.0 15 1,0.8,0.8,True
+coverage P1 B_MAX_CLIM -1 4.0 15 3,0.8,0.8,True
+coverage P1 B_MAX_CLIM -1 4.0 15 7,0.8,0.8,True
+coverage P1 B_MAX_CLIM -1 4.0 15 15,0.5,0.5,True
+lead P1 B_MAX_CLIM -1 4.0 15,15.0,15.0,True
+baseline P1 TF25_U -1 4.0 15 n_opportunities,1280.0,1280.0,True
+baseline P1 TF25_U -1 4.0 15 n_episodes,10.0,10.0,True
+baseline P1 TF25_U -1 4.0 15 n_detected,1.0,1.0,True
+baseline P1 TF25_U -1 4.0 15 n_messages,1.0,1.0,True
+baseline P1 TF25_U -1 4.0 15 n_false,0.0,0.0,True
+coverage P1 TF25_U -1 4.0 15 1,0.1,0.1,True
+coverage P1 TF25_U -1 4.0 15 3,0.0,0.0,True
+coverage P1 TF25_U -1 4.0 15 7,0.0,0.0,True
+coverage P1 TF25_U -1 4.0 15 15,0.0,0.0,True
+lead P1 TF25_U -1 4.0 15,1.0,1.0,True
+baseline P1 TF25_XREG -1 4.0 15 n_opportunities,1280.0,1280.0,True
+baseline P1 TF25_XREG -1 4.0 15 n_episodes,10.0,10.0,True
+baseline P1 TF25_XREG -1 4.0 15 n_detected,2.0,2.0,True
+baseline P1 TF25_XREG -1 4.0 15 n_messages,8.0,8.0,True
+baseline P1 TF25_XREG -1 4.0 15 n_false,2.0,2.0,True
+coverage P1 TF25_XREG -1 4.0 15 1,0.2,0.2,True
+coverage P1 TF25_XREG -1 4.0 15 3,0.1,0.1,True
+coverage P1 TF25_XREG -1 4.0 15 7,0.1,0.1,True
+coverage P1 TF25_XREG -1 4.0 15 15,0.0,0.0,True
+lead P1 TF25_XREG -1 4.0 15,4.5,4.5,True
+baseline P1 TF30_U -1 4.0 15 n_opportunities,1280.0,1280.0,True
+baseline P1 TF30_U -1 4.0 15 n_episodes,10.0,10.0,True
+baseline P1 TF30_U -1 4.0 15 n_detected,1.0,1.0,True
+baseline P1 TF30_U -1 4.0 15 n_messages,1.0,1.0,True
+baseline P1 TF30_U -1 4.0 15 n_false,0.0,0.0,True
+coverage P1 TF30_U -1 4.0 15 1,0.1,0.1,True
+coverage P1 TF30_U -1 4.0 15 3,0.1,0.1,True
+coverage P1 TF30_U -1 4.0 15 7,0.1,0.1,True
+coverage P1 TF30_U -1 4.0 15 15,0.0,0.0,True
+lead P1 TF30_U -1 4.0 15,8.0,8.0,True
+baseline P1 TF30_P34_PAST -1 4.0 15 n_opportunities,1280.0,1280.0,True
+baseline P1 TF30_P34_PAST -1 4.0 15 n_episodes,10.0,10.0,True
+baseline P1 TF30_P34_PAST -1 4.0 15 n_detected,1.0,1.0,True
+baseline P1 TF30_P34_PAST -1 4.0 15 n_messages,2.0,2.0,True
+baseline P1 TF30_P34_PAST -1 4.0 15 n_false,1.0,1.0,True
+coverage P1 TF30_P34_PAST -1 4.0 15 1,0.1,0.1,True
+coverage P1 TF30_P34_PAST -1 4.0 15 3,0.1,0.1,True
+coverage P1 TF30_P34_PAST -1 4.0 15 7,0.1,0.1,True
+coverage P1 TF30_P34_PAST -1 4.0 15 15,0.0,0.0,True
+lead P1 TF30_P34_PAST -1 4.0 15,8.0,8.0,True
+baseline P1 LSTM_F4F2_A_CLIM 11 4.5 1 n_opportunities,1338.0,1338.0,True
+baseline P1 LSTM_F4F2_A_CLIM 11 4.5 1 n_episodes,4.0,4.0,True
+baseline P1 LSTM_F4F2_A_CLIM 11 4.5 1 n_detected,1.0,1.0,True
+baseline P1 LSTM_F4F2_A_CLIM 11 4.5 1 n_messages,6.0,6.0,True
+baseline P1 LSTM_F4F2_A_CLIM 11 4.5 1 n_false,5.0,5.0,True
+coverage P1 LSTM_F4F2_A_CLIM 11 4.5 1 1,0.25,0.25,True
+lead P1 LSTM_F4F2_A_CLIM 11 4.5 1,1.0,1.0,True
+baseline P1 LSTM_F4F2_A 11 4.5 1 n_opportunities,1338.0,1338.0,True
+baseline P1 LSTM_F4F2_A 11 4.5 1 n_episodes,4.0,4.0,True
+baseline P1 LSTM_F4F2_A 11 4.5 1 n_detected,1.0,1.0,True
+baseline P1 LSTM_F4F2_A 11 4.5 1 n_messages,6.0,6.0,True
+baseline P1 LSTM_F4F2_A 11 4.5 1 n_false,5.0,5.0,True
+coverage P1 LSTM_F4F2_A 11 4.5 1 1,0.25,0.25,True
+lead P1 LSTM_F4F2_A 11 4.5 1,1.0,1.0,True
+baseline P1 LSTM_F4F2_A_CLIM 22 4.5 1 n_opportunities,1338.0,1338.0,True
+baseline P1 LSTM_F4F2_A_CLIM 22 4.5 1 n_episodes,4.0,4.0,True
+baseline P1 LSTM_F4F2_A_CLIM 22 4.5 1 n_detected,1.0,1.0,True
+baseline P1 LSTM_F4F2_A_CLIM 22 4.5 1 n_messages,5.0,5.0,True
+baseline P1 LSTM_F4F2_A_CLIM 22 4.5 1 n_false,4.0,4.0,True
+coverage P1 LSTM_F4F2_A_CLIM 22 4.5 1 1,0.25,0.25,True
+lead P1 LSTM_F4F2_A_CLIM 22 4.5 1,1.0,1.0,True
+baseline P1 LSTM_F4F2_A 22 4.5 1 n_opportunities,1338.0,1338.0,True
+baseline P1 LSTM_F4F2_A 22 4.5 1 n_episodes,4.0,4.0,True
+baseline P1 LSTM_F4F2_A 22 4.5 1 n_detected,1.0,1.0,True
+baseline P1 LSTM_F4F2_A 22 4.5 1 n_messages,5.0,5.0,True
+baseline P1 LSTM_F4F2_A 22 4.5 1 n_false,4.0,4.0,True
+coverage P1 LSTM_F4F2_A 22 4.5 1 1,0.25,0.25,True
+lead P1 LSTM_F4F2_A 22 4.5 1,1.0,1.0,True
+baseline P1 LSTM_F4F2_A_CLIM 33 4.5 1 n_opportunities,1338.0,1338.0,True
+baseline P1 LSTM_F4F2_A_CLIM 33 4.5 1 n_episodes,4.0,4.0,True
+baseline P1 LSTM_F4F2_A_CLIM 33 4.5 1 n_detected,1.0,1.0,True
+baseline P1 LSTM_F4F2_A_CLIM 33 4.5 1 n_messages,5.0,5.0,True
+baseline P1 LSTM_F4F2_A_CLIM 33 4.5 1 n_false,4.0,4.0,True
+coverage P1 LSTM_F4F2_A_CLIM 33 4.5 1 1,0.25,0.25,True
+lead P1 LSTM_F4F2_A_CLIM 33 4.5 1,1.0,1.0,True
+baseline P1 LSTM_F4F2_A 33 4.5 1 n_opportunities,1338.0,1338.0,True
+baseline P1 LSTM_F4F2_A 33 4.5 1 n_episodes,4.0,4.0,True
+baseline P1 LSTM_F4F2_A 33 4.5 1 n_detected,1.0,1.0,True
+baseline P1 LSTM_F4F2_A 33 4.5 1 n_messages,5.0,5.0,True
+baseline P1 LSTM_F4F2_A 33 4.5 1 n_false,4.0,4.0,True
+coverage P1 LSTM_F4F2_A 33 4.5 1 1,0.25,0.25,True
+lead P1 LSTM_F4F2_A 33 4.5 1,1.0,1.0,True
+baseline P1 RIDGE_R_NP -1 4.5 1 n_opportunities,1338.0,1338.0,True
+baseline P1 RIDGE_R_NP -1 4.5 1 n_episodes,4.0,4.0,True
+baseline P1 RIDGE_R_NP -1 4.5 1 n_detected,1.0,1.0,True
+baseline P1 RIDGE_R_NP -1 4.5 1 n_messages,2.0,2.0,True
+baseline P1 RIDGE_R_NP -1 4.5 1 n_false,1.0,1.0,True
+coverage P1 RIDGE_R_NP -1 4.5 1 1,0.25,0.25,True
+lead P1 RIDGE_R_NP -1 4.5 1,1.0,1.0,True
+baseline P1 RIDGE_R_U -1 4.5 1 n_opportunities,1338.0,1338.0,True
+baseline P1 RIDGE_R_U -1 4.5 1 n_episodes,4.0,4.0,True
+baseline P1 RIDGE_R_U -1 4.5 1 n_detected,0.0,0.0,True
+baseline P1 RIDGE_R_U -1 4.5 1 n_messages,1.0,1.0,True
+baseline P1 RIDGE_R_U -1 4.5 1 n_false,1.0,1.0,True
+coverage P1 RIDGE_R_U -1 4.5 1 1,0.0,0.0,True
+baseline P1 B_MAX_PERS -1 4.5 1 n_opportunities,1338.0,1338.0,True
+baseline P1 B_MAX_PERS -1 4.5 1 n_episodes,4.0,4.0,True
+baseline P1 B_MAX_PERS -1 4.5 1 n_detected,0.0,0.0,True
+baseline P1 B_MAX_PERS -1 4.5 1 n_messages,0.0,0.0,True
+baseline P1 B_MAX_PERS -1 4.5 1 n_false,0.0,0.0,True
+coverage P1 B_MAX_PERS -1 4.5 1 1,0.0,0.0,True
+baseline P1 B_MAX_CLIM -1 4.5 1 n_opportunities,1338.0,1338.0,True
+baseline P1 B_MAX_CLIM -1 4.5 1 n_episodes,4.0,4.0,True
+baseline P1 B_MAX_CLIM -1 4.5 1 n_detected,0.0,0.0,True
+baseline P1 B_MAX_CLIM -1 4.5 1 n_messages,0.0,0.0,True
+baseline P1 B_MAX_CLIM -1 4.5 1 n_false,0.0,0.0,True
+coverage P1 B_MAX_CLIM -1 4.5 1 1,0.0,0.0,True
+baseline P1 TF25_U -1 4.5 1 n_opportunities,1338.0,1338.0,True
+baseline P1 TF25_U -1 4.5 1 n_episodes,4.0,4.0,True
+baseline P1 TF25_U -1 4.5 1 n_detected,0.0,0.0,True
+baseline P1 TF25_U -1 4.5 1 n_messages,2.0,2.0,True
+baseline P1 TF25_U -1 4.5 1 n_false,2.0,2.0,True
+coverage P1 TF25_U -1 4.5 1 1,0.0,0.0,True
+baseline P1 TF25_XREG -1 4.5 1 n_opportunities,1338.0,1338.0,True
+baseline P1 TF25_XREG -1 4.5 1 n_episodes,4.0,4.0,True
+baseline P1 TF25_XREG -1 4.5 1 n_detected,1.0,1.0,True
+baseline P1 TF25_XREG -1 4.5 1 n_messages,2.0,2.0,True
+baseline P1 TF25_XREG -1 4.5 1 n_false,1.0,1.0,True
+coverage P1 TF25_XREG -1 4.5 1 1,0.25,0.25,True
+lead P1 TF25_XREG -1 4.5 1,1.0,1.0,True
+baseline P1 TF30_U -1 4.5 1 n_opportunities,1338.0,1338.0,True
+baseline P1 TF30_U -1 4.5 1 n_episodes,4.0,4.0,True
+baseline P1 TF30_U -1 4.5 1 n_detected,0.0,0.0,True
+baseline P1 TF30_U -1 4.5 1 n_messages,3.0,3.0,True
+baseline P1 TF30_U -1 4.5 1 n_false,3.0,3.0,True
+coverage P1 TF30_U -1 4.5 1 1,0.0,0.0,True
+baseline P1 TF30_P34_PAST -1 4.5 1 n_opportunities,1338.0,1338.0,True
+baseline P1 TF30_P34_PAST -1 4.5 1 n_episodes,4.0,4.0,True
+baseline P1 TF30_P34_PAST -1 4.5 1 n_detected,0.0,0.0,True
+baseline P1 TF30_P34_PAST -1 4.5 1 n_messages,2.0,2.0,True
+baseline P1 TF30_P34_PAST -1 4.5 1 n_false,2.0,2.0,True
+coverage P1 TF30_P34_PAST -1 4.5 1 1,0.0,0.0,True
+baseline P1 LSTM_F4F2_A_CLIM 11 4.5 3 n_opportunities,1338.0,1338.0,True
+baseline P1 LSTM_F4F2_A_CLIM 11 4.5 3 n_episodes,4.0,4.0,True
+baseline P1 LSTM_F4F2_A_CLIM 11 4.5 3 n_detected,2.0,2.0,True
+baseline P1 LSTM_F4F2_A_CLIM 11 4.5 3 n_messages,17.0,17.0,True
+baseline P1 LSTM_F4F2_A_CLIM 11 4.5 3 n_false,13.0,13.0,True
+coverage P1 LSTM_F4F2_A_CLIM 11 4.5 3 1,0.5,0.5,True
+coverage P1 LSTM_F4F2_A_CLIM 11 4.5 3 3,0.25,0.25,True
+lead P1 LSTM_F4F2_A_CLIM 11 4.5 3,2.5,2.5,True
+baseline P1 LSTM_F4F2_A 11 4.5 3 n_opportunities,1338.0,1338.0,True
+baseline P1 LSTM_F4F2_A 11 4.5 3 n_episodes,4.0,4.0,True
+baseline P1 LSTM_F4F2_A 11 4.5 3 n_detected,3.0,3.0,True
+baseline P1 LSTM_F4F2_A 11 4.5 3 n_messages,19.0,19.0,True
+baseline P1 LSTM_F4F2_A 11 4.5 3 n_false,14.0,14.0,True
+coverage P1 LSTM_F4F2_A 11 4.5 3 1,0.75,0.75,True
+coverage P1 LSTM_F4F2_A 11 4.5 3 3,0.25,0.25,True
+lead P1 LSTM_F4F2_A 11 4.5 3,2.0,2.0,True
+baseline P1 LSTM_F4F2_A_CLIM 22 4.5 3 n_opportunities,1338.0,1338.0,True
+baseline P1 LSTM_F4F2_A_CLIM 22 4.5 3 n_episodes,4.0,4.0,True
+baseline P1 LSTM_F4F2_A_CLIM 22 4.5 3 n_detected,1.0,1.0,True
+baseline P1 LSTM_F4F2_A_CLIM 22 4.5 3 n_messages,16.0,16.0,True
+baseline P1 LSTM_F4F2_A_CLIM 22 4.5 3 n_false,13.0,13.0,True
+coverage P1 LSTM_F4F2_A_CLIM 22 4.5 3 1,0.25,0.25,True
+coverage P1 LSTM_F4F2_A_CLIM 22 4.5 3 3,0.25,0.25,True
+lead P1 LSTM_F4F2_A_CLIM 22 4.5 3,3.0,3.0,True
+baseline P1 LSTM_F4F2_A 22 4.5 3 n_opportunities,1338.0,1338.0,True
+baseline P1 LSTM_F4F2_A 22 4.5 3 n_episodes,4.0,4.0,True
+baseline P1 LSTM_F4F2_A 22 4.5 3 n_detected,1.0,1.0,True
+baseline P1 LSTM_F4F2_A 22 4.5 3 n_messages,16.0,16.0,True
+baseline P1 LSTM_F4F2_A 22 4.5 3 n_false,13.0,13.0,True
+coverage P1 LSTM_F4F2_A 22 4.5 3 1,0.25,0.25,True
+coverage P1 LSTM_F4F2_A 22 4.5 3 3,0.25,0.25,True
+lead P1 LSTM_F4F2_A 22 4.5 3,3.0,3.0,True
+baseline P1 LSTM_F4F2_A_CLIM 33 4.5 3 n_opportunities,1338.0,1338.0,True
+baseline P1 LSTM_F4F2_A_CLIM 33 4.5 3 n_episodes,4.0,4.0,True
+baseline P1 LSTM_F4F2_A_CLIM 33 4.5 3 n_detected,2.0,2.0,True
+baseline P1 LSTM_F4F2_A_CLIM 33 4.5 3 n_messages,17.0,17.0,True
+baseline P1 LSTM_F4F2_A_CLIM 33 4.5 3 n_false,13.0,13.0,True
+coverage P1 LSTM_F4F2_A_CLIM 33 4.5 3 1,0.5,0.5,True
+coverage P1 LSTM_F4F2_A_CLIM 33 4.5 3 3,0.25,0.25,True
+lead P1 LSTM_F4F2_A_CLIM 33 4.5 3,2.5,2.5,True
+baseline P1 LSTM_F4F2_A 33 4.5 3 n_opportunities,1338.0,1338.0,True
+baseline P1 LSTM_F4F2_A 33 4.5 3 n_episodes,4.0,4.0,True
+baseline P1 LSTM_F4F2_A 33 4.5 3 n_detected,2.0,2.0,True
+baseline P1 LSTM_F4F2_A 33 4.5 3 n_messages,19.0,19.0,True
+baseline P1 LSTM_F4F2_A 33 4.5 3 n_false,15.0,15.0,True
+coverage P1 LSTM_F4F2_A 33 4.5 3 1,0.5,0.5,True
+coverage P1 LSTM_F4F2_A 33 4.5 3 3,0.25,0.25,True
+lead P1 LSTM_F4F2_A 33 4.5 3,2.5,2.5,True
+baseline P1 RIDGE_R_NP -1 4.5 3 n_opportunities,1338.0,1338.0,True
+baseline P1 RIDGE_R_NP -1 4.5 3 n_episodes,4.0,4.0,True
+baseline P1 RIDGE_R_NP -1 4.5 3 n_detected,1.0,1.0,True
+baseline P1 RIDGE_R_NP -1 4.5 3 n_messages,3.0,3.0,True
+baseline P1 RIDGE_R_NP -1 4.5 3 n_false,0.0,0.0,True
+coverage P1 RIDGE_R_NP -1 4.5 3 1,0.25,0.25,True
+coverage P1 RIDGE_R_NP -1 4.5 3 3,0.25,0.25,True
+lead P1 RIDGE_R_NP -1 4.5 3,3.0,3.0,True
+baseline P1 RIDGE_R_U -1 4.5 3 n_opportunities,1338.0,1338.0,True
+baseline P1 RIDGE_R_U -1 4.5 3 n_episodes,4.0,4.0,True
+baseline P1 RIDGE_R_U -1 4.5 3 n_detected,1.0,1.0,True
+baseline P1 RIDGE_R_U -1 4.5 3 n_messages,4.0,4.0,True
+baseline P1 RIDGE_R_U -1 4.5 3 n_false,2.0,2.0,True
+coverage P1 RIDGE_R_U -1 4.5 3 1,0.25,0.25,True
+coverage P1 RIDGE_R_U -1 4.5 3 3,0.25,0.25,True
+lead P1 RIDGE_R_U -1 4.5 3,3.0,3.0,True
+baseline P1 B_MAX_PERS -1 4.5 3 n_opportunities,1338.0,1338.0,True
+baseline P1 B_MAX_PERS -1 4.5 3 n_episodes,4.0,4.0,True
+baseline P1 B_MAX_PERS -1 4.5 3 n_detected,0.0,0.0,True
+baseline P1 B_MAX_PERS -1 4.5 3 n_messages,0.0,0.0,True
+baseline P1 B_MAX_PERS -1 4.5 3 n_false,0.0,0.0,True
+coverage P1 B_MAX_PERS -1 4.5 3 1,0.0,0.0,True
+coverage P1 B_MAX_PERS -1 4.5 3 3,0.0,0.0,True
+baseline P1 B_MAX_CLIM -1 4.5 3 n_opportunities,1338.0,1338.0,True
+baseline P1 B_MAX_CLIM -1 4.5 3 n_episodes,4.0,4.0,True
+baseline P1 B_MAX_CLIM -1 4.5 3 n_detected,0.0,0.0,True
+baseline P1 B_MAX_CLIM -1 4.5 3 n_messages,0.0,0.0,True
+baseline P1 B_MAX_CLIM -1 4.5 3 n_false,0.0,0.0,True
+coverage P1 B_MAX_CLIM -1 4.5 3 1,0.0,0.0,True
+coverage P1 B_MAX_CLIM -1 4.5 3 3,0.0,0.0,True
+baseline P1 TF25_U -1 4.5 3 n_opportunities,1338.0,1338.0,True
+baseline P1 TF25_U -1 4.5 3 n_episodes,4.0,4.0,True
+baseline P1 TF25_U -1 4.5 3 n_detected,0.0,0.0,True
+baseline P1 TF25_U -1 4.5 3 n_messages,2.0,2.0,True
+baseline P1 TF25_U -1 4.5 3 n_false,2.0,2.0,True
+coverage P1 TF25_U -1 4.5 3 1,0.0,0.0,True
+coverage P1 TF25_U -1 4.5 3 3,0.0,0.0,True
+baseline P1 TF25_XREG -1 4.5 3 n_opportunities,1338.0,1338.0,True
+baseline P1 TF25_XREG -1 4.5 3 n_episodes,4.0,4.0,True
+baseline P1 TF25_XREG -1 4.5 3 n_detected,1.0,1.0,True
+baseline P1 TF25_XREG -1 4.5 3 n_messages,2.0,2.0,True
+baseline P1 TF25_XREG -1 4.5 3 n_false,0.0,0.0,True
+coverage P1 TF25_XREG -1 4.5 3 1,0.25,0.25,True
+coverage P1 TF25_XREG -1 4.5 3 3,0.0,0.0,True
+lead P1 TF25_XREG -1 4.5 3,2.0,2.0,True
+baseline P1 TF30_U -1 4.5 3 n_opportunities,1338.0,1338.0,True
+baseline P1 TF30_U -1 4.5 3 n_episodes,4.0,4.0,True
+baseline P1 TF30_U -1 4.5 3 n_detected,1.0,1.0,True
+baseline P1 TF30_U -1 4.5 3 n_messages,3.0,3.0,True
+baseline P1 TF30_U -1 4.5 3 n_false,2.0,2.0,True
+coverage P1 TF30_U -1 4.5 3 1,0.25,0.25,True
+coverage P1 TF30_U -1 4.5 3 3,0.25,0.25,True
+lead P1 TF30_U -1 4.5 3,3.0,3.0,True
+baseline P1 TF30_P34_PAST -1 4.5 3 n_opportunities,1338.0,1338.0,True
+baseline P1 TF30_P34_PAST -1 4.5 3 n_episodes,4.0,4.0,True
+baseline P1 TF30_P34_PAST -1 4.5 3 n_detected,1.0,1.0,True
+baseline P1 TF30_P34_PAST -1 4.5 3 n_messages,2.0,2.0,True
+baseline P1 TF30_P34_PAST -1 4.5 3 n_false,1.0,1.0,True
+coverage P1 TF30_P34_PAST -1 4.5 3 1,0.25,0.25,True
+coverage P1 TF30_P34_PAST -1 4.5 3 3,0.25,0.25,True
+lead P1 TF30_P34_PAST -1 4.5 3,3.0,3.0,True
+baseline P1 LSTM_F4F2_A_CLIM 11 4.5 7 n_opportunities,1338.0,1338.0,True
+baseline P1 LSTM_F4F2_A_CLIM 11 4.5 7 n_episodes,4.0,4.0,True
+baseline P1 LSTM_F4F2_A_CLIM 11 4.5 7 n_detected,4.0,4.0,True
+baseline P1 LSTM_F4F2_A_CLIM 11 4.5 7 n_messages,29.0,29.0,True
+baseline P1 LSTM_F4F2_A_CLIM 11 4.5 7 n_false,16.0,16.0,True
+coverage P1 LSTM_F4F2_A_CLIM 11 4.5 7 1,1.0,1.0,True
+coverage P1 LSTM_F4F2_A_CLIM 11 4.5 7 3,0.75,0.75,True
+coverage P1 LSTM_F4F2_A_CLIM 11 4.5 7 7,0.25,0.25,True
+lead P1 LSTM_F4F2_A_CLIM 11 4.5 7,4.5,4.5,True
+baseline P1 LSTM_F4F2_A 11 4.5 7 n_opportunities,1338.0,1338.0,True
+baseline P1 LSTM_F4F2_A 11 4.5 7 n_episodes,4.0,4.0,True
+baseline P1 LSTM_F4F2_A 11 4.5 7 n_detected,4.0,4.0,True
+baseline P1 LSTM_F4F2_A 11 4.5 7 n_messages,33.0,33.0,True
+baseline P1 LSTM_F4F2_A 11 4.5 7 n_false,18.0,18.0,True
+coverage P1 LSTM_F4F2_A 11 4.5 7 1,1.0,1.0,True
+coverage P1 LSTM_F4F2_A 11 4.5 7 3,0.75,0.75,True
+coverage P1 LSTM_F4F2_A 11 4.5 7 7,0.25,0.25,True
+lead P1 LSTM_F4F2_A 11 4.5 7,5.5,5.5,True
+baseline P1 LSTM_F4F2_A_CLIM 22 4.5 7 n_opportunities,1338.0,1338.0,True
+baseline P1 LSTM_F4F2_A_CLIM 22 4.5 7 n_episodes,4.0,4.0,True
+baseline P1 LSTM_F4F2_A_CLIM 22 4.5 7 n_detected,3.0,3.0,True
+baseline P1 LSTM_F4F2_A_CLIM 22 4.5 7 n_messages,26.0,26.0,True
+baseline P1 LSTM_F4F2_A_CLIM 22 4.5 7 n_false,14.0,14.0,True
+coverage P1 LSTM_F4F2_A_CLIM 22 4.5 7 1,0.75,0.75,True
+coverage P1 LSTM_F4F2_A_CLIM 22 4.5 7 3,0.75,0.75,True
+coverage P1 LSTM_F4F2_A_CLIM 22 4.5 7 7,0.25,0.25,True
+lead P1 LSTM_F4F2_A_CLIM 22 4.5 7,6.0,6.0,True
+baseline P1 LSTM_F4F2_A 22 4.5 7 n_opportunities,1338.0,1338.0,True
+baseline P1 LSTM_F4F2_A 22 4.5 7 n_episodes,4.0,4.0,True
+baseline P1 LSTM_F4F2_A 22 4.5 7 n_detected,2.0,2.0,True
+baseline P1 LSTM_F4F2_A 22 4.5 7 n_messages,23.0,23.0,True
+baseline P1 LSTM_F4F2_A 22 4.5 7 n_false,14.0,14.0,True
+coverage P1 LSTM_F4F2_A 22 4.5 7 1,0.5,0.5,True
+coverage P1 LSTM_F4F2_A 22 4.5 7 3,0.5,0.5,True
+coverage P1 LSTM_F4F2_A 22 4.5 7 7,0.25,0.25,True
+lead P1 LSTM_F4F2_A 22 4.5 7,6.0,6.0,True
+baseline P1 LSTM_F4F2_A_CLIM 33 4.5 7 n_opportunities,1338.0,1338.0,True
+baseline P1 LSTM_F4F2_A_CLIM 33 4.5 7 n_episodes,4.0,4.0,True
+baseline P1 LSTM_F4F2_A_CLIM 33 4.5 7 n_detected,3.0,3.0,True
+baseline P1 LSTM_F4F2_A_CLIM 33 4.5 7 n_messages,27.0,27.0,True
+baseline P1 LSTM_F4F2_A_CLIM 33 4.5 7 n_false,15.0,15.0,True
+coverage P1 LSTM_F4F2_A_CLIM 33 4.5 7 1,0.75,0.75,True
+coverage P1 LSTM_F4F2_A_CLIM 33 4.5 7 3,0.75,0.75,True
+coverage P1 LSTM_F4F2_A_CLIM 33 4.5 7 7,0.0,0.0,True
+lead P1 LSTM_F4F2_A_CLIM 33 4.5 7,6.0,6.0,True
+baseline P1 LSTM_F4F2_A 33 4.5 7 n_opportunities,1338.0,1338.0,True
+baseline P1 LSTM_F4F2_A 33 4.5 7 n_episodes,4.0,4.0,True
+baseline P1 LSTM_F4F2_A 33 4.5 7 n_detected,2.0,2.0,True
+baseline P1 LSTM_F4F2_A 33 4.5 7 n_messages,26.0,26.0,True
+baseline P1 LSTM_F4F2_A 33 4.5 7 n_false,15.0,15.0,True
+coverage P1 LSTM_F4F2_A 33 4.5 7 1,0.5,0.5,True
+coverage P1 LSTM_F4F2_A 33 4.5 7 3,0.5,0.5,True
+coverage P1 LSTM_F4F2_A 33 4.5 7 7,0.0,0.0,True
+lead P1 LSTM_F4F2_A 33 4.5 7,5.5,5.5,True
+baseline P1 RIDGE_R_NP -1 4.5 7 n_opportunities,1338.0,1338.0,True
+baseline P1 RIDGE_R_NP -1 4.5 7 n_episodes,4.0,4.0,True
+baseline P1 RIDGE_R_NP -1 4.5 7 n_detected,2.0,2.0,True
+baseline P1 RIDGE_R_NP -1 4.5 7 n_messages,17.0,17.0,True
+baseline P1 RIDGE_R_NP -1 4.5 7 n_false,10.0,10.0,True
+coverage P1 RIDGE_R_NP -1 4.5 7 1,0.5,0.5,True
+coverage P1 RIDGE_R_NP -1 4.5 7 3,0.5,0.5,True
+coverage P1 RIDGE_R_NP -1 4.5 7 7,0.0,0.0,True
+lead P1 RIDGE_R_NP -1 4.5 7,5.0,5.0,True
+baseline P1 RIDGE_R_U -1 4.5 7 n_opportunities,1338.0,1338.0,True
+baseline P1 RIDGE_R_U -1 4.5 7 n_episodes,4.0,4.0,True
+baseline P1 RIDGE_R_U -1 4.5 7 n_detected,3.0,3.0,True
+baseline P1 RIDGE_R_U -1 4.5 7 n_messages,16.0,16.0,True
+baseline P1 RIDGE_R_U -1 4.5 7 n_false,9.0,9.0,True
+coverage P1 RIDGE_R_U -1 4.5 7 1,0.75,0.75,True
+coverage P1 RIDGE_R_U -1 4.5 7 3,0.75,0.75,True
+coverage P1 RIDGE_R_U -1 4.5 7 7,0.0,0.0,True
+lead P1 RIDGE_R_U -1 4.5 7,3.0,3.0,True
+baseline P1 B_MAX_PERS -1 4.5 7 n_opportunities,1338.0,1338.0,True
+baseline P1 B_MAX_PERS -1 4.5 7 n_episodes,4.0,4.0,True
+baseline P1 B_MAX_PERS -1 4.5 7 n_detected,0.0,0.0,True
+baseline P1 B_MAX_PERS -1 4.5 7 n_messages,0.0,0.0,True
+baseline P1 B_MAX_PERS -1 4.5 7 n_false,0.0,0.0,True
+coverage P1 B_MAX_PERS -1 4.5 7 1,0.0,0.0,True
+coverage P1 B_MAX_PERS -1 4.5 7 3,0.0,0.0,True
+coverage P1 B_MAX_PERS -1 4.5 7 7,0.0,0.0,True
+baseline P1 B_MAX_CLIM -1 4.5 7 n_opportunities,1338.0,1338.0,True
+baseline P1 B_MAX_CLIM -1 4.5 7 n_episodes,4.0,4.0,True
+baseline P1 B_MAX_CLIM -1 4.5 7 n_detected,0.0,0.0,True
+baseline P1 B_MAX_CLIM -1 4.5 7 n_messages,0.0,0.0,True
+baseline P1 B_MAX_CLIM -1 4.5 7 n_false,0.0,0.0,True
+coverage P1 B_MAX_CLIM -1 4.5 7 1,0.0,0.0,True
+coverage P1 B_MAX_CLIM -1 4.5 7 3,0.0,0.0,True
+coverage P1 B_MAX_CLIM -1 4.5 7 7,0.0,0.0,True
+baseline P1 TF25_U -1 4.5 7 n_opportunities,1338.0,1338.0,True
+baseline P1 TF25_U -1 4.5 7 n_episodes,4.0,4.0,True
+baseline P1 TF25_U -1 4.5 7 n_detected,0.0,0.0,True
+baseline P1 TF25_U -1 4.5 7 n_messages,2.0,2.0,True
+baseline P1 TF25_U -1 4.5 7 n_false,2.0,2.0,True
+coverage P1 TF25_U -1 4.5 7 1,0.0,0.0,True
+coverage P1 TF25_U -1 4.5 7 3,0.0,0.0,True
+coverage P1 TF25_U -1 4.5 7 7,0.0,0.0,True
+baseline P1 TF25_XREG -1 4.5 7 n_opportunities,1338.0,1338.0,True
+baseline P1 TF25_XREG -1 4.5 7 n_episodes,4.0,4.0,True
+baseline P1 TF25_XREG -1 4.5 7 n_detected,1.0,1.0,True
+baseline P1 TF25_XREG -1 4.5 7 n_messages,2.0,2.0,True
+baseline P1 TF25_XREG -1 4.5 7 n_false,0.0,0.0,True
+coverage P1 TF25_XREG -1 4.5 7 1,0.25,0.25,True
+coverage P1 TF25_XREG -1 4.5 7 3,0.0,0.0,True
+coverage P1 TF25_XREG -1 4.5 7 7,0.0,0.0,True
+lead P1 TF25_XREG -1 4.5 7,2.0,2.0,True
+baseline P1 TF30_U -1 4.5 7 n_opportunities,1338.0,1338.0,True
+baseline P1 TF30_U -1 4.5 7 n_episodes,4.0,4.0,True
+baseline P1 TF30_U -1 4.5 7 n_detected,1.0,1.0,True
+baseline P1 TF30_U -1 4.5 7 n_messages,3.0,3.0,True
+baseline P1 TF30_U -1 4.5 7 n_false,2.0,2.0,True
+coverage P1 TF30_U -1 4.5 7 1,0.25,0.25,True
+coverage P1 TF30_U -1 4.5 7 3,0.25,0.25,True
+coverage P1 TF30_U -1 4.5 7 7,0.0,0.0,True
+lead P1 TF30_U -1 4.5 7,3.0,3.0,True
+baseline P1 TF30_P34_PAST -1 4.5 7 n_opportunities,1338.0,1338.0,True
+baseline P1 TF30_P34_PAST -1 4.5 7 n_episodes,4.0,4.0,True
+baseline P1 TF30_P34_PAST -1 4.5 7 n_detected,1.0,1.0,True
+baseline P1 TF30_P34_PAST -1 4.5 7 n_messages,2.0,2.0,True
+baseline P1 TF30_P34_PAST -1 4.5 7 n_false,1.0,1.0,True
+coverage P1 TF30_P34_PAST -1 4.5 7 1,0.25,0.25,True
+coverage P1 TF30_P34_PAST -1 4.5 7 3,0.25,0.25,True
+coverage P1 TF30_P34_PAST -1 4.5 7 7,0.0,0.0,True
+lead P1 TF30_P34_PAST -1 4.5 7,3.0,3.0,True
+baseline P1 LSTM_F4F2_A_CLIM 11 4.5 15 n_opportunities,1338.0,1338.0,True
+baseline P1 LSTM_F4F2_A_CLIM 11 4.5 15 n_episodes,3.0,3.0,True
+baseline P1 LSTM_F4F2_A_CLIM 11 4.5 15 n_detected,3.0,3.0,True
+baseline P1 LSTM_F4F2_A_CLIM 11 4.5 15 n_messages,51.0,51.0,True
+baseline P1 LSTM_F4F2_A_CLIM 11 4.5 15 n_false,28.0,28.0,True
+coverage P1 LSTM_F4F2_A_CLIM 11 4.5 15 1,1.0,1.0,True
+coverage P1 LSTM_F4F2_A_CLIM 11 4.5 15 3,0.6666666666666666,0.6666666666666666,True
+coverage P1 LSTM_F4F2_A_CLIM 11 4.5 15 7,0.6666666666666666,0.6666666666666666,True
+coverage P1 LSTM_F4F2_A_CLIM 11 4.5 15 15,0.0,0.0,True
+lead P1 LSTM_F4F2_A_CLIM 11 4.5 15,9.0,9.0,True
+baseline P1 LSTM_F4F2_A 11 4.5 15 n_opportunities,1338.0,1338.0,True
+baseline P1 LSTM_F4F2_A 11 4.5 15 n_episodes,3.0,3.0,True
+baseline P1 LSTM_F4F2_A 11 4.5 15 n_detected,3.0,3.0,True
+baseline P1 LSTM_F4F2_A 11 4.5 15 n_messages,50.0,50.0,True
+baseline P1 LSTM_F4F2_A 11 4.5 15 n_false,27.0,27.0,True
+coverage P1 LSTM_F4F2_A 11 4.5 15 1,1.0,1.0,True
+coverage P1 LSTM_F4F2_A 11 4.5 15 3,0.6666666666666666,0.6666666666666666,True
+coverage P1 LSTM_F4F2_A 11 4.5 15 7,0.6666666666666666,0.6666666666666666,True
+coverage P1 LSTM_F4F2_A 11 4.5 15 15,0.0,0.0,True
+lead P1 LSTM_F4F2_A 11 4.5 15,9.0,9.0,True
+baseline P1 LSTM_F4F2_A_CLIM 22 4.5 15 n_opportunities,1338.0,1338.0,True
+baseline P1 LSTM_F4F2_A_CLIM 22 4.5 15 n_episodes,3.0,3.0,True
+baseline P1 LSTM_F4F2_A_CLIM 22 4.5 15 n_detected,3.0,3.0,True
+baseline P1 LSTM_F4F2_A_CLIM 22 4.5 15 n_messages,48.0,48.0,True
+baseline P1 LSTM_F4F2_A_CLIM 22 4.5 15 n_false,22.0,22.0,True
+coverage P1 LSTM_F4F2_A_CLIM 22 4.5 15 1,1.0,1.0,True
+coverage P1 LSTM_F4F2_A_CLIM 22 4.5 15 3,0.6666666666666666,0.6666666666666666,True
+coverage P1 LSTM_F4F2_A_CLIM 22 4.5 15 7,0.6666666666666666,0.6666666666666666,True
+coverage P1 LSTM_F4F2_A_CLIM 22 4.5 15 15,0.0,0.0,True
+lead P1 LSTM_F4F2_A_CLIM 22 4.5 15,9.0,9.0,True
+baseline P1 LSTM_F4F2_A 22 4.5 15 n_opportunities,1338.0,1338.0,True
+baseline P1 LSTM_F4F2_A 22 4.5 15 n_episodes,3.0,3.0,True
+baseline P1 LSTM_F4F2_A 22 4.5 15 n_detected,3.0,3.0,True
+baseline P1 LSTM_F4F2_A 22 4.5 15 n_messages,42.0,42.0,True
+baseline P1 LSTM_F4F2_A 22 4.5 15 n_false,20.0,20.0,True
+coverage P1 LSTM_F4F2_A 22 4.5 15 1,1.0,1.0,True
+coverage P1 LSTM_F4F2_A 22 4.5 15 3,0.6666666666666666,0.6666666666666666,True
+coverage P1 LSTM_F4F2_A 22 4.5 15 7,0.3333333333333333,0.3333333333333333,True
+coverage P1 LSTM_F4F2_A 22 4.5 15 15,0.0,0.0,True
+lead P1 LSTM_F4F2_A 22 4.5 15,6.0,6.0,True
+baseline P1 LSTM_F4F2_A_CLIM 33 4.5 15 n_opportunities,1338.0,1338.0,True
+baseline P1 LSTM_F4F2_A_CLIM 33 4.5 15 n_episodes,3.0,3.0,True
+baseline P1 LSTM_F4F2_A_CLIM 33 4.5 15 n_detected,3.0,3.0,True
+baseline P1 LSTM_F4F2_A_CLIM 33 4.5 15 n_messages,46.0,46.0,True
+baseline P1 LSTM_F4F2_A_CLIM 33 4.5 15 n_false,26.0,26.0,True
+coverage P1 LSTM_F4F2_A_CLIM 33 4.5 15 1,1.0,1.0,True
+coverage P1 LSTM_F4F2_A_CLIM 33 4.5 15 3,0.6666666666666666,0.6666666666666666,True
+coverage P1 LSTM_F4F2_A_CLIM 33 4.5 15 7,0.6666666666666666,0.6666666666666666,True
+coverage P1 LSTM_F4F2_A_CLIM 33 4.5 15 15,0.0,0.0,True
+lead P1 LSTM_F4F2_A_CLIM 33 4.5 15,7.0,7.0,True
+baseline P1 LSTM_F4F2_A 33 4.5 15 n_opportunities,1338.0,1338.0,True
+baseline P1 LSTM_F4F2_A 33 4.5 15 n_episodes,3.0,3.0,True
+baseline P1 LSTM_F4F2_A 33 4.5 15 n_detected,2.0,2.0,True
+baseline P1 LSTM_F4F2_A 33 4.5 15 n_messages,46.0,46.0,True
+baseline P1 LSTM_F4F2_A 33 4.5 15 n_false,27.0,27.0,True
+coverage P1 LSTM_F4F2_A 33 4.5 15 1,0.6666666666666666,0.6666666666666666,True
+coverage P1 LSTM_F4F2_A 33 4.5 15 3,0.6666666666666666,0.6666666666666666,True
+coverage P1 LSTM_F4F2_A 33 4.5 15 7,0.6666666666666666,0.6666666666666666,True
+coverage P1 LSTM_F4F2_A 33 4.5 15 15,0.0,0.0,True
+lead P1 LSTM_F4F2_A 33 4.5 15,10.0,10.0,True
+baseline P1 RIDGE_R_NP -1 4.5 15 n_opportunities,1338.0,1338.0,True
+baseline P1 RIDGE_R_NP -1 4.5 15 n_episodes,3.0,3.0,True
+baseline P1 RIDGE_R_NP -1 4.5 15 n_detected,2.0,2.0,True
+baseline P1 RIDGE_R_NP -1 4.5 15 n_messages,52.0,52.0,True
+baseline P1 RIDGE_R_NP -1 4.5 15 n_false,31.0,31.0,True
+coverage P1 RIDGE_R_NP -1 4.5 15 1,0.6666666666666666,0.6666666666666666,True
+coverage P1 RIDGE_R_NP -1 4.5 15 3,0.6666666666666666,0.6666666666666666,True
+coverage P1 RIDGE_R_NP -1 4.5 15 7,0.3333333333333333,0.3333333333333333,True
+coverage P1 RIDGE_R_NP -1 4.5 15 15,0.0,0.0,True
+lead P1 RIDGE_R_NP -1 4.5 15,9.5,9.5,True
+baseline P1 RIDGE_R_U -1 4.5 15 n_opportunities,1338.0,1338.0,True
+baseline P1 RIDGE_R_U -1 4.5 15 n_episodes,3.0,3.0,True
+baseline P1 RIDGE_R_U -1 4.5 15 n_detected,2.0,2.0,True
+baseline P1 RIDGE_R_U -1 4.5 15 n_messages,51.0,51.0,True
+baseline P1 RIDGE_R_U -1 4.5 15 n_false,31.0,31.0,True
+coverage P1 RIDGE_R_U -1 4.5 15 1,0.6666666666666666,0.6666666666666666,True
+coverage P1 RIDGE_R_U -1 4.5 15 3,0.6666666666666666,0.6666666666666666,True
+coverage P1 RIDGE_R_U -1 4.5 15 7,0.3333333333333333,0.3333333333333333,True
+coverage P1 RIDGE_R_U -1 4.5 15 15,0.0,0.0,True
+lead P1 RIDGE_R_U -1 4.5 15,9.0,9.0,True
+baseline P1 B_MAX_PERS -1 4.5 15 n_opportunities,1338.0,1338.0,True
+baseline P1 B_MAX_PERS -1 4.5 15 n_episodes,3.0,3.0,True
+baseline P1 B_MAX_PERS -1 4.5 15 n_detected,0.0,0.0,True
+baseline P1 B_MAX_PERS -1 4.5 15 n_messages,0.0,0.0,True
+baseline P1 B_MAX_PERS -1 4.5 15 n_false,0.0,0.0,True
+coverage P1 B_MAX_PERS -1 4.5 15 1,0.0,0.0,True
+coverage P1 B_MAX_PERS -1 4.5 15 3,0.0,0.0,True
+coverage P1 B_MAX_PERS -1 4.5 15 7,0.0,0.0,True
+coverage P1 B_MAX_PERS -1 4.5 15 15,0.0,0.0,True
+baseline P1 B_MAX_CLIM -1 4.5 15 n_opportunities,1338.0,1338.0,True
+baseline P1 B_MAX_CLIM -1 4.5 15 n_episodes,3.0,3.0,True
+baseline P1 B_MAX_CLIM -1 4.5 15 n_detected,3.0,3.0,True
+baseline P1 B_MAX_CLIM -1 4.5 15 n_messages,186.0,186.0,True
+baseline P1 B_MAX_CLIM -1 4.5 15 n_false,139.0,139.0,True
+coverage P1 B_MAX_CLIM -1 4.5 15 1,1.0,1.0,True
+coverage P1 B_MAX_CLIM -1 4.5 15 3,1.0,1.0,True
+coverage P1 B_MAX_CLIM -1 4.5 15 7,1.0,1.0,True
+coverage P1 B_MAX_CLIM -1 4.5 15 15,1.0,1.0,True
+lead P1 B_MAX_CLIM -1 4.5 15,15.0,15.0,True
+baseline P1 TF25_U -1 4.5 15 n_opportunities,1338.0,1338.0,True
+baseline P1 TF25_U -1 4.5 15 n_episodes,3.0,3.0,True
+baseline P1 TF25_U -1 4.5 15 n_detected,0.0,0.0,True
+baseline P1 TF25_U -1 4.5 15 n_messages,2.0,2.0,True
+baseline P1 TF25_U -1 4.5 15 n_false,2.0,2.0,True
+coverage P1 TF25_U -1 4.5 15 1,0.0,0.0,True
+coverage P1 TF25_U -1 4.5 15 3,0.0,0.0,True
+coverage P1 TF25_U -1 4.5 15 7,0.0,0.0,True
+coverage P1 TF25_U -1 4.5 15 15,0.0,0.0,True
+baseline P1 TF25_XREG -1 4.5 15 n_opportunities,1338.0,1338.0,True
+baseline P1 TF25_XREG -1 4.5 15 n_episodes,3.0,3.0,True
+baseline P1 TF25_XREG -1 4.5 15 n_detected,0.0,0.0,True
+baseline P1 TF25_XREG -1 4.5 15 n_messages,2.0,2.0,True
+baseline P1 TF25_XREG -1 4.5 15 n_false,0.0,0.0,True
+coverage P1 TF25_XREG -1 4.5 15 1,0.0,0.0,True
+coverage P1 TF25_XREG -1 4.5 15 3,0.0,0.0,True
+coverage P1 TF25_XREG -1 4.5 15 7,0.0,0.0,True
+coverage P1 TF25_XREG -1 4.5 15 15,0.0,0.0,True
+baseline P1 TF30_U -1 4.5 15 n_opportunities,1338.0,1338.0,True
+baseline P1 TF30_U -1 4.5 15 n_episodes,3.0,3.0,True
+baseline P1 TF30_U -1 4.5 15 n_detected,0.0,0.0,True
+baseline P1 TF30_U -1 4.5 15 n_messages,3.0,3.0,True
+baseline P1 TF30_U -1 4.5 15 n_false,2.0,2.0,True
+coverage P1 TF30_U -1 4.5 15 1,0.0,0.0,True
+coverage P1 TF30_U -1 4.5 15 3,0.0,0.0,True
+coverage P1 TF30_U -1 4.5 15 7,0.0,0.0,True
+coverage P1 TF30_U -1 4.5 15 15,0.0,0.0,True
+baseline P1 TF30_P34_PAST -1 4.5 15 n_opportunities,1338.0,1338.0,True
+baseline P1 TF30_P34_PAST -1 4.5 15 n_episodes,3.0,3.0,True
+baseline P1 TF30_P34_PAST -1 4.5 15 n_detected,0.0,0.0,True
+baseline P1 TF30_P34_PAST -1 4.5 15 n_messages,2.0,2.0,True
+baseline P1 TF30_P34_PAST -1 4.5 15 n_false,1.0,1.0,True
+coverage P1 TF30_P34_PAST -1 4.5 15 1,0.0,0.0,True
+coverage P1 TF30_P34_PAST -1 4.5 15 3,0.0,0.0,True
+coverage P1 TF30_P34_PAST -1 4.5 15 7,0.0,0.0,True
+coverage P1 TF30_P34_PAST -1 4.5 15 15,0.0,0.0,True
+baseline P1 LSTM_F4F2_A_CLIM 11 5.0 1 n_opportunities,1357.0,1357.0,True
+baseline P1 LSTM_F4F2_A_CLIM 11 5.0 1 n_episodes,2.0,2.0,True
+baseline P1 LSTM_F4F2_A_CLIM 11 5.0 1 n_detected,2.0,2.0,True
+baseline P1 LSTM_F4F2_A_CLIM 11 5.0 1 n_messages,6.0,6.0,True
+baseline P1 LSTM_F4F2_A_CLIM 11 5.0 1 n_false,4.0,4.0,True
+coverage P1 LSTM_F4F2_A_CLIM 11 5.0 1 1,1.0,1.0,True
+lead P1 LSTM_F4F2_A_CLIM 11 5.0 1,1.0,1.0,True
+baseline P1 LSTM_F4F2_A 11 5.0 1 n_opportunities,1357.0,1357.0,True
+baseline P1 LSTM_F4F2_A 11 5.0 1 n_episodes,2.0,2.0,True
+baseline P1 LSTM_F4F2_A 11 5.0 1 n_detected,2.0,2.0,True
+baseline P1 LSTM_F4F2_A 11 5.0 1 n_messages,6.0,6.0,True
+baseline P1 LSTM_F4F2_A 11 5.0 1 n_false,4.0,4.0,True
+coverage P1 LSTM_F4F2_A 11 5.0 1 1,1.0,1.0,True
+lead P1 LSTM_F4F2_A 11 5.0 1,1.0,1.0,True
+baseline P1 LSTM_F4F2_A_CLIM 22 5.0 1 n_opportunities,1357.0,1357.0,True
+baseline P1 LSTM_F4F2_A_CLIM 22 5.0 1 n_episodes,2.0,2.0,True
+baseline P1 LSTM_F4F2_A_CLIM 22 5.0 1 n_detected,2.0,2.0,True
+baseline P1 LSTM_F4F2_A_CLIM 22 5.0 1 n_messages,8.0,8.0,True
+baseline P1 LSTM_F4F2_A_CLIM 22 5.0 1 n_false,6.0,6.0,True
+coverage P1 LSTM_F4F2_A_CLIM 22 5.0 1 1,1.0,1.0,True
+lead P1 LSTM_F4F2_A_CLIM 22 5.0 1,1.0,1.0,True
+baseline P1 LSTM_F4F2_A 22 5.0 1 n_opportunities,1357.0,1357.0,True
+baseline P1 LSTM_F4F2_A 22 5.0 1 n_episodes,2.0,2.0,True
+baseline P1 LSTM_F4F2_A 22 5.0 1 n_detected,2.0,2.0,True
+baseline P1 LSTM_F4F2_A 22 5.0 1 n_messages,8.0,8.0,True
+baseline P1 LSTM_F4F2_A 22 5.0 1 n_false,6.0,6.0,True
+coverage P1 LSTM_F4F2_A 22 5.0 1 1,1.0,1.0,True
+lead P1 LSTM_F4F2_A 22 5.0 1,1.0,1.0,True
+baseline P1 LSTM_F4F2_A_CLIM 33 5.0 1 n_opportunities,1357.0,1357.0,True
+baseline P1 LSTM_F4F2_A_CLIM 33 5.0 1 n_episodes,2.0,2.0,True
+baseline P1 LSTM_F4F2_A_CLIM 33 5.0 1 n_detected,2.0,2.0,True
+baseline P1 LSTM_F4F2_A_CLIM 33 5.0 1 n_messages,5.0,5.0,True
+baseline P1 LSTM_F4F2_A_CLIM 33 5.0 1 n_false,3.0,3.0,True
+coverage P1 LSTM_F4F2_A_CLIM 33 5.0 1 1,1.0,1.0,True
+lead P1 LSTM_F4F2_A_CLIM 33 5.0 1,1.0,1.0,True
+baseline P1 LSTM_F4F2_A 33 5.0 1 n_opportunities,1357.0,1357.0,True
+baseline P1 LSTM_F4F2_A 33 5.0 1 n_episodes,2.0,2.0,True
+baseline P1 LSTM_F4F2_A 33 5.0 1 n_detected,2.0,2.0,True
+baseline P1 LSTM_F4F2_A 33 5.0 1 n_messages,5.0,5.0,True
+baseline P1 LSTM_F4F2_A 33 5.0 1 n_false,3.0,3.0,True
+coverage P1 LSTM_F4F2_A 33 5.0 1 1,1.0,1.0,True
+lead P1 LSTM_F4F2_A 33 5.0 1,1.0,1.0,True
+baseline P1 RIDGE_R_NP -1 5.0 1 n_opportunities,1357.0,1357.0,True
+baseline P1 RIDGE_R_NP -1 5.0 1 n_episodes,2.0,2.0,True
+baseline P1 RIDGE_R_NP -1 5.0 1 n_detected,1.0,1.0,True
+baseline P1 RIDGE_R_NP -1 5.0 1 n_messages,1.0,1.0,True
+baseline P1 RIDGE_R_NP -1 5.0 1 n_false,0.0,0.0,True
+coverage P1 RIDGE_R_NP -1 5.0 1 1,0.5,0.5,True
+lead P1 RIDGE_R_NP -1 5.0 1,1.0,1.0,True
+baseline P1 RIDGE_R_U -1 5.0 1 n_opportunities,1357.0,1357.0,True
+baseline P1 RIDGE_R_U -1 5.0 1 n_episodes,2.0,2.0,True
+baseline P1 RIDGE_R_U -1 5.0 1 n_detected,0.0,0.0,True
+baseline P1 RIDGE_R_U -1 5.0 1 n_messages,0.0,0.0,True
+baseline P1 RIDGE_R_U -1 5.0 1 n_false,0.0,0.0,True
+coverage P1 RIDGE_R_U -1 5.0 1 1,0.0,0.0,True
+baseline P1 B_MAX_PERS -1 5.0 1 n_opportunities,1357.0,1357.0,True
+baseline P1 B_MAX_PERS -1 5.0 1 n_episodes,2.0,2.0,True
+baseline P1 B_MAX_PERS -1 5.0 1 n_detected,0.0,0.0,True
+baseline P1 B_MAX_PERS -1 5.0 1 n_messages,0.0,0.0,True
+baseline P1 B_MAX_PERS -1 5.0 1 n_false,0.0,0.0,True
+coverage P1 B_MAX_PERS -1 5.0 1 1,0.0,0.0,True
+baseline P1 B_MAX_CLIM -1 5.0 1 n_opportunities,1357.0,1357.0,True
+baseline P1 B_MAX_CLIM -1 5.0 1 n_episodes,2.0,2.0,True
+baseline P1 B_MAX_CLIM -1 5.0 1 n_detected,0.0,0.0,True
+baseline P1 B_MAX_CLIM -1 5.0 1 n_messages,0.0,0.0,True
+baseline P1 B_MAX_CLIM -1 5.0 1 n_false,0.0,0.0,True
+coverage P1 B_MAX_CLIM -1 5.0 1 1,0.0,0.0,True
+baseline P1 TF25_U -1 5.0 1 n_opportunities,1357.0,1357.0,True
+baseline P1 TF25_U -1 5.0 1 n_episodes,2.0,2.0,True
+baseline P1 TF25_U -1 5.0 1 n_detected,0.0,0.0,True
+baseline P1 TF25_U -1 5.0 1 n_messages,0.0,0.0,True
+baseline P1 TF25_U -1 5.0 1 n_false,0.0,0.0,True
+coverage P1 TF25_U -1 5.0 1 1,0.0,0.0,True
+baseline P1 TF25_XREG -1 5.0 1 n_opportunities,1357.0,1357.0,True
+baseline P1 TF25_XREG -1 5.0 1 n_episodes,2.0,2.0,True
+baseline P1 TF25_XREG -1 5.0 1 n_detected,1.0,1.0,True
+baseline P1 TF25_XREG -1 5.0 1 n_messages,2.0,2.0,True
+baseline P1 TF25_XREG -1 5.0 1 n_false,1.0,1.0,True
+coverage P1 TF25_XREG -1 5.0 1 1,0.5,0.5,True
+lead P1 TF25_XREG -1 5.0 1,1.0,1.0,True
+baseline P1 TF30_U -1 5.0 1 n_opportunities,1357.0,1357.0,True
+baseline P1 TF30_U -1 5.0 1 n_episodes,2.0,2.0,True
+baseline P1 TF30_U -1 5.0 1 n_detected,0.0,0.0,True
+baseline P1 TF30_U -1 5.0 1 n_messages,0.0,0.0,True
+baseline P1 TF30_U -1 5.0 1 n_false,0.0,0.0,True
+coverage P1 TF30_U -1 5.0 1 1,0.0,0.0,True
+baseline P1 TF30_P34_PAST -1 5.0 1 n_opportunities,1357.0,1357.0,True
+baseline P1 TF30_P34_PAST -1 5.0 1 n_episodes,2.0,2.0,True
+baseline P1 TF30_P34_PAST -1 5.0 1 n_detected,0.0,0.0,True
+baseline P1 TF30_P34_PAST -1 5.0 1 n_messages,0.0,0.0,True
+baseline P1 TF30_P34_PAST -1 5.0 1 n_false,0.0,0.0,True
+coverage P1 TF30_P34_PAST -1 5.0 1 1,0.0,0.0,True
+baseline P1 LSTM_F4F2_A_CLIM 11 5.0 3 n_opportunities,1357.0,1357.0,True
+baseline P1 LSTM_F4F2_A_CLIM 11 5.0 3 n_episodes,2.0,2.0,True
+baseline P1 LSTM_F4F2_A_CLIM 11 5.0 3 n_detected,2.0,2.0,True
+baseline P1 LSTM_F4F2_A_CLIM 11 5.0 3 n_messages,12.0,12.0,True
+baseline P1 LSTM_F4F2_A_CLIM 11 5.0 3 n_false,6.0,6.0,True
+coverage P1 LSTM_F4F2_A_CLIM 11 5.0 3 1,1.0,1.0,True
+coverage P1 LSTM_F4F2_A_CLIM 11 5.0 3 3,1.0,1.0,True
+lead P1 LSTM_F4F2_A_CLIM 11 5.0 3,3.0,3.0,True
+baseline P1 LSTM_F4F2_A 11 5.0 3 n_opportunities,1357.0,1357.0,True
+baseline P1 LSTM_F4F2_A 11 5.0 3 n_episodes,2.0,2.0,True
+baseline P1 LSTM_F4F2_A 11 5.0 3 n_detected,2.0,2.0,True
+baseline P1 LSTM_F4F2_A 11 5.0 3 n_messages,12.0,12.0,True
+baseline P1 LSTM_F4F2_A 11 5.0 3 n_false,6.0,6.0,True
+coverage P1 LSTM_F4F2_A 11 5.0 3 1,1.0,1.0,True
+coverage P1 LSTM_F4F2_A 11 5.0 3 3,1.0,1.0,True
+lead P1 LSTM_F4F2_A 11 5.0 3,3.0,3.0,True
+baseline P1 LSTM_F4F2_A_CLIM 22 5.0 3 n_opportunities,1357.0,1357.0,True
+baseline P1 LSTM_F4F2_A_CLIM 22 5.0 3 n_episodes,2.0,2.0,True
+baseline P1 LSTM_F4F2_A_CLIM 22 5.0 3 n_detected,2.0,2.0,True
+baseline P1 LSTM_F4F2_A_CLIM 22 5.0 3 n_messages,12.0,12.0,True
+baseline P1 LSTM_F4F2_A_CLIM 22 5.0 3 n_false,6.0,6.0,True
+coverage P1 LSTM_F4F2_A_CLIM 22 5.0 3 1,1.0,1.0,True
+coverage P1 LSTM_F4F2_A_CLIM 22 5.0 3 3,1.0,1.0,True
+lead P1 LSTM_F4F2_A_CLIM 22 5.0 3,3.0,3.0,True
+baseline P1 LSTM_F4F2_A 22 5.0 3 n_opportunities,1357.0,1357.0,True
+baseline P1 LSTM_F4F2_A 22 5.0 3 n_episodes,2.0,2.0,True
+baseline P1 LSTM_F4F2_A 22 5.0 3 n_detected,2.0,2.0,True
+baseline P1 LSTM_F4F2_A 22 5.0 3 n_messages,13.0,13.0,True
+baseline P1 LSTM_F4F2_A 22 5.0 3 n_false,7.0,7.0,True
+coverage P1 LSTM_F4F2_A 22 5.0 3 1,1.0,1.0,True
+coverage P1 LSTM_F4F2_A 22 5.0 3 3,1.0,1.0,True
+lead P1 LSTM_F4F2_A 22 5.0 3,3.0,3.0,True
+baseline P1 LSTM_F4F2_A_CLIM 33 5.0 3 n_opportunities,1357.0,1357.0,True
+baseline P1 LSTM_F4F2_A_CLIM 33 5.0 3 n_episodes,2.0,2.0,True
+baseline P1 LSTM_F4F2_A_CLIM 33 5.0 3 n_detected,2.0,2.0,True
+baseline P1 LSTM_F4F2_A_CLIM 33 5.0 3 n_messages,11.0,11.0,True
+baseline P1 LSTM_F4F2_A_CLIM 33 5.0 3 n_false,5.0,5.0,True
+coverage P1 LSTM_F4F2_A_CLIM 33 5.0 3 1,1.0,1.0,True
+coverage P1 LSTM_F4F2_A_CLIM 33 5.0 3 3,1.0,1.0,True
+lead P1 LSTM_F4F2_A_CLIM 33 5.0 3,3.0,3.0,True
+baseline P1 LSTM_F4F2_A 33 5.0 3 n_opportunities,1357.0,1357.0,True
+baseline P1 LSTM_F4F2_A 33 5.0 3 n_episodes,2.0,2.0,True
+baseline P1 LSTM_F4F2_A 33 5.0 3 n_detected,2.0,2.0,True
+baseline P1 LSTM_F4F2_A 33 5.0 3 n_messages,11.0,11.0,True
+baseline P1 LSTM_F4F2_A 33 5.0 3 n_false,5.0,5.0,True
+coverage P1 LSTM_F4F2_A 33 5.0 3 1,1.0,1.0,True
+coverage P1 LSTM_F4F2_A 33 5.0 3 3,1.0,1.0,True
+lead P1 LSTM_F4F2_A 33 5.0 3,3.0,3.0,True
+baseline P1 RIDGE_R_NP -1 5.0 3 n_opportunities,1357.0,1357.0,True
+baseline P1 RIDGE_R_NP -1 5.0 3 n_episodes,2.0,2.0,True
+baseline P1 RIDGE_R_NP -1 5.0 3 n_detected,2.0,2.0,True
+baseline P1 RIDGE_R_NP -1 5.0 3 n_messages,7.0,7.0,True
+baseline P1 RIDGE_R_NP -1 5.0 3 n_false,2.0,2.0,True
+coverage P1 RIDGE_R_NP -1 5.0 3 1,1.0,1.0,True
+coverage P1 RIDGE_R_NP -1 5.0 3 3,0.5,0.5,True
+lead P1 RIDGE_R_NP -1 5.0 3,2.5,2.5,True
+baseline P1 RIDGE_R_U -1 5.0 3 n_opportunities,1357.0,1357.0,True
+baseline P1 RIDGE_R_U -1 5.0 3 n_episodes,2.0,2.0,True
+baseline P1 RIDGE_R_U -1 5.0 3 n_detected,0.0,0.0,True
+baseline P1 RIDGE_R_U -1 5.0 3 n_messages,0.0,0.0,True
+baseline P1 RIDGE_R_U -1 5.0 3 n_false,0.0,0.0,True
+coverage P1 RIDGE_R_U -1 5.0 3 1,0.0,0.0,True
+coverage P1 RIDGE_R_U -1 5.0 3 3,0.0,0.0,True
+baseline P1 B_MAX_PERS -1 5.0 3 n_opportunities,1357.0,1357.0,True
+baseline P1 B_MAX_PERS -1 5.0 3 n_episodes,2.0,2.0,True
+baseline P1 B_MAX_PERS -1 5.0 3 n_detected,0.0,0.0,True
+baseline P1 B_MAX_PERS -1 5.0 3 n_messages,0.0,0.0,True
+baseline P1 B_MAX_PERS -1 5.0 3 n_false,0.0,0.0,True
+coverage P1 B_MAX_PERS -1 5.0 3 1,0.0,0.0,True
+coverage P1 B_MAX_PERS -1 5.0 3 3,0.0,0.0,True
+baseline P1 B_MAX_CLIM -1 5.0 3 n_opportunities,1357.0,1357.0,True
+baseline P1 B_MAX_CLIM -1 5.0 3 n_episodes,2.0,2.0,True
+baseline P1 B_MAX_CLIM -1 5.0 3 n_detected,0.0,0.0,True
+baseline P1 B_MAX_CLIM -1 5.0 3 n_messages,0.0,0.0,True
+baseline P1 B_MAX_CLIM -1 5.0 3 n_false,0.0,0.0,True
+coverage P1 B_MAX_CLIM -1 5.0 3 1,0.0,0.0,True
+coverage P1 B_MAX_CLIM -1 5.0 3 3,0.0,0.0,True
+baseline P1 TF25_U -1 5.0 3 n_opportunities,1357.0,1357.0,True
+baseline P1 TF25_U -1 5.0 3 n_episodes,2.0,2.0,True
+baseline P1 TF25_U -1 5.0 3 n_detected,0.0,0.0,True
+baseline P1 TF25_U -1 5.0 3 n_messages,0.0,0.0,True
+baseline P1 TF25_U -1 5.0 3 n_false,0.0,0.0,True
+coverage P1 TF25_U -1 5.0 3 1,0.0,0.0,True
+coverage P1 TF25_U -1 5.0 3 3,0.0,0.0,True
+baseline P1 TF25_XREG -1 5.0 3 n_opportunities,1357.0,1357.0,True
+baseline P1 TF25_XREG -1 5.0 3 n_episodes,2.0,2.0,True
+baseline P1 TF25_XREG -1 5.0 3 n_detected,1.0,1.0,True
+baseline P1 TF25_XREG -1 5.0 3 n_messages,2.0,2.0,True
+baseline P1 TF25_XREG -1 5.0 3 n_false,0.0,0.0,True
+coverage P1 TF25_XREG -1 5.0 3 1,0.5,0.5,True
+coverage P1 TF25_XREG -1 5.0 3 3,0.0,0.0,True
+lead P1 TF25_XREG -1 5.0 3,2.0,2.0,True
+baseline P1 TF30_U -1 5.0 3 n_opportunities,1357.0,1357.0,True
+baseline P1 TF30_U -1 5.0 3 n_episodes,2.0,2.0,True
+baseline P1 TF30_U -1 5.0 3 n_detected,0.0,0.0,True
+baseline P1 TF30_U -1 5.0 3 n_messages,0.0,0.0,True
+baseline P1 TF30_U -1 5.0 3 n_false,0.0,0.0,True
+coverage P1 TF30_U -1 5.0 3 1,0.0,0.0,True
+coverage P1 TF30_U -1 5.0 3 3,0.0,0.0,True
+baseline P1 TF30_P34_PAST -1 5.0 3 n_opportunities,1357.0,1357.0,True
+baseline P1 TF30_P34_PAST -1 5.0 3 n_episodes,2.0,2.0,True
+baseline P1 TF30_P34_PAST -1 5.0 3 n_detected,0.0,0.0,True
+baseline P1 TF30_P34_PAST -1 5.0 3 n_messages,0.0,0.0,True
+baseline P1 TF30_P34_PAST -1 5.0 3 n_false,0.0,0.0,True
+coverage P1 TF30_P34_PAST -1 5.0 3 1,0.0,0.0,True
+coverage P1 TF30_P34_PAST -1 5.0 3 3,0.0,0.0,True
+baseline P1 LSTM_F4F2_A_CLIM 11 5.0 7 n_opportunities,1357.0,1357.0,True
+baseline P1 LSTM_F4F2_A_CLIM 11 5.0 7 n_episodes,2.0,2.0,True
+baseline P1 LSTM_F4F2_A_CLIM 11 5.0 7 n_detected,2.0,2.0,True
+baseline P1 LSTM_F4F2_A_CLIM 11 5.0 7 n_messages,13.0,13.0,True
+baseline P1 LSTM_F4F2_A_CLIM 11 5.0 7 n_false,5.0,5.0,True
+coverage P1 LSTM_F4F2_A_CLIM 11 5.0 7 1,1.0,1.0,True
+coverage P1 LSTM_F4F2_A_CLIM 11 5.0 7 3,1.0,1.0,True
+coverage P1 LSTM_F4F2_A_CLIM 11 5.0 7 7,0.0,0.0,True
+lead P1 LSTM_F4F2_A_CLIM 11 5.0 7,4.0,4.0,True
+baseline P1 LSTM_F4F2_A 11 5.0 7 n_opportunities,1357.0,1357.0,True
+baseline P1 LSTM_F4F2_A 11 5.0 7 n_episodes,2.0,2.0,True
+baseline P1 LSTM_F4F2_A 11 5.0 7 n_detected,2.0,2.0,True
+baseline P1 LSTM_F4F2_A 11 5.0 7 n_messages,13.0,13.0,True
+baseline P1 LSTM_F4F2_A 11 5.0 7 n_false,5.0,5.0,True
+coverage P1 LSTM_F4F2_A 11 5.0 7 1,1.0,1.0,True
+coverage P1 LSTM_F4F2_A 11 5.0 7 3,1.0,1.0,True
+coverage P1 LSTM_F4F2_A 11 5.0 7 7,0.0,0.0,True
+lead P1 LSTM_F4F2_A 11 5.0 7,4.0,4.0,True
+baseline P1 LSTM_F4F2_A_CLIM 22 5.0 7 n_opportunities,1357.0,1357.0,True
+baseline P1 LSTM_F4F2_A_CLIM 22 5.0 7 n_episodes,2.0,2.0,True
+baseline P1 LSTM_F4F2_A_CLIM 22 5.0 7 n_detected,2.0,2.0,True
+baseline P1 LSTM_F4F2_A_CLIM 22 5.0 7 n_messages,14.0,14.0,True
+baseline P1 LSTM_F4F2_A_CLIM 22 5.0 7 n_false,5.0,5.0,True
+coverage P1 LSTM_F4F2_A_CLIM 22 5.0 7 1,1.0,1.0,True
+coverage P1 LSTM_F4F2_A_CLIM 22 5.0 7 3,1.0,1.0,True
+coverage P1 LSTM_F4F2_A_CLIM 22 5.0 7 7,0.0,0.0,True
+lead P1 LSTM_F4F2_A_CLIM 22 5.0 7,4.5,4.5,True
+baseline P1 LSTM_F4F2_A 22 5.0 7 n_opportunities,1357.0,1357.0,True
+baseline P1 LSTM_F4F2_A 22 5.0 7 n_episodes,2.0,2.0,True
+baseline P1 LSTM_F4F2_A 22 5.0 7 n_detected,2.0,2.0,True
+baseline P1 LSTM_F4F2_A 22 5.0 7 n_messages,14.0,14.0,True
+baseline P1 LSTM_F4F2_A 22 5.0 7 n_false,5.0,5.0,True
+coverage P1 LSTM_F4F2_A 22 5.0 7 1,1.0,1.0,True
+coverage P1 LSTM_F4F2_A 22 5.0 7 3,1.0,1.0,True
+coverage P1 LSTM_F4F2_A 22 5.0 7 7,0.0,0.0,True
+lead P1 LSTM_F4F2_A 22 5.0 7,4.5,4.5,True
+baseline P1 LSTM_F4F2_A_CLIM 33 5.0 7 n_opportunities,1357.0,1357.0,True
+baseline P1 LSTM_F4F2_A_CLIM 33 5.0 7 n_episodes,2.0,2.0,True
+baseline P1 LSTM_F4F2_A_CLIM 33 5.0 7 n_detected,2.0,2.0,True
+baseline P1 LSTM_F4F2_A_CLIM 33 5.0 7 n_messages,13.0,13.0,True
+baseline P1 LSTM_F4F2_A_CLIM 33 5.0 7 n_false,6.0,6.0,True
+coverage P1 LSTM_F4F2_A_CLIM 33 5.0 7 1,1.0,1.0,True
+coverage P1 LSTM_F4F2_A_CLIM 33 5.0 7 3,1.0,1.0,True
+coverage P1 LSTM_F4F2_A_CLIM 33 5.0 7 7,0.0,0.0,True
+lead P1 LSTM_F4F2_A_CLIM 33 5.0 7,3.5,3.5,True
+baseline P1 LSTM_F4F2_A 33 5.0 7 n_opportunities,1357.0,1357.0,True
+baseline P1 LSTM_F4F2_A 33 5.0 7 n_episodes,2.0,2.0,True
+baseline P1 LSTM_F4F2_A 33 5.0 7 n_detected,2.0,2.0,True
+baseline P1 LSTM_F4F2_A 33 5.0 7 n_messages,15.0,15.0,True
+baseline P1 LSTM_F4F2_A 33 5.0 7 n_false,8.0,8.0,True
+coverage P1 LSTM_F4F2_A 33 5.0 7 1,1.0,1.0,True
+coverage P1 LSTM_F4F2_A 33 5.0 7 3,1.0,1.0,True
+coverage P1 LSTM_F4F2_A 33 5.0 7 7,0.0,0.0,True
+lead P1 LSTM_F4F2_A 33 5.0 7,3.5,3.5,True
+baseline P1 RIDGE_R_NP -1 5.0 7 n_opportunities,1357.0,1357.0,True
+baseline P1 RIDGE_R_NP -1 5.0 7 n_episodes,2.0,2.0,True
+baseline P1 RIDGE_R_NP -1 5.0 7 n_detected,2.0,2.0,True
+baseline P1 RIDGE_R_NP -1 5.0 7 n_messages,12.0,12.0,True
+baseline P1 RIDGE_R_NP -1 5.0 7 n_false,4.0,4.0,True
+coverage P1 RIDGE_R_NP -1 5.0 7 1,1.0,1.0,True
+coverage P1 RIDGE_R_NP -1 5.0 7 3,1.0,1.0,True
+coverage P1 RIDGE_R_NP -1 5.0 7 7,0.0,0.0,True
+lead P1 RIDGE_R_NP -1 5.0 7,4.0,4.0,True
+baseline P1 RIDGE_R_U -1 5.0 7 n_opportunities,1357.0,1357.0,True
+baseline P1 RIDGE_R_U -1 5.0 7 n_episodes,2.0,2.0,True
+baseline P1 RIDGE_R_U -1 5.0 7 n_detected,1.0,1.0,True
+baseline P1 RIDGE_R_U -1 5.0 7 n_messages,10.0,10.0,True
+baseline P1 RIDGE_R_U -1 5.0 7 n_false,6.0,6.0,True
+coverage P1 RIDGE_R_U -1 5.0 7 1,0.5,0.5,True
+coverage P1 RIDGE_R_U -1 5.0 7 3,0.5,0.5,True
+coverage P1 RIDGE_R_U -1 5.0 7 7,0.0,0.0,True
+lead P1 RIDGE_R_U -1 5.0 7,4.0,4.0,True
+baseline P1 B_MAX_PERS -1 5.0 7 n_opportunities,1357.0,1357.0,True
+baseline P1 B_MAX_PERS -1 5.0 7 n_episodes,2.0,2.0,True
+baseline P1 B_MAX_PERS -1 5.0 7 n_detected,0.0,0.0,True
+baseline P1 B_MAX_PERS -1 5.0 7 n_messages,0.0,0.0,True
+baseline P1 B_MAX_PERS -1 5.0 7 n_false,0.0,0.0,True
+coverage P1 B_MAX_PERS -1 5.0 7 1,0.0,0.0,True
+coverage P1 B_MAX_PERS -1 5.0 7 3,0.0,0.0,True
+coverage P1 B_MAX_PERS -1 5.0 7 7,0.0,0.0,True
+baseline P1 B_MAX_CLIM -1 5.0 7 n_opportunities,1357.0,1357.0,True
+baseline P1 B_MAX_CLIM -1 5.0 7 n_episodes,2.0,2.0,True
+baseline P1 B_MAX_CLIM -1 5.0 7 n_detected,0.0,0.0,True
+baseline P1 B_MAX_CLIM -1 5.0 7 n_messages,0.0,0.0,True
+baseline P1 B_MAX_CLIM -1 5.0 7 n_false,0.0,0.0,True
+coverage P1 B_MAX_CLIM -1 5.0 7 1,0.0,0.0,True
+coverage P1 B_MAX_CLIM -1 5.0 7 3,0.0,0.0,True
+coverage P1 B_MAX_CLIM -1 5.0 7 7,0.0,0.0,True
+baseline P1 TF25_U -1 5.0 7 n_opportunities,1357.0,1357.0,True
+baseline P1 TF25_U -1 5.0 7 n_episodes,2.0,2.0,True
+baseline P1 TF25_U -1 5.0 7 n_detected,0.0,0.0,True
+baseline P1 TF25_U -1 5.0 7 n_messages,0.0,0.0,True
+baseline P1 TF25_U -1 5.0 7 n_false,0.0,0.0,True
+coverage P1 TF25_U -1 5.0 7 1,0.0,0.0,True
+coverage P1 TF25_U -1 5.0 7 3,0.0,0.0,True
+coverage P1 TF25_U -1 5.0 7 7,0.0,0.0,True
+baseline P1 TF25_XREG -1 5.0 7 n_opportunities,1357.0,1357.0,True
+baseline P1 TF25_XREG -1 5.0 7 n_episodes,2.0,2.0,True
+baseline P1 TF25_XREG -1 5.0 7 n_detected,1.0,1.0,True
+baseline P1 TF25_XREG -1 5.0 7 n_messages,2.0,2.0,True
+baseline P1 TF25_XREG -1 5.0 7 n_false,0.0,0.0,True
+coverage P1 TF25_XREG -1 5.0 7 1,0.5,0.5,True
+coverage P1 TF25_XREG -1 5.0 7 3,0.0,0.0,True
+coverage P1 TF25_XREG -1 5.0 7 7,0.0,0.0,True
+lead P1 TF25_XREG -1 5.0 7,2.0,2.0,True
+baseline P1 TF30_U -1 5.0 7 n_opportunities,1357.0,1357.0,True
+baseline P1 TF30_U -1 5.0 7 n_episodes,2.0,2.0,True
+baseline P1 TF30_U -1 5.0 7 n_detected,0.0,0.0,True
+baseline P1 TF30_U -1 5.0 7 n_messages,0.0,0.0,True
+baseline P1 TF30_U -1 5.0 7 n_false,0.0,0.0,True
+coverage P1 TF30_U -1 5.0 7 1,0.0,0.0,True
+coverage P1 TF30_U -1 5.0 7 3,0.0,0.0,True
+coverage P1 TF30_U -1 5.0 7 7,0.0,0.0,True
+baseline P1 TF30_P34_PAST -1 5.0 7 n_opportunities,1357.0,1357.0,True
+baseline P1 TF30_P34_PAST -1 5.0 7 n_episodes,2.0,2.0,True
+baseline P1 TF30_P34_PAST -1 5.0 7 n_detected,0.0,0.0,True
+baseline P1 TF30_P34_PAST -1 5.0 7 n_messages,0.0,0.0,True
+baseline P1 TF30_P34_PAST -1 5.0 7 n_false,0.0,0.0,True
+coverage P1 TF30_P34_PAST -1 5.0 7 1,0.0,0.0,True
+coverage P1 TF30_P34_PAST -1 5.0 7 3,0.0,0.0,True
+coverage P1 TF30_P34_PAST -1 5.0 7 7,0.0,0.0,True
+baseline P1 LSTM_F4F2_A_CLIM 11 5.0 15 n_opportunities,1357.0,1357.0,True
+baseline P1 LSTM_F4F2_A_CLIM 11 5.0 15 n_episodes,1.0,1.0,True
+baseline P1 LSTM_F4F2_A_CLIM 11 5.0 15 n_detected,1.0,1.0,True
+baseline P1 LSTM_F4F2_A_CLIM 11 5.0 15 n_messages,32.0,32.0,True
+baseline P1 LSTM_F4F2_A_CLIM 11 5.0 15 n_false,23.0,23.0,True
+coverage P1 LSTM_F4F2_A_CLIM 11 5.0 15 1,1.0,1.0,True
+coverage P1 LSTM_F4F2_A_CLIM 11 5.0 15 3,1.0,1.0,True
+coverage P1 LSTM_F4F2_A_CLIM 11 5.0 15 7,0.0,0.0,True
+coverage P1 LSTM_F4F2_A_CLIM 11 5.0 15 15,0.0,0.0,True
+lead P1 LSTM_F4F2_A_CLIM 11 5.0 15,6.0,6.0,True
+baseline P1 LSTM_F4F2_A 11 5.0 15 n_opportunities,1357.0,1357.0,True
+baseline P1 LSTM_F4F2_A 11 5.0 15 n_episodes,1.0,1.0,True
+baseline P1 LSTM_F4F2_A 11 5.0 15 n_detected,1.0,1.0,True
+baseline P1 LSTM_F4F2_A 11 5.0 15 n_messages,33.0,33.0,True
+baseline P1 LSTM_F4F2_A 11 5.0 15 n_false,22.0,22.0,True
+coverage P1 LSTM_F4F2_A 11 5.0 15 1,1.0,1.0,True
+coverage P1 LSTM_F4F2_A 11 5.0 15 3,1.0,1.0,True
+coverage P1 LSTM_F4F2_A 11 5.0 15 7,0.0,0.0,True
+coverage P1 LSTM_F4F2_A 11 5.0 15 15,0.0,0.0,True
+lead P1 LSTM_F4F2_A 11 5.0 15,6.0,6.0,True
+baseline P1 LSTM_F4F2_A_CLIM 22 5.0 15 n_opportunities,1357.0,1357.0,True
+baseline P1 LSTM_F4F2_A_CLIM 22 5.0 15 n_episodes,1.0,1.0,True
+baseline P1 LSTM_F4F2_A_CLIM 22 5.0 15 n_detected,1.0,1.0,True
+baseline P1 LSTM_F4F2_A_CLIM 22 5.0 15 n_messages,26.0,26.0,True
+baseline P1 LSTM_F4F2_A_CLIM 22 5.0 15 n_false,14.0,14.0,True
+coverage P1 LSTM_F4F2_A_CLIM 22 5.0 15 1,1.0,1.0,True
+coverage P1 LSTM_F4F2_A_CLIM 22 5.0 15 3,1.0,1.0,True
+coverage P1 LSTM_F4F2_A_CLIM 22 5.0 15 7,0.0,0.0,True
+coverage P1 LSTM_F4F2_A_CLIM 22 5.0 15 15,0.0,0.0,True
+lead P1 LSTM_F4F2_A_CLIM 22 5.0 15,6.0,6.0,True
+baseline P1 LSTM_F4F2_A 22 5.0 15 n_opportunities,1357.0,1357.0,True
+baseline P1 LSTM_F4F2_A 22 5.0 15 n_episodes,1.0,1.0,True
+baseline P1 LSTM_F4F2_A 22 5.0 15 n_detected,1.0,1.0,True
+baseline P1 LSTM_F4F2_A 22 5.0 15 n_messages,27.0,27.0,True
+baseline P1 LSTM_F4F2_A 22 5.0 15 n_false,15.0,15.0,True
+coverage P1 LSTM_F4F2_A 22 5.0 15 1,1.0,1.0,True
+coverage P1 LSTM_F4F2_A 22 5.0 15 3,1.0,1.0,True
+coverage P1 LSTM_F4F2_A 22 5.0 15 7,0.0,0.0,True
+coverage P1 LSTM_F4F2_A 22 5.0 15 15,0.0,0.0,True
+lead P1 LSTM_F4F2_A 22 5.0 15,6.0,6.0,True
+baseline P1 LSTM_F4F2_A_CLIM 33 5.0 15 n_opportunities,1357.0,1357.0,True
+baseline P1 LSTM_F4F2_A_CLIM 33 5.0 15 n_episodes,1.0,1.0,True
+baseline P1 LSTM_F4F2_A_CLIM 33 5.0 15 n_detected,1.0,1.0,True
+baseline P1 LSTM_F4F2_A_CLIM 33 5.0 15 n_messages,30.0,30.0,True
+baseline P1 LSTM_F4F2_A_CLIM 33 5.0 15 n_false,20.0,20.0,True
+coverage P1 LSTM_F4F2_A_CLIM 33 5.0 15 1,1.0,1.0,True
+coverage P1 LSTM_F4F2_A_CLIM 33 5.0 15 3,1.0,1.0,True
+coverage P1 LSTM_F4F2_A_CLIM 33 5.0 15 7,0.0,0.0,True
+coverage P1 LSTM_F4F2_A_CLIM 33 5.0 15 15,0.0,0.0,True
+lead P1 LSTM_F4F2_A_CLIM 33 5.0 15,5.0,5.0,True
+baseline P1 LSTM_F4F2_A 33 5.0 15 n_opportunities,1357.0,1357.0,True
+baseline P1 LSTM_F4F2_A 33 5.0 15 n_episodes,1.0,1.0,True
+baseline P1 LSTM_F4F2_A 33 5.0 15 n_detected,1.0,1.0,True
+baseline P1 LSTM_F4F2_A 33 5.0 15 n_messages,32.0,32.0,True
+baseline P1 LSTM_F4F2_A 33 5.0 15 n_false,22.0,22.0,True
+coverage P1 LSTM_F4F2_A 33 5.0 15 1,1.0,1.0,True
+coverage P1 LSTM_F4F2_A 33 5.0 15 3,1.0,1.0,True
+coverage P1 LSTM_F4F2_A 33 5.0 15 7,0.0,0.0,True
+coverage P1 LSTM_F4F2_A 33 5.0 15 15,0.0,0.0,True
+lead P1 LSTM_F4F2_A 33 5.0 15,5.0,5.0,True
+baseline P1 RIDGE_R_NP -1 5.0 15 n_opportunities,1357.0,1357.0,True
+baseline P1 RIDGE_R_NP -1 5.0 15 n_episodes,1.0,1.0,True
+baseline P1 RIDGE_R_NP -1 5.0 15 n_detected,1.0,1.0,True
+baseline P1 RIDGE_R_NP -1 5.0 15 n_messages,22.0,22.0,True
+baseline P1 RIDGE_R_NP -1 5.0 15 n_false,9.0,9.0,True
+coverage P1 RIDGE_R_NP -1 5.0 15 1,1.0,1.0,True
+coverage P1 RIDGE_R_NP -1 5.0 15 3,1.0,1.0,True
+coverage P1 RIDGE_R_NP -1 5.0 15 7,1.0,1.0,True
+coverage P1 RIDGE_R_NP -1 5.0 15 15,0.0,0.0,True
+lead P1 RIDGE_R_NP -1 5.0 15,10.0,10.0,True
+baseline P1 RIDGE_R_U -1 5.0 15 n_opportunities,1357.0,1357.0,True
+baseline P1 RIDGE_R_U -1 5.0 15 n_episodes,1.0,1.0,True
+baseline P1 RIDGE_R_U -1 5.0 15 n_detected,1.0,1.0,True
+baseline P1 RIDGE_R_U -1 5.0 15 n_messages,27.0,27.0,True
+baseline P1 RIDGE_R_U -1 5.0 15 n_false,14.0,14.0,True
+coverage P1 RIDGE_R_U -1 5.0 15 1,1.0,1.0,True
+coverage P1 RIDGE_R_U -1 5.0 15 3,1.0,1.0,True
+coverage P1 RIDGE_R_U -1 5.0 15 7,1.0,1.0,True
+coverage P1 RIDGE_R_U -1 5.0 15 15,0.0,0.0,True
+lead P1 RIDGE_R_U -1 5.0 15,10.0,10.0,True
+baseline P1 B_MAX_PERS -1 5.0 15 n_opportunities,1357.0,1357.0,True
+baseline P1 B_MAX_PERS -1 5.0 15 n_episodes,1.0,1.0,True
+baseline P1 B_MAX_PERS -1 5.0 15 n_detected,0.0,0.0,True
+baseline P1 B_MAX_PERS -1 5.0 15 n_messages,0.0,0.0,True
+baseline P1 B_MAX_PERS -1 5.0 15 n_false,0.0,0.0,True
+coverage P1 B_MAX_PERS -1 5.0 15 1,0.0,0.0,True
+coverage P1 B_MAX_PERS -1 5.0 15 3,0.0,0.0,True
+coverage P1 B_MAX_PERS -1 5.0 15 7,0.0,0.0,True
+coverage P1 B_MAX_PERS -1 5.0 15 15,0.0,0.0,True
+baseline P1 B_MAX_CLIM -1 5.0 15 n_opportunities,1357.0,1357.0,True
+baseline P1 B_MAX_CLIM -1 5.0 15 n_episodes,1.0,1.0,True
+baseline P1 B_MAX_CLIM -1 5.0 15 n_detected,0.0,0.0,True
+baseline P1 B_MAX_CLIM -1 5.0 15 n_messages,0.0,0.0,True
+baseline P1 B_MAX_CLIM -1 5.0 15 n_false,0.0,0.0,True
+coverage P1 B_MAX_CLIM -1 5.0 15 1,0.0,0.0,True
+coverage P1 B_MAX_CLIM -1 5.0 15 3,0.0,0.0,True
+coverage P1 B_MAX_CLIM -1 5.0 15 7,0.0,0.0,True
+coverage P1 B_MAX_CLIM -1 5.0 15 15,0.0,0.0,True
+baseline P1 TF25_U -1 5.0 15 n_opportunities,1357.0,1357.0,True
+baseline P1 TF25_U -1 5.0 15 n_episodes,1.0,1.0,True
+baseline P1 TF25_U -1 5.0 15 n_detected,0.0,0.0,True
+baseline P1 TF25_U -1 5.0 15 n_messages,0.0,0.0,True
+baseline P1 TF25_U -1 5.0 15 n_false,0.0,0.0,True
+coverage P1 TF25_U -1 5.0 15 1,0.0,0.0,True
+coverage P1 TF25_U -1 5.0 15 3,0.0,0.0,True
+coverage P1 TF25_U -1 5.0 15 7,0.0,0.0,True
+coverage P1 TF25_U -1 5.0 15 15,0.0,0.0,True
+baseline P1 TF25_XREG -1 5.0 15 n_opportunities,1357.0,1357.0,True
+baseline P1 TF25_XREG -1 5.0 15 n_episodes,1.0,1.0,True
+baseline P1 TF25_XREG -1 5.0 15 n_detected,1.0,1.0,True
+baseline P1 TF25_XREG -1 5.0 15 n_messages,2.0,2.0,True
+baseline P1 TF25_XREG -1 5.0 15 n_false,0.0,0.0,True
+coverage P1 TF25_XREG -1 5.0 15 1,1.0,1.0,True
+coverage P1 TF25_XREG -1 5.0 15 3,0.0,0.0,True
+coverage P1 TF25_XREG -1 5.0 15 7,0.0,0.0,True
+coverage P1 TF25_XREG -1 5.0 15 15,0.0,0.0,True
+lead P1 TF25_XREG -1 5.0 15,2.0,2.0,True
+baseline P1 TF30_U -1 5.0 15 n_opportunities,1357.0,1357.0,True
+baseline P1 TF30_U -1 5.0 15 n_episodes,1.0,1.0,True
+baseline P1 TF30_U -1 5.0 15 n_detected,0.0,0.0,True
+baseline P1 TF30_U -1 5.0 15 n_messages,0.0,0.0,True
+baseline P1 TF30_U -1 5.0 15 n_false,0.0,0.0,True
+coverage P1 TF30_U -1 5.0 15 1,0.0,0.0,True
+coverage P1 TF30_U -1 5.0 15 3,0.0,0.0,True
+coverage P1 TF30_U -1 5.0 15 7,0.0,0.0,True
+coverage P1 TF30_U -1 5.0 15 15,0.0,0.0,True
+baseline P1 TF30_P34_PAST -1 5.0 15 n_opportunities,1357.0,1357.0,True
+baseline P1 TF30_P34_PAST -1 5.0 15 n_episodes,1.0,1.0,True
+baseline P1 TF30_P34_PAST -1 5.0 15 n_detected,0.0,0.0,True
+baseline P1 TF30_P34_PAST -1 5.0 15 n_messages,0.0,0.0,True
+baseline P1 TF30_P34_PAST -1 5.0 15 n_false,0.0,0.0,True
+coverage P1 TF30_P34_PAST -1 5.0 15 1,0.0,0.0,True
+coverage P1 TF30_P34_PAST -1 5.0 15 3,0.0,0.0,True
+coverage P1 TF30_P34_PAST -1 5.0 15 7,0.0,0.0,True
+coverage P1 TF30_P34_PAST -1 5.0 15 15,0.0,0.0,True
+metric P0 LSTM_F4F2_A_CLIM wet rmse,0.5305153190672652,0.5305153190672652,True
+metric P0 LSTM_F4F2_A_CLIM wet mae,0.38753348680695154,0.38753348680695154,True
+metric P0 LSTM_F4F2_A_CLIM wet bias,0.03511002179659882,0.03511002179659882,True
+metric P0 LSTM_F4F2_A_CLIM all rmse,0.36699975668285595,0.36699975668285595,True
+metric P0 LSTM_F4F2_A_CLIM all mae,0.21610012487829677,0.21610012487829677,True
+metric P0 LSTM_F4F2_A_CLIM all bias,0.006731458693198353,0.006731458693198355,True
+metric P0 LSTM_F4F2_A wet rmse,0.5199374138302382,0.5199374138302382,True
+metric P0 LSTM_F4F2_A wet mae,0.3808467724495433,0.3808467724495433,True
+metric P0 LSTM_F4F2_A wet bias,0.05069236150775235,0.05069236150775236,True
+metric P0 LSTM_F4F2_A all rmse,0.35974590732879336,0.3597459073287934,True
+metric P0 LSTM_F4F2_A all mae,0.2151161872051018,0.21511618720510176,True
+metric P0 LSTM_F4F2_A all bias,0.018670811994745268,0.018670811994745268,True
+metric P0 RIDGE_R_NP wet rmse,0.4806240200674094,0.48062402006740934,True
+metric P0 RIDGE_R_NP wet mae,0.360494497883712,0.360494497883712,True
+metric P0 RIDGE_R_NP wet bias,0.019261745027851208,0.0192617450278512,True
+metric P0 RIDGE_R_NP all rmse,0.33777862371076955,0.33777862371076955,True
+metric P0 RIDGE_R_NP all mae,0.21707372784293844,0.2170737278429384,True
+metric P0 RIDGE_R_NP all bias,0.025650412777532838,0.025650412777532838,True
+metric P0 RIDGE_R_U wet rmse,0.5810639360029543,0.5810639360029541,True
+metric P0 RIDGE_R_U wet mae,0.44390212631190284,0.44390212631190284,True
+metric P0 RIDGE_R_U wet bias,0.03684129141444998,0.03684129141444998,True
+metric P0 RIDGE_R_U all rmse,0.4020733803383578,0.4020733803383578,True
+metric P0 RIDGE_R_U all mae,0.2569326049118312,0.2569326049118312,True
+metric P0 RIDGE_R_U all bias,0.03394304037083986,0.03394304037083986,True
+metric P0 B_MAX_PERS wet rmse,0.7429080887869322,0.7429080887869322,True
+metric P0 B_MAX_PERS wet mae,0.5160305029915291,0.516030502991529,True
+metric P0 B_MAX_PERS wet bias,-0.3133838976766287,-0.3133838976766287,True
+metric P0 B_MAX_PERS all rmse,0.5079869449316718,0.507986944931672,True
+metric P0 B_MAX_PERS all mae,0.28163219244734017,0.2816321924473402,True
+metric P0 B_MAX_PERS all bias,-0.16641009699249915,-0.16641009699249915,True
+metric P0 B_MAX_CLIM wet rmse,1.0800954317225289,1.080095431722529,True
+metric P0 B_MAX_CLIM wet mae,0.8954534873371767,0.8954534873371768,True
+metric P0 B_MAX_CLIM wet bias,0.49881935645180026,0.49881935645180026,True
+metric P0 B_MAX_CLIM all rmse,0.8649304523274248,0.8649304523274248,True
+metric P0 B_MAX_CLIM all mae,0.7381434350101869,0.7381434350101869,True
+metric P0 B_MAX_CLIM all bias,0.5820890485060938,0.5820890485060938,True
+metric P0 TF25_U wet rmse,0.7311058413691981,0.7311058413691981,True
+metric P0 TF25_U wet mae,0.4947039554096097,0.49470395540960965,True
+metric P0 TF25_U wet bias,-0.3684049373427555,-0.3684049373427555,True
+metric P0 TF25_U all rmse,0.5008525656137914,0.5008525656137914,True
+metric P0 TF25_U all mae,0.2727422406249625,0.27274224062496244,True
+metric P0 TF25_U all bias,-0.19313517964294774,-0.19313517964294774,True
+metric P0 TF25_XREG wet rmse,0.5851548098629271,0.5851548098629272,True
+metric P0 TF25_XREG wet mae,0.4147814640124694,0.41478146401246935,True
+metric P0 TF25_XREG wet bias,-0.19169493922527292,-0.19169493922527292,True
+metric P0 TF25_XREG all rmse,0.4035888851684384,0.4035888851684384,True
+metric P0 TF25_XREG all mae,0.23568160414662298,0.23568160414662298,True
+metric P0 TF25_XREG all bias,-0.10187385540313222,-0.10187385540313221,True
+metric P0 TF30_U wet rmse,0.7098590612807474,0.7098590612807474,True
+metric P0 TF30_U wet mae,0.47827247652082105,0.4782724765208211,True
+metric P0 TF30_U wet bias,-0.355954161302656,-0.355954161302656,True
+metric P0 TF30_U all rmse,0.487615410352891,0.4876154103528911,True
+metric P0 TF30_U all mae,0.2654747686991269,0.2654747686991269,True
+metric P0 TF30_U all bias,-0.19328756654040918,-0.19328756654040918,True
+metric P0 TF30_P34_PAST wet rmse,0.6878258215083214,0.6878258215083213,True
+metric P0 TF30_P34_PAST wet mae,0.46081986927279717,0.46081986927279717,True
+metric P0 TF30_P34_PAST wet bias,-0.3486111043576436,-0.34861110435764364,True
+metric P0 TF30_P34_PAST all rmse,0.47309918413644636,0.4730991841364463,True
+metric P0 TF30_P34_PAST all mae,0.2575044251313409,0.2575044251313409,True
+metric P0 TF30_P34_PAST all bias,-0.1881472221447859,-0.1881472221447859,True
+metric P1 LSTM_F4F2_A_CLIM wet rmse,0.50129960477708,0.50129960477708,True
+metric P1 LSTM_F4F2_A_CLIM wet mae,0.3772313034693566,0.3772313034693566,True
+metric P1 LSTM_F4F2_A_CLIM wet bias,0.04070812961254592,0.04070812961254592,True
+metric P1 LSTM_F4F2_A_CLIM all rmse,0.3527453229974125,0.3527453229974125,True
+metric P1 LSTM_F4F2_A_CLIM all mae,0.22693692953297095,0.22693692953297095,True
+metric P1 LSTM_F4F2_A_CLIM all bias,0.028545292899428323,0.02854529289942832,True
+metric P1 LSTM_F4F2_A wet rmse,0.4969753562320523,0.4969753562320523,True
+metric P1 LSTM_F4F2_A wet mae,0.3749809730282448,0.3749809730282448,True
+metric P1 LSTM_F4F2_A wet bias,0.05554186829875599,0.05554186829875601,True
+metric P1 LSTM_F4F2_A all rmse,0.35209852003742065,0.35209852003742065,True
+metric P1 LSTM_F4F2_A all mae,0.22981258574459137,0.22981258574459137,True
+metric P1 LSTM_F4F2_A all bias,0.041591429595876826,0.041591429595876826,True
+metric P1 RIDGE_R_NP wet rmse,0.47823263874294164,0.47823263874294164,True
+metric P1 RIDGE_R_NP wet mae,0.3589794769635817,0.35897947696358173,True
+metric P1 RIDGE_R_NP wet bias,0.02322677778503522,0.02322677778503522,True
+metric P1 RIDGE_R_NP all rmse,0.3360232355583921,0.33602323555839214,True
+metric P1 RIDGE_R_NP all mae,0.21600754189064802,0.21600754189064802,True
+metric P1 RIDGE_R_NP all bias,0.02752971179484264,0.02752971179484264,True
+metric P1 RIDGE_R_U wet rmse,0.5815113860789304,0.5815113860789304,True
+metric P1 RIDGE_R_U wet mae,0.44555688995132103,0.44555688995132103,True
+metric P1 RIDGE_R_U wet bias,0.04345279196305617,0.04345279196305617,True
+metric P1 RIDGE_R_U all rmse,0.40251221996433684,0.40251221996433684,True
+metric P1 RIDGE_R_U all mae,0.25809496307289403,0.25809496307289403,True
+metric P1 RIDGE_R_U all bias,0.03621421849510748,0.036214218495107475,True
+metric P1 B_MAX_PERS wet rmse,0.7429080887869322,0.7429080887869322,True
+metric P1 B_MAX_PERS wet mae,0.5160305029915291,0.516030502991529,True
+metric P1 B_MAX_PERS wet bias,-0.3133838976766287,-0.3133838976766287,True
+metric P1 B_MAX_PERS all rmse,0.5079869449316718,0.507986944931672,True
+metric P1 B_MAX_PERS all mae,0.28163219244734017,0.2816321924473402,True
+metric P1 B_MAX_PERS all bias,-0.16641009699249915,-0.16641009699249915,True
+metric P1 B_MAX_CLIM wet rmse,1.0805114290380202,1.0805114290380202,True
+metric P1 B_MAX_CLIM wet mae,0.8974916208467704,0.8974916208467705,True
+metric P1 B_MAX_CLIM wet bias,0.5103553259546687,0.5103553259546687,True
+metric P1 B_MAX_CLIM all rmse,0.8567260878095428,0.8567260878095428,True
+metric P1 B_MAX_CLIM all mae,0.7274341830127395,0.7274341830127395,True
+metric P1 B_MAX_CLIM all bias,0.5754350562111437,0.5754350562111437,True
+metric P1 TF25_U wet rmse,0.7311058413691981,0.7311058413691981,True
+metric P1 TF25_U wet mae,0.4947039554096097,0.49470395540960965,True
+metric P1 TF25_U wet bias,-0.3684049373427555,-0.3684049373427555,True
+metric P1 TF25_U all rmse,0.5008525656137914,0.5008525656137914,True
+metric P1 TF25_U all mae,0.2727422406249625,0.27274224062496244,True
+metric P1 TF25_U all bias,-0.19313517964294774,-0.19313517964294774,True
+metric P1 TF25_XREG wet rmse,0.5848698789261169,0.5848698789261169,True
+metric P1 TF25_XREG wet mae,0.41495970867150944,0.4149597086715094,True
+metric P1 TF25_XREG wet bias,-0.19159598510329923,-0.19159598510329923,True
+metric P1 TF25_XREG all rmse,0.4033670167147063,0.4033670167147063,True
+metric P1 TF25_XREG all mae,0.2357300554557055,0.23573005545570552,True
+metric P1 TF25_XREG all bias,-0.10193393191637376,-0.10193393191637376,True
+metric P1 TF30_U wet rmse,0.7098590612807474,0.7098590612807474,True
+metric P1 TF30_U wet mae,0.47827247652082105,0.4782724765208211,True
+metric P1 TF30_U wet bias,-0.355954161302656,-0.355954161302656,True
+metric P1 TF30_U all rmse,0.487615410352891,0.4876154103528911,True
+metric P1 TF30_U all mae,0.2654747686991269,0.2654747686991269,True
+metric P1 TF30_U all bias,-0.19328756654040918,-0.19328756654040918,True
+metric P1 TF30_P34_PAST wet rmse,0.6878258215083214,0.6878258215083213,True
+metric P1 TF30_P34_PAST wet mae,0.46081986927279717,0.46081986927279717,True
+metric P1 TF30_P34_PAST wet bias,-0.3486111043576436,-0.34861110435764364,True
+metric P1 TF30_P34_PAST all rmse,0.47309918413644636,0.4730991841364463,True
+metric P1 TF30_P34_PAST all mae,0.2575044251313409,0.2575044251313409,True
+metric P1 TF30_P34_PAST all bias,-0.1881472221447859,-0.1881472221447859,True

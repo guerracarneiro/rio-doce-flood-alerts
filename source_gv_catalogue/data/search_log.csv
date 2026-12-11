@@ -1,0 +1,29 @@
+﻿query_id,access_date,engine,query,purpose,log_scope
+Q01,2026-11-17,system1/system2,"""Governador Valadares"" ""Rio Doce"" inundação 2023",Annual broad search and targeted January follow-up,Documented query set; not an automated exhaustive database export
+Q02,2026-11-17,system1/system2,"""Governador Valadares"" ""Rio Doce"" inundação 2024",Annual broad search and January/February/December follow-up,Documented query set; not an automated exhaustive database export
+Q03,2026-11-17,system1/system2,"""Governador Valadares"" ""Rio Doce"" inundação 2025",Annual broad search and January follow-up,Documented query set; not an automated exhaustive database export
+Q04,2026-11-17,system1/system2,"""Governador Valadares"" ""Rio Doce"" inundação 2026",Annual broad search and January follow-up,Documented query set; not an automated exhaustive database export
+Q05,2026-11-17,system2,"""Governador Valadares"" ""Rio Doce"" inundação ""2023"" fevereiro março dezembro",Additional seasonal coverage,Documented query set; not an automated exhaustive database export
+Q06,2026-11-17,system2,"""Governador Valadares"" ""Rio Doce"" inundação ""2026"" abril maio junho julho agosto setembro",Additional seasonal coverage,Documented query set; not an automated exhaustive database export
+Q07,2026-11-17,system2,"""Governador Valadares"" ""Rio Doce"" ""2025"" enchente novembro dezembro",Additional seasonal coverage,Documented query set; not an automated exhaustive database export
+Q08,2026-11-17,system1,"""Governador Valadares"" ""rio Doce"" ""2024"" ""transbordou""",Check actual overflow reports,Documented query set; not an automated exhaustive database export
+Q09,2026-11-17,system1,"""Governador Valadares"" ""rio Doce"" ""2026"" ""abril"" ""inundação""",Locate seasonal closure,Documented query set; not an automated exhaustive database export
+Q10,2026-11-17,system1,"""Governador Valadares"" ""rio Doce"" ""2023"" ""fevereiro"" ""inundação""",Check later 2023 events,Documented query set; not an automated exhaustive database export
+Q11,2026-11-17,system1,"""Governador Valadares"" ""rio Doce"" ""2025"" ""dezembro"" ""transbordou""",Check late 2025 events,Documented query set; not an automated exhaustive database export
+Q12,2026-11-17,system2,"""Governador Valadares"" ""Rio Doce"" ""2024"" ""dezembro"" ""cota""",Year-end alert,Documented query set; not an automated exhaustive database export
+Q13,2026-11-17,system1,"""Governador Valadares"" ""Rio Doce"" ""2023"" ""janeiro"" ""dia 28"" ruas",Distinguish gauge rise from impacts,Documented query set; not an automated exhaustive database export
+Q14,2026-11-17,system2,site:drd.com.br/nivel-do-rio-doce-sobe-para-207m-na-regua-do-saae-e-pode-atingir-a-cota-de-inundacao,Recover earliest January 2023 report,Documented query set; not an automated exhaustive database export
+Q15,2026-11-17,system2,"""Doce"" ""2023-2024"" ""encerramento"" ""Valadares""",Seek annual/seasonal corroboration,Documented query set; not an automated exhaustive database export
+Q16,2026-11-17,system2,"""Governador Valadares"" ""2024"" ""inundação não foi""",Check conflict with reflux report,Documented query set; not an automated exhaustive database export
+Q17,2026-11-17,system2,"""Governador Valadares"" ""2026"" ""julho"" ""Rio Doce"" inundação",Additional dry-season search,Documented query set; not an automated exhaustive database export
+Q18,2026-11-17,system2,"""Governador Valadares"" ""2023"" ""agosto"" ""Rio Doce"" inundação",Additional dry-season search,Documented query set; not an automated exhaustive database export
+Q19,2026-11-17,system2,"""Governador Valadares"" ""2026"" ""agosto"" ""rio"" ""inundação""",Additional dry-season search,Documented query set; not an automated exhaustive database export
+Q20,2026-11-17,system1,"""Governador Valadares"" ""Rio Doce"" ""2026"" ""setembro"" inundação",Boundary-month coverage,Documented query set; not an automated exhaustive database export
+Q21,2026-11-17,system1,"""Após alta, Rio Doce deve baixar"" ""transbordou""",Find syndicated account and source family,Documented query set; not an automated exhaustive database export
+Q22,2026-11-17,system1,"""Após alta, Rio Doce deve baixar"" ""bairros""",Recover January 2025 impacts,Documented query set; not an automated exhaustive database export
+Q23,2026-11-17,system1,"""Governador Valadares"" ""14/01/2025"" ""São Tarcísio""",Find independent January 2025 impact reporting,Documented query set; not an automated exhaustive database export
+Q24,2026-11-17,system2,"site:gov.br/ana ""Hidroweb"" ""brutos"" ""consistidos""",Data semantics,Documented query set; not an automated exhaustive database export
+Q25,2026-11-17,system2,"site:gov.br/ana ""Hidro"" ""consistidos"" ""cotas""",Daily stage product semantics,Documented query set; not an automated exhaustive database export
+Q26,2026-11-17,reference_following,"Freire; Pinto 2022, ISBN 978-65-5664-326-7, Governador Valadares 56850000",User-supplied technical reference,Documented query set; not an automated exhaustive database export
+Q27,2026-11-17,reference_following,"SGB Balanço Social 2024 and 2025, section SAH Doce",Official synthesis,Documented query set; not an automated exhaustive database export
+Q28,2026-11-17,reference_following,"SGB boletins January 2023, February/December 2024, March 2025, February/April 2026",Gauge corroboration and alert-only screening,Documented query set; not an automated exhaustive database export

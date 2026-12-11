@@ -1,0 +1,3 @@
+﻿assertion_id,start,end,layer,source_id,statement,daily_negative_expansion,reason
+A2024,2024-01-01,2024-12-31,gauge_summary,S13,Annual report states three alerts and no flood-stage exceedance.,NOT_PERFORMED,"Report boundary, completeness and local reflux are different from a daily impact census."
+A2025,2025-01-01,2025-12-31,gauge_summary,S20,Annual report identifies one flood-stage crossing on 13–14 January.,NOT_PERFORMED,Does not provide a pointwise reviewed gauge series or complete impact outcomes.

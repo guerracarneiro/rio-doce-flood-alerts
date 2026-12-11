@@ -1,0 +1,11 @@
+{
+  "calendar_days": 1369,
+  "confirmed_documentary_clusters": 3,
+  "documented_urban_impact_days": 5,
+  "urban_negative_days": 0,
+  "uncertain_impact_days": 2,
+  "interpretation": "Documentary markers, not a complete occurrence series. Blank indicators are unknown, not negative.",
+  "model_predictions_used_for_curation": false,
+  "thresholds_optimized": false,
+  "performance_metrics_calculated": false
+}

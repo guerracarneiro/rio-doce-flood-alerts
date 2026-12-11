@@ -1,0 +1,15 @@
+symbol,definition
+"$t,H,s,k$","Issue date, horizon, onset and required lead in days"
+"$y_t,\ell_t,g_t$","Upstream level, last available level and city level"
+$L$,Input sequence length in days
+"$u,w,v$","Upstream threshold, forecast trigger and city reference"
+"$c_t,b_t$",Candidate and notification indicators
+"$\mathcal T^x,\mathcal S^x$",Eligible dates and onsets at site $x$
+$\mathcal T^x_0$,Eligible dates with $z_t^x=0$ at site $x$
+"$J_s(k),\sigma_s(k)$",Possible upstream dates and best forecast margin
+"$h_s(k),m$",False alarms needed for an onset and false-alarm budget
+"$d,p,q$","Minimum interval, loss probability and outage length"
+"$D_s^x(k),n_s^x(k)$",Timely notification dates and their count
+"$N^x,F^x$",Eligible sends and false sends per 100 eligible dates
+"$C^x(k),R(k,p)$",Coverage at issuance and expected coverage at receipt
+"$B(k,q),W(k,q)$",Individual protection and worst coverage under one outage
